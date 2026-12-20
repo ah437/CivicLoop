@@ -141,10 +141,10 @@ def salesforce(w: World) -> APIRouter:
             raise Fail(503, {"error": "Service unavailable"})
         return [{"label": "Simulated", "version": "62.0", "url": "/services/data/v62.0"}]
 
-    @r.get("/services/data/{version}/limits")
-    def limits(authorization: Annotated[str, Header()] = "") -> dict:
+    @r.get("/services/data/{version}/")
+    def resources(authorization: Annotated[str, Header()] = "") -> dict:
         w.gate("CRM", authorization)
-        return {"DailyApiRequests": {"Max": 15000, "Remaining": 14999}}
+        return {"sobjects": "/services/data/v62.0/sobjects", "query": "/services/data/v62.0/query"}
 
     @r.patch("/services/data/{version}/sobjects/Case/{case_id}", status_code=204)
     async def update(case_id: str, request: Request, authorization: Annotated[str, Header()] = "") -> Response:

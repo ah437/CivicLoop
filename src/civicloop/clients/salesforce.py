@@ -43,7 +43,8 @@ class SalesforceClient(OAuthClient):
         return super()._error(r)
 
     def ping(self) -> None:
-        self.call("GET", f"{self._data}/limits")
+        # The list of resources needs only API access, unlike /limits, which needs View Setup.
+        self.call("GET", f"{self._data}/")
 
     def snapshot(self) -> dict[str, dict[str, Any]]:
         """Every case we have touched, by reference. Follows pages until done."""
