@@ -4,6 +4,7 @@ import itertools
 
 import pytest
 
+from civicloop import wording_test
 from civicloop.wording import resident_view, update_line
 
 BASE = {"reference": "CL-2026-001001", "problem": "Water pooling on the road", "status": "RECEIVED", "team": "the water team",
@@ -44,3 +45,37 @@ def test_team_note_appears_only_when_the_request_is_closed() -> None:
 @pytest.mark.req("FR-11")
 def test_unknown_steps_are_left_out_of_the_updates() -> None:
     assert update_line("something.internal", to_division="WATER", team="the water team") is None
+
+
+TRUTH = {"cancelled": ("NOT_FOUND", "REPORT_WITH_DETAIL"), "duplicate": ("JOINED", "NOTHING"),
+         "wrong-division": ("MOVED", "NOTHING"), "completed": ("DONE", "NOTHING")}
+
+
+@pytest.mark.req("FR-11")
+@pytest.mark.parametrize(("happened", "following", "sure", "score"), [
+    ("NOT_FOUND", "REPORT_IF_BACK", "SOMEWHAT", "CORRECT"), ("REFUSED", "NOTHING", "VERY", "CONFIDENT_WRONG"),
+    ("REFUSED", "NOTHING", "NOT", "UNSURE"), ("CANNOT_TELL", "ASK", "VERY", "UNSURE"), ("NOT_FOUND", "NOTHING", "VERY", "CONFIDENT_WRONG")])
+def test_answers_are_scored_as_the_test_plan_says(happened: str, following: str, sure: str, score: str) -> None:
+    assert wording_test.score("cancelled", happened, following, sure) == score
+
+
+@pytest.mark.req("FR-11")
+def test_online_wording_test_saves_real_answers_only_as_codes(api) -> None:
+    api.db.execute("TRUNCATE product.test_answer, product.test_participant")
+    versions = set()
+    for n in range(2):
+        test = api.http.post("/public/v1/wording-test").raise_for_status().json()
+        assert "CORRECT" not in str(test)                                     # the page never learns the answers
+        versions.add(test["cards"][0]["headline"])
+        for scenario, (happened, following) in TRUTH.items():
+            body = {"token": test["token"], "scenario": scenario, "happened": happened, "next": following, "sure": "VERY", "seconds": 9}
+            for _ in range(2):                                                # a double click counts once
+                assert api.http.post("/public/v1/wording-test/answers", json=body).status_code == 204
+        end = {"token": test["token"], "reported_before": True, "seen_before": n == 1, "comment": "Clear enough"}
+        assert api.http.post("/public/v1/wording-test/end", json=end).status_code == 204
+    assert versions == {"Cancelled", "Closed. The work was not done"}          # one person in each group
+    assert api.db.execute("SELECT count(*) AS n FROM product.test_answer WHERE data_class = 'REAL'").fetchone()["n"] == 8
+    # Someone who already knew the project is left out of the report.
+    assert api.db.execute("SELECT count(*) AS n FROM report.fact_test_answer").fetchone()["n"] == 4
+    assert "Clear enough" in wording_test.results(api.db)
+    assert api.http.post("/public/v1/wording-test/end", json=end | {"token": "nonsense"}).status_code == 401

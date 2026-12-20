@@ -229,3 +229,17 @@ dialog form { display: grid; gap: 16px; margin-top: 12px; }
   .bars { grid-template-columns: 1fr; gap: 2px; } .bars .run { margin-bottom: 8px; }
   .answer { gap: 10px; } .answer dd { font-size: 1.4rem; }
 }
+
+/* wording test */
+.test { max-width: 760px; margin: -22px auto 0; position: relative; } .test h2 { outline: 0; font-size: 1.45rem; display: block; }
+.test .progress { color: var(--soft); font-size: .93rem; font-weight: 600; margin: 0 0 4px; }
+.test .plain { list-style: disc; padding-left: 1.2em; margin-top: 10px; display: grid; gap: 6px; max-width: 64ch; }
+.message-card { border: 1.5px solid var(--line); border-radius: 12px; padding: 20px 24px; margin-top: 18px; }
+.message-card .about { color: var(--soft); margin-bottom: 10px; } .message-card .headline { margin-bottom: 4px; }
+.message-card dt { font-size: .86rem; color: var(--soft); margin-top: 12px; }
+.test fieldset { margin-top: 22px; } .test legend { font-weight: 700; padding: 0; margin-bottom: 8px; }
+.test fieldset label { display: flex; gap: 10px; align-items: flex-start; padding: 9px 12px 7px; border: 1px solid var(--line); border-radius: 8px; margin-top: 6px; cursor: pointer; }
+.test fieldset label:hover { border-color: var(--soft); } .test fieldset label:has(:checked) { border-color: var(--navy); background: var(--blue-bg); }
+.test input[type=radio] { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--navy); flex: none; }
+.test .comment { display: grid; gap: 6px; margin-top: 22px; font-weight: 700; } .test textarea { font: inherit; font-weight: 400; padding: 10px 12px; border: 1.5px solid var(--soft); border-radius: 8px; resize: vertical; }
+.test small { font-weight: 400; color: var(--soft); }

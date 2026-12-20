@@ -94,3 +94,23 @@ def test_saved_copy_works_without_the_service(tmp_path, page) -> None:
         page.wait_for_selector("text=Vancouver publishes a reason")
         assert "500,269" in page.inner_text("main")
         server.shutdown()
+
+
+@pytest.mark.req("FR-11")
+def test_wording_test_can_be_finished_in_the_browser(page, api) -> None:
+    api.db.execute("TRUNCATE product.test_answer, product.test_participant")
+    page.goto(f"{api.world.api}/wording-test.html")
+    page.get_by_role("button", name="Start").click()
+    for _ in range(4):
+        page.get_by_role("button", name="I’ve read it").click()
+        assert page.locator(".message-card").count() == 0      # answered from memory
+        for question in ("happened", "next", "sure"):
+            page.locator(f"input[name={question}]").first.check()
+        page.locator("form button").click()
+    page.locator("input[name=reported]").first.check()
+    page.locator("input[name=seen]").last.check()
+    page.get_by_role("button", name="Finish").click()
+    page.get_by_text("Your answers are saved").wait_for()
+    row = api.db.execute("""SELECT count(*) AS n, bool_and(p.finished_at IS NOT NULL) AS finished
+        FROM product.test_answer JOIN product.test_participant p USING (participant)""").fetchone()
+    assert (row["n"], row["finished"]) == (4, True)

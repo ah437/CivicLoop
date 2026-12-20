@@ -90,6 +90,7 @@ def main(argv: list[str] | None = None) -> None:
     pr.add_argument("--cases", type=int, default=2000)
     pr.add_argument("--seed", type=int, default=311)
     sub.add_parser("sample-data", help="add labelled sample rows, so the report has something to show")
+    sub.add_parser("wording-results", help="show what real people answered in the online wording test")
     a = p.parse_args(argv)
 
     if a.command == "setup":
@@ -132,6 +133,9 @@ def main(argv: list[str] | None = None) -> None:
         elif a.command == "process-test":
             from . import process_test
             print(process_test.run(conn, a.cases, a.seed))
+        elif a.command == "wording-results":
+            from . import wording_test
+            print(wording_test.results(conn))
         elif a.command == "sample-data":
             from . import sample_data
             print(sample_data.load(conn))
