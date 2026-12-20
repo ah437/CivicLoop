@@ -4,7 +4,7 @@ name: civicloop
 
 x-app: &app
   image: civicloop:local
-  build: .
+  pull_policy: never        # built once, by the setup service below
   restart: unless-stopped
   read_only: true
   tmpfs: [/tmp]
@@ -45,6 +45,7 @@ services:
 
   setup:
     <<: *app
+    build: .                # the only build: several services building one image at once fails on older Docker
     restart: "no"
     command: [sh, -c, "civicloop setup && civicloop load-open-data && civicloop process-test && civicloop sample-data"]
     environment:
