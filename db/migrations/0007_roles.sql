@@ -8,8 +8,7 @@ GRANT USAGE ON SCHEMA ref, core, msg, sec, ops, product, opendata, lab, report T
 GRANT SELECT ON ALL TABLES IN SCHEMA ref, core, msg, sec, ops, product, opendata, lab, report TO cl_app;
 GRANT INSERT, UPDATE ON core.request, core.work_order, msg.inbox, msg.outbox, ops.worker_heartbeat,
                         product.page_count TO cl_app;
-GRANT INSERT ON core.event, msg.delivery_attempt, msg.reconciliation, sec.audit, ops.health_check,
-                lab.delivery_test, lab.process_case TO cl_app;
+GRANT INSERT ON core.event, msg.delivery_attempt, msg.reconciliation, sec.audit, ops.health_check TO cl_app;
 GRANT UPDATE (last_used_at) ON sec.api_client TO cl_app;
 GRANT UPDATE (failed_attempts, locked_until, last_login_at) ON sec.operator TO cl_app;
 GRANT USAGE ON ALL SEQUENCES IN SCHEMA core, msg, sec, ops TO cl_app;

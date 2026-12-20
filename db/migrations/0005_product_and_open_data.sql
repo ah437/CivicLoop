@@ -68,12 +68,3 @@ CREATE TABLE lab.process_case (
     handovers         smallint NOT NULL,
     PRIMARY KEY (rule_set, case_no)
 );
-CREATE TABLE lab.delivery_test (
-    run_at         timestamptz NOT NULL DEFAULT now(),
-    design         text NOT NULL CHECK (design IN ('SIMPLE', 'PLANNED')),
-    cases          integer NOT NULL,
-    messages       integer NOT NULL,
-    wrong_state    integer NOT NULL,
-    extra_orders   integer NOT NULL,
-    PRIMARY KEY (run_at, design)
-);
