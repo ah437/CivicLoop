@@ -1,8 +1,10 @@
 """The background program: sends messages, checks health and compares systems."""
 
 import os
+import pathlib
 import signal
 import socket
+import tempfile
 import threading
 import time
 
@@ -25,6 +27,7 @@ def heartbeat(pool: ConnectionPool, worker_id: str) -> None:
     with transaction(pool) as conn:
         conn.execute("""INSERT INTO ops.worker_heartbeat VALUES (%s, now())
             ON CONFLICT (worker_id) DO UPDATE SET seen_at = now()""", (worker_id,))
+    (pathlib.Path(tempfile.gettempdir()) / "worker-alive").touch()   # read by the container's health check
 
 
 def check_health(pool: ConnectionPool, crm: SalesforceClient, work: ServiceNowClient) -> None:

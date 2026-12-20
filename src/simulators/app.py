@@ -220,7 +220,7 @@ def servicenow(w: World) -> APIRouter:
         w.gate("WORK", authorization, raw)
         renamed = w.faults.hit("WORK", "rename_field", raw)
         given = {k: v for k, v in json.loads(raw).items() if k in ORDER_FIELDS and not (renamed and k == "correlation_id")}
-        row = dict.fromkeys(ORDER_FIELDS) | given | {"sys_id": secrets.token_hex(16), "state": "1", "sys_mod_count": 0,
+        row: dict[str, Any] = dict.fromkeys(ORDER_FIELDS) | given | {"sys_id": secrets.token_hex(16), "state": "1", "sys_mod_count": 0,
                                                      "sys_created_on": now()}
         w.store.put("order", row["sys_id"], row)
         if not renamed:

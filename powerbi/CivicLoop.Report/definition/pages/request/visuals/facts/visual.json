@@ -107,11 +107,11 @@
                       "Entity": "Request"
                     }
                   },
-                  "Property": "Trace ID"
+                  "Property": "Trace id"
                 }
               },
-              "queryRef": "Request.Trace ID",
-              "nativeQueryRef": "Trace ID"
+              "queryRef": "Request.Trace id",
+              "nativeQueryRef": "Trace id"
             },
             {
               "field": {
