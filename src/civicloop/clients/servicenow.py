@@ -46,7 +46,8 @@ class ServiceNowClient(OAuthClient):
         # Look first. If an earlier reply was lost, the order is already there.
         if row := self._find(p["correlation_id"]):
             return CallResult(200, row["sys_id"])
-        r = self.call("POST", self._path, json={
+        # Lets us give the team's name. Without it ServiceNow expects the group's sys_id and saves nothing.
+        r = self.call("POST", self._path, params={"sysparm_input_display_value": "true"}, json={
             "correlation_id": p["correlation_id"],
             "correlation_display": "CivicLoop 311",
             "short_description": p["request_type"],

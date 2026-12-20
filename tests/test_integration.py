@@ -87,7 +87,8 @@ def test_lost_reply_does_not_create_a_second_order(one, eventually) -> None:
     results = one.db.execute("""SELECT a.result FROM msg.delivery_attempt a JOIN msg.outbox o ON o.id = a.outbox_id
         WHERE operation = 'create_order' ORDER BY a.id""").fetchall()
     assert [r["result"] for r in results] == ["RETRY", "SENT"]
-    assert len(one.world.records.store.all("order")) == 1
+    [order] = one.world.records.store.all("order")
+    assert order["assignment_group"] == "CivicLoop Solid Waste"
 
 
 @pytest.mark.req("NFR-02")

@@ -23,7 +23,7 @@ class Target(Protocol):
 # stream, because sending a newer state and then replaying an old one would undo it.
 _CLAIM = """
 SELECT o.* FROM msg.outbox o
-WHERE o.state = 'PENDING' AND o.next_attempt_at <= clock_timestamp()
+WHERE o.state = 'PENDING' AND o.next_attempt_at <= now()
   AND NOT EXISTS (SELECT 1 FROM msg.outbox e WHERE e.stream_key = o.stream_key AND e.id < o.id
                     AND e.state IN ('PENDING', 'PARKED'))
 ORDER BY o.next_attempt_at, o.id

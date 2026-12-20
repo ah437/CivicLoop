@@ -1,1 +1,6 @@
 incident_id,title,kind,date,started_at,detected_at,resolved_at,minutes_to_detect,minutes_to_resolve,root_cause
+1,Replaced work order stayed open,REAL,2026-12-20,2026-12-20T16:15:09,2026-12-20T16:17:20,2026-12-20T16:20:55,2.2,5.8,"The old team kept working after the move, and nobody told its system again"
+2,"Server lost, restored from backup",DRILL,2026-12-20,2026-12-20T16:53:59,2026-12-20T16:53:59,2026-12-20T16:54:20,0,0.4,Database volume deleted on purpose
+3,Salesforce refuses sign-in,DRILL,2026-12-20,2026-12-20T16:55:36,2026-12-20T16:55:37,2026-12-20T16:56:07,0,0.5,Token refused twice in a row
+4,ServiceNow stops answering,DRILL,2026-12-20,2026-12-20T16:56:08,2026-12-20T16:56:09,2026-12-20T16:57:17,0,1.2,503 from every call for 45 seconds
+5,ServiceNow renames a field,DRILL,2026-12-20,2026-12-20T16:57:18,2026-12-20T16:57:19,2026-12-20T16:57:49,0,0.5,"correlation_id no longer existed, so ServiceNow ignored it"

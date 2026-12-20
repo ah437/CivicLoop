@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CivicLoop_Withdrawn__c</fullName>
+    <description>Tick when the resident no longer needs the request</description>
+    <label>Withdrawn by Resident</label>
+    <defaultValue>false</defaultValue>
+    <type>Checkbox</type>
+</CustomField>

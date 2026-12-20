@@ -1,6 +1,6 @@
 """What a resident reads. This is the product: say what happened, why, and what to do next.
 
-Wording version B. Version A (the first draft) is kept in docs/product/wording-test.md.
+This is wording version B. docs/product/wording-test.md compares it with a plain system wording (A).
 """
 
 from typing import Any

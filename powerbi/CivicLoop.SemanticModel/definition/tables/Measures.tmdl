@@ -85,7 +85,7 @@ table Measures
 		lineageTag: 931d7ac9-acd1-56af-ae53-7bf893740498
 
 	/// Turns to Real sessions only when no SAMPLE rows are in view
-	measure 'Where the answers come from' = IF(CALCULATE([Answers], 'Test answer'[Data class] = "SAMPLE") > 0, "SAMPLE: invented answers", IF([Answers] = 0, "No sessions yet", "Real sessions"))
+	measure 'Where the answers come from' = IF(CALCULATE([Answers], 'Test answer'[Data class] = "SAMPLE") > 0, "SAMPLE", IF([Answers] = 0, "No sessions yet", "Real sessions"))
 		displayFolder: Product
 		lineageTag: 1eb0cee1-f3cd-56e6-bed1-c82d5c00ab36
 

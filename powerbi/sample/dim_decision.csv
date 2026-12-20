@@ -1,6 +1,6 @@
 id,date,decision,title,evidence
 D-01,2026-12-20,BUILD,Explain why a request closed,"51,669 requests in Toronto's 2025 file are cancelled and the file gives no reason. Vancouver publishes one."
 D-02,2026-12-20,STOP,Build another status tracker,Toronto already has one. A second tracker would not answer the question residents are left with.
-D-03,2026-12-20,BUILD,Keep one reference number when a request changes teams,The City's June 2026 report says residents lose track when duplicate or misdirected requests are cancelled.
+D-03,2026-12-20,BUILD,Keep one reference number when a request changes teams,The City's June 2026 report says customers often cannot see progress on duplicate or reassigned requests.
 D-04,2026-12-20,CHANGE,Tell the old team again if it keeps working,Defect 1. Reconciliation found a replaced work order still open.
 D-05,2026-12-20,DEFER,Text messages and email,Wording must be tested with people first. Sending unclear words faster does not help.

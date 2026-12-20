@@ -214,12 +214,15 @@ def servicenow(w: World) -> APIRouter:
 
     @r.post(path, status_code=201)
     async def create(request: Request, authorization: Annotated[str, Header()] = "") -> dict:
-        return await run_in_threadpool(_create, (await request.body()).decode(), authorization)
+        by_name = request.query_params.get("sysparm_input_display_value") == "true"
+        return await run_in_threadpool(_create, (await request.body()).decode(), authorization, by_name)
 
-    def _create(raw: str, authorization: str) -> dict:
+    def _create(raw: str, authorization: str, by_name: bool) -> dict:
         w.gate("WORK", authorization, raw)
         renamed = w.faults.hit("WORK", "rename_field", raw)
         given = {k: v for k, v in json.loads(raw).items() if k in ORDER_FIELDS and not (renamed and k == "correlation_id")}
+        if not by_name:
+            given["assignment_group"] = None   # a name is not a sys_id, so the real product leaves this empty
         row: dict[str, Any] = dict.fromkeys(ORDER_FIELDS) | given | {"sys_id": secrets.token_hex(16), "state": "1", "sys_mod_count": 0,
                                                      "sys_created_on": now()}
         w.store.put("order", row["sys_id"], row)

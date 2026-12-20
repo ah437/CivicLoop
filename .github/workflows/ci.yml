@@ -75,7 +75,7 @@ jobs:
         run: |
           test "$(docker compose ps --format json | jq -rs '[.[] | .Publishers[]? | select(.PublishedPort > 0) | .PublishedPort] | unique | join(",")')" = 8080
           test "$(curl -s -o /dev/null -w '%{http_code}' -X POST localhost:8080/control/faults)" != 201
-      - name: 40 reports a minute for 2 minutes, with the outside systems failing now and then
+      - name: 40 reports a minute for 2 minutes, twice the target, 1 in 20 during an outage
         run: |
           docker compose cp scripts/load_test.py api:/tmp/load_test.py || docker compose exec -T api sh -c 'cat > /tmp/load_test.py' < scripts/load_test.py
           docker compose exec -T -e REPORT_DATABASE_URL="postgresql://civicloop_report:$(grep ^REPORT_DB_PASSWORD= .env | cut -d= -f2-)@db:5432/civicloop" api \
