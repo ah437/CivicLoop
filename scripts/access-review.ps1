@@ -33,7 +33,7 @@ $ports = Get-AzNetworkSecurityGroup -ResourceGroupName $ResourceGroup | ForEach-
 }
 
 $all = @($people) + @($ports)
-$all | Export-Csv -Path $OutFile -NoTypeInformation
+$all | Export-Csv -Path $OutFile -NoTypeInformation:($PSVersionTable.PSVersion.Major -lt 6)
 $all | Format-Table -AutoSize
 $found = @($all | Where-Object Finding)
 Write-Output "$($all.Count) entries, $($found.Count) to act on. Saved to $OutFile"
