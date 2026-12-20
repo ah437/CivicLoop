@@ -1,0 +1,89 @@
+/// One row for each message sent to another system
+table Message
+	lineageTag: 0c565304-a4bf-589b-adff-a144e96e37bb
+
+	column 'Message id'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7ee41f4d-af89-54a7-9d89-18f8d73a3178
+		summarizeBy: none
+		sourceColumn: Message id
+
+	column Reference
+		dataType: string
+		lineageTag: 241565e1-8f92-5bf5-9a08-891a47cc29e8
+		summarizeBy: none
+		sourceColumn: Reference
+
+	column 'Scenario key'
+		dataType: string
+		isHidden
+		lineageTag: 9ffc05c6-6fa9-509b-8819-0f5160cc6102
+		summarizeBy: none
+		sourceColumn: Scenario key
+
+	column 'System key'
+		dataType: string
+		isHidden
+		lineageTag: 720f4010-3273-5491-abeb-7a5ddd7a4cd7
+		summarizeBy: none
+		sourceColumn: System key
+
+	column Operation
+		dataType: string
+		lineageTag: 11324cac-5819-5c83-a162-6cfe7cf3553e
+		summarizeBy: none
+		sourceColumn: Operation
+
+	column State
+		dataType: string
+		lineageTag: e8e4d1df-54de-57cc-b499-097ccd27c2d6
+		summarizeBy: none
+		sourceColumn: State
+
+	column Attempts
+		dataType: int64
+		formatString: 0
+		lineageTag: 36152d75-4e98-5b9e-97a4-b5c585569b79
+		summarizeBy: none
+		sourceColumn: Attempts
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 37e9032f-eb7a-59cf-9e52-833cabe5100e
+		summarizeBy: none
+		sourceColumn: Date
+
+	column 'Created at'
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn:ss
+		lineageTag: 00aa1a86-0c09-54d0-b5e0-b68d55c9ec5c
+		summarizeBy: none
+		sourceColumn: Created at
+
+	column 'Seconds to send'
+		dataType: double
+		lineageTag: f9f2b12c-dfb5-59af-a260-c1bd62ad07a4
+		summarizeBy: none
+		sourceColumn: Seconds to send
+
+	column 'Within target'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 50308c78-c986-537e-8d42-0c8ffb8a417d
+		summarizeBy: none
+		sourceColumn: Within target
+
+	column 'Last error'
+		dataType: string
+		lineageTag: 204edf30-bd4a-54f3-9e7e-ace56e74e403
+		summarizeBy: none
+		sourceColumn: Last error
+
+	partition Message = m
+		mode: import
+		source = Load("fact_message", {{"message_id", Int64.Type, "Message id"}, {"reference", type text, "Reference"}, {"scenario_key", type text, "Scenario key"}, {"system_key", type text, "System key"}, {"operation", type text, "Operation"}, {"state", type text, "State"}, {"attempts", Int64.Type, "Attempts"}, {"date", type date, "Date"}, {"created_at", type datetime, "Created at"}, {"seconds_to_send", type number, "Seconds to send"}, {"within_target", Int64.Type, "Within target"}, {"last_error", type text, "Last error"}})

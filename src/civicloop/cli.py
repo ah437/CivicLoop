@@ -111,6 +111,7 @@ def main(argv: list[str] | None = None) -> None:
             sys.exit(1 if faults else 0)
         return pool.close()
 
+    failure = None    # exit only after the connection closes: leaving early would undo the change
     with psycopg.connect(_admin_url()) as conn:
         if a.command == "create-client":
             secret = secrets.token_urlsafe(32)
@@ -121,10 +122,10 @@ def main(argv: list[str] | None = None) -> None:
             print("ready:", a.username)
         elif a.command == "disable-operator":
             n = conn.execute("UPDATE sec.operator SET active = false WHERE username = %s", (a.username,)).rowcount
-            sys.exit(None if n else f"no user called {a.username}")
+            failure = None if n else f"no user called {a.username}"
         elif a.command == "replay":
             from .outbox import replay
-            sys.exit(None if replay(conn, a.outbox_id, f"cli:{getpass.getuser()}") else "that message is not parked")
+            failure = None if replay(conn, a.outbox_id, f"cli:{getpass.getuser()}") else "that message is not parked"
         elif a.command == "load-open-data":
             from .opendata import load
             print("\n".join(load.load_folder(conn, a.folder)))
@@ -134,6 +135,8 @@ def main(argv: list[str] | None = None) -> None:
         elif a.command == "sample-data":
             from . import sample_data
             print(sample_data.load(conn))
+    if failure:
+        sys.exit(failure)
 
 
 if __name__ == "__main__":

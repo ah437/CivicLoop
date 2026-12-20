@@ -1,0 +1,7 @@
+scenario_key,scenario,sort_order
+completed,Completed,1
+duplicate,Duplicate,2
+wrong-division,Wrong division,3
+cancelled,Cancelled,4
+system-down,System down,5
+none,Not a demo,6

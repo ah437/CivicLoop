@@ -1,0 +1,41 @@
+/// Health checks, by day and component
+table Health
+	lineageTag: 72e48732-cbfd-52e4-95f3-078deeace80e
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: cf63778d-8cc5-5f3c-a51a-233eeea80876
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Component
+		dataType: string
+		lineageTag: 310a03b4-5266-5258-b240-32380b0b49a9
+		summarizeBy: none
+		sourceColumn: Component
+
+	column Checks
+		dataType: int64
+		formatString: 0
+		lineageTag: 3a419b7e-d3fa-599f-8f4f-7dea44222bf7
+		summarizeBy: none
+		sourceColumn: Checks
+
+	column 'Healthy checks'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5bea8c6e-d7d2-578c-aaae-0c65d1c1f07b
+		summarizeBy: none
+		sourceColumn: Healthy checks
+
+	column 'Average ms'
+		dataType: double
+		lineageTag: a82b3204-9671-5a30-89b2-441f946ae68d
+		summarizeBy: none
+		sourceColumn: Average ms
+
+	partition Health = m
+		mode: import
+		source = Load("fact_service_day", {{"date", type date, "Date"}, {"component", type text, "Component"}, {"checks", Int64.Type, "Checks"}, {"healthy_checks", Int64.Type, "Healthy checks"}, {"average_ms", type number, "Average ms"}})

@@ -1,0 +1,30 @@
+/// Sample reads the CSV files. Database reads the reporting views
+expression Source = "Sample" meta [IsParameterQuery = true, List = {"Sample", "Database"}, DefaultValue = "Sample", Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: e898f36c-01fa-5f7e-93c7-79bfaf53746d
+
+/// Where the sample files are
+expression SampleUrl = "https://raw.githubusercontent.com/ah437/CivicLoop/main/powerbi/sample/" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 95e2082f-131e-5c90-8ac6-975490e0dc64
+
+/// PostgreSQL server, used when Source is Database
+expression Server = "localhost:5432" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 8dfccce5-029a-5292-bade-bd52c71733db
+
+/// Database name, used when Source is Database
+expression Database = "civicloop" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: d7043a74-9f8a-5ccd-8085-fbc1b8665186
+
+/// Reads one reporting view or one sample file, keeps the listed columns, and gives them a type and a friendly name
+expression Load =
+		(item as text, columns as list) as table =>
+		let
+			Raw = if Source = "Database"
+				then PostgreSQL.Database(Server, Database){[Schema = "report", Item = item]}[Data]
+				else Table.PromoteHeaders(Csv.Document(Web.Contents(SampleUrl, [RelativePath = item & ".csv"]), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]), [PromoteAllScalars = true]),
+			Kept = Table.SelectColumns(Raw, List.Transform(columns, each _{0})),
+			Blanks = if Source = "Database" then Kept else Table.ReplaceValue(Kept, "", null, Replacer.ReplaceValue, Table.ColumnNames(Kept)),
+			Typed = Table.TransformColumnTypes(Blanks, List.Transform(columns, each {_{0}, _{1}}), "en-US"),
+			Named = Table.RenameColumns(Typed, List.Transform(columns, each {_{0}, _{2}}))
+		in
+			Named
+	lineageTag: 847f81e9-02c8-5705-b829-67e5a23c2d83

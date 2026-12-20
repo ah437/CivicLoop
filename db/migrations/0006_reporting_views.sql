@@ -7,7 +7,7 @@ CREATE VIEW report.dim_date AS
 SELECT d::date AS date, extract(year FROM d)::int AS year, extract(month FROM d)::int AS month_no,
        to_char(d, 'Mon YYYY') AS month, to_char(d, 'YYYY-MM') AS month_key,
        date_trunc('week', d)::date AS week_start
-FROM generate_series(date '2026-12-01', (current_date + interval '1 month')::date, interval '1 day') d;
+FROM generate_series(date '2026-11-15', (current_date + interval '1 month')::date, interval '1 day') d;
 
 -- One row per outside system.
 CREATE VIEW report.dim_system AS

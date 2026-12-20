@@ -1,0 +1,1 @@
+incident_id,title,kind,date,started_at,detected_at,resolved_at,minutes_to_detect,minutes_to_resolve,root_cause

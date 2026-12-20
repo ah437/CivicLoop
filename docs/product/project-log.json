@@ -1,1 +1,13 @@
-{"releases":[],"decisions":[],"incidents":[]}
+{
+ "releases": [
+  {"version": "1.0.0", "date": "2026-12-20", "summary": "Five scenarios, three views, operations page, simulators, Power BI project"}
+ ],
+ "decisions": [
+  {"id": "D-01", "date": "2026-12-20", "decision": "BUILD", "title": "Explain why a request closed", "evidence": "51,669 requests in Toronto's 2025 file are cancelled and the file gives no reason. Vancouver publishes one."},
+  {"id": "D-02", "date": "2026-12-20", "decision": "STOP", "title": "Build another status tracker", "evidence": "Toronto already has one. A second tracker would not answer the question residents are left with."},
+  {"id": "D-03", "date": "2026-12-20", "decision": "BUILD", "title": "Keep one reference number when a request changes teams", "evidence": "The City's June 2026 report says residents lose track when duplicate or misdirected requests are cancelled."},
+  {"id": "D-04", "date": "2026-12-20", "decision": "CHANGE", "title": "Tell the old team again if it keeps working", "evidence": "Defect 1. Reconciliation found a replaced work order still open."},
+  {"id": "D-05", "date": "2026-12-20", "decision": "DEFER", "title": "Text messages and email", "evidence": "Wording must be tested with people first. Sending unclear words faster does not help."}
+ ],
+ "incidents": []
+}

@@ -13,6 +13,7 @@ import random
 from dataclasses import astuple, dataclass
 
 import psycopg
+from psycopg.rows import tuple_row
 
 from .rules import Action, OrderState, Outcome, WorkEvent, WorkMessage, decide_work
 
@@ -79,6 +80,6 @@ def run(conn: psycopg.Connection, n: int = 2000, seed: int = 311) -> str:
         for rules in (current, proposed):
             for case in mixed:
                 copy.write_row(astuple(rules(*case)))
-    rows = conn.execute("""SELECT rule_set, count(*), count(*) FILTER (WHERE reference_kept), count(*) FILTER (WHERE reason_given)
+    rows = conn.cursor(row_factory=tuple_row).execute("""SELECT rule_set, count(*), count(*) FILTER (WHERE reference_kept), count(*) FILTER (WHERE reason_given)
         FROM lab.process_case GROUP BY 1 ORDER BY 1""").fetchall()
     return "\n".join(f"{r[0]:<9} {r[1]:,} cases | kept one reference: {r[2]:,} | told the reason: {r[3]:,}" for r in rows)

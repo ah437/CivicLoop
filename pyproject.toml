@@ -47,6 +47,7 @@ ignore = ["S101", "S105", "B008", "E501"]
 "src/civicloop/{process_test,sample_data}.py" = ["S311"]
 "src/civicloop/outbox.py" = ["S311"]
 "src/civicloop/opendata/*" = ["S310"]
+"scripts/*" = ["S311", "S603", "S607"]
 
 [tool.mypy]
 python_version = "3.12"

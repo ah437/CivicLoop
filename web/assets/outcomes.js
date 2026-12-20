@@ -26,8 +26,8 @@ try {
   const types = t.by_type.filter((r) => r.requests >= 2000).map((r) => ({ ...r, size: r.cancelled / r.requests }))
     .sort((a, b) => b.size - a.size).slice(0, 10);
   $("#toronto").replaceChildren(h("div", { class: "two" },
-    h("section", { class: "sheet" }, h("h2", {}, `${number(cancelled)} of Toronto’s 2025 requests say only “Cancelled”`),
-      h("p", {}, `That is ${percent(cancelled, total)} of ${number(total)} requests residents made. The file has no column that says why.`),
+    h("section", { class: "sheet" }, h("h2", {}, `${number(cancelled)} of Toronto’s 2025 requests were cancelled, with no reason given`),
+      h("p", {}, `That is ${percent(cancelled, total)} of ${number(total)} requests residents made. The file has no column for a reason.`),
       bars(t.by_status, total, { mark: "Cancelled" }), source(t.source)),
     h("section", { class: "sheet" }, h("h2", {}, "Where cancelling is most common"),
       h("p", {}, "Share cancelled, among the most-used request types with at least 2,000 requests. A high share is not proof of a problem: some reports are duplicates, and some get fixed first. The file does not say which."),

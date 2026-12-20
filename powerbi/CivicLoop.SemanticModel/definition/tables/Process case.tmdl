@@ -1,0 +1,57 @@
+/// The same invented cases under two sets of rules. Not a forecast of 311 performance
+table 'Process case'
+	lineageTag: 8d5393a4-77e5-5359-b808-c222952c876d
+
+	column 'Rule set'
+		dataType: string
+		lineageTag: a373e8d8-cc3a-52c4-92fd-22cd10ecc43e
+		summarizeBy: none
+		sourceColumn: Rule set
+
+	column 'Case no'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: aeea6996-6a39-5291-8ccf-d60a8cb5ac63
+		summarizeBy: none
+		sourceColumn: Case no
+
+	column Path
+		dataType: string
+		lineageTag: 08943200-733d-5e28-bd76-19751a66f332
+		summarizeBy: none
+		sourceColumn: Path
+
+	column 'Reference kept'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 88a610fb-628d-5425-88c8-88f2cfad54f4
+		summarizeBy: none
+		sourceColumn: Reference kept
+
+	column 'Reason given'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3230063f-1070-583f-9989-ea30eac2b4c8
+		summarizeBy: none
+		sourceColumn: Reason given
+
+	column 'Resident messages'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3c4d9801-1cde-5b6d-96c3-1d376ce759cb
+		summarizeBy: none
+		sourceColumn: Resident messages
+
+	column Handovers
+		dataType: int64
+		formatString: 0
+		lineageTag: bf9a9bce-b763-586c-bc26-841840e0a6d6
+		summarizeBy: none
+		sourceColumn: Handovers
+
+	partition 'Process case' = m
+		mode: import
+		source = Load("fact_process_case", {{"rule_set", type text, "Rule set"}, {"case_no", Int64.Type, "Case no"}, {"path", type text, "Path"}, {"reference_kept", Int64.Type, "Reference kept"}, {"reason_given", Int64.Type, "Reason given"}, {"resident_messages", Int64.Type, "Resident messages"}, {"handovers", Int64.Type, "Handovers"}})

@@ -1,0 +1,20 @@
+#cloud-config
+# First start of the server: updates, Docker, the PostgreSQL client and a host firewall.
+package_update: true
+package_upgrade: true
+packages: [docker.io, docker-compose-v2, postgresql-client, git, jq, certbot, unattended-upgrades, ufw]
+write_files:
+  - path: /etc/cron.d/civicloop
+    content: |
+      15 7 * * * azureuser cd /opt/civicloop && ./scripts/backup.sh >> /var/log/civicloop-backup.log 2>&1
+      */5 * * * * azureuser cd /opt/civicloop && ./scripts/watch.sh >> /var/log/civicloop-watch.log 2>&1
+runcmd:
+  - usermod -aG docker azureuser
+  - install -d -o azureuser -g azureuser /opt/civicloop /var/www/certbot
+  - touch /var/log/civicloop-backup.log /var/log/civicloop-watch.log
+  - chown azureuser /var/log/civicloop-backup.log /var/log/civicloop-watch.log
+  - ufw default deny incoming
+  - ufw allow 22/tcp
+  - ufw allow 80/tcp
+  - ufw allow 443/tcp
+  - ufw --force enable

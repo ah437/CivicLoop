@@ -1,0 +1,86 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "notes",
+  "position": {
+    "x": 800,
+    "y": 358,
+    "z": 3660,
+    "height": 344,
+    "width": 465,
+    "tabOrder": 716800
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "How to read this page",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "fontWeight": "bold",
+                      "color": "#1D2758"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "CURRENT follows the City’s June 2026 description: duplicate and misdirected requests are often cancelled.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#4B5580"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "PROPOSED runs each case through the service’s real rules.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#4B5580"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The cancelled share comes from Toronto’s 2025 file. The shares of duplicate and misdirected cases are assumptions, because nobody publishes them.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#4B5580"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'How to read this page'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

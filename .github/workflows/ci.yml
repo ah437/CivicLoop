@@ -1,0 +1,96 @@
+name: CI
+on:
+  push: { branches: [main, "build/**"] }
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: "ci-${{ github.ref }}", cancel-in-progress: true }
+
+jobs:
+  checks:
+    name: Code, documents and Power BI files
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip }
+      - run: pip install -e '.[dev]'
+      - run: ruff check .
+      - run: mypy
+      - run: shellcheck scripts/*.sh
+      - run: python scripts/traceability.py --check
+      - run: python scripts/check_powerbi.py
+      - run: python scripts/check_links.py
+      - name: Azure definition compiles
+        run: az bicep build --file infra/azure/main.bicep --stdout > /dev/null
+      - name: PowerShell script has no errors
+        shell: pwsh
+        run: |
+          Install-Module PSScriptAnalyzer -Force -Scope CurrentUser
+          $found = Invoke-ScriptAnalyzer scripts/access-review.ps1 -Severity Error, Warning
+          $found | Format-Table -AutoSize
+          if ($found) { exit 1 }
+
+  tests:
+    name: Tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env: { POSTGRES_PASSWORD: postgres }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U postgres" --health-interval 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip }
+      - run: pip install -e '.[dev]'
+      - run: playwright install --with-deps chromium
+      - name: Everything, including the 2,000-case failure test
+        run: pytest --cov --cov-fail-under=85 | tee results.txt
+      - name: Summary
+        if: always()
+        run: |
+          { echo '```'; grep -E "seed|simple design|this service|^TOTAL|passed|failed" results.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+  containers:
+    name: Start from nothing, load, back up, lose the database, restore
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start, exactly as the README says
+        run: |
+          python3 scripts/make_env.py
+          docker compose up --build --detach --wait
+          curl -fsS localhost:8080/readyz
+      - name: One demonstration through the public address
+        run: |
+          run=$(curl -fsS localhost:8080/public/v1/demo-runs -H 'Content-Type: application/json' -d '{"scenario":"wrong-division"}' | jq -r .run_id)
+          for _ in $(seq 30); do sleep 1; curl -fsS "localhost:8080/public/v1/demo-runs/$run" > run.json; jq -e .finished run.json > /dev/null && break; done
+          jq -e '.finished and .requests[0].process.handovers == 1' run.json
+      - name: Only the web server has a public port
+        run: |
+          test "$(docker compose ps --format json | jq -rs '[.[] | .Publishers[]? | select(.PublishedPort > 0) | .PublishedPort] | unique | join(",")')" = 8080
+          test "$(curl -s -o /dev/null -w '%{http_code}' -X POST localhost:8080/control/faults)" != 201
+      - name: 40 reports a minute for 2 minutes, with the outside systems failing now and then
+        run: |
+          docker compose cp scripts/load_test.py api:/tmp/load_test.py || docker compose exec -T api sh -c 'cat > /tmp/load_test.py' < scripts/load_test.py
+          docker compose exec -T -e REPORT_DATABASE_URL="postgresql://civicloop_report:$(grep ^REPORT_DB_PASSWORD= .env | cut -d= -f2-)@db:5432/civicloop" api \
+            python /tmp/load_test.py --per-minute 40 --minutes 2
+      - name: Back up, delete the database, restore
+        run: |
+          ./scripts/backup.sh
+          before=$(docker compose exec -T db psql -U postgres civicloop -Atc 'SELECT count(*) FROM core.request')
+          docker compose down
+          docker volume rm civicloop_db
+          CONFIRM=yes ./scripts/restore.sh "$(find backups -name '*.dump' | sort | tail -1)" | tee -a "$GITHUB_STEP_SUMMARY"
+          after=$(docker compose exec -T db psql -U postgres civicloop -Atc 'SELECT count(*) FROM core.request')
+          echo "requests before: $before, after: $after" | tee -a "$GITHUB_STEP_SUMMARY"
+          test "$before" = "$after"
+          curl -fsS --retry 12 --retry-delay 5 --retry-all-errors localhost:8080/readyz
+      - name: Logs, if something failed
+        if: failure()
+        run: docker compose ps --all; docker compose logs --tail 80

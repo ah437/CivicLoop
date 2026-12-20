@@ -10,7 +10,7 @@ function show(run) {
   if (!run.requests.length) return;
   const r = run.requests[run.requests.length - 1];   // the second reporter, when there are two
   const extra = run.scenario === "cancelled" && run.finished
-    ? h("p", { class: "public-file" }, "In Toronto’s public request file, this request would say “Cancelled” and nothing else. ",
+    ? h("p", { class: "public-file" }, "In Toronto’s public request file, this request would show the status “Cancelled” and no reason. ",
       h("a", { href: "outcomes.html" }, "51,669 requests in the 2025 file end that way."))
     : run.scenario === "duplicate" && run.requests.length < 2
       ? h("p", { class: "public-file" }, "This is the first report. A second person is about to report the same problem.") : null;

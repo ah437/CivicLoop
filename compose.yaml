@@ -1,0 +1,101 @@
+# The whole project on one machine:  docker compose up --build
+# Only the web server has a public port. The simulators and the database do not.
+name: civicloop
+
+x-app: &app
+  image: civicloop:local
+  build: .
+  restart: unless-stopped
+  read_only: true
+  tmpfs: [/tmp]
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  logging: &logs
+    driver: json-file
+    options: { max-size: 10m, max-file: "5" }
+
+x-app-env: &app-env
+  DATABASE_URL: postgresql://civicloop_app:${APP_DB_PASSWORD}@${DB_HOST:-db}:5432/civicloop?sslmode=${DB_SSLMODE:-prefer}
+  SIGNING_KEY: ${SIGNING_KEY}
+  CRM_BASE_URL: ${CRM_BASE_URL:-http://simulators:8000/salesforce}
+  CRM_CLIENT_ID: ${CRM_CLIENT_ID}
+  CRM_CLIENT_SECRET: ${CRM_CLIENT_SECRET}
+  WORK_BASE_URL: ${WORK_BASE_URL:-http://simulators:8000/servicenow}
+  WORK_CLIENT_ID: ${WORK_CLIENT_ID}
+  WORK_CLIENT_SECRET: ${WORK_CLIENT_SECRET}
+  SIMULATOR_URL: http://simulators:8000
+  DEMO_MODE: ${DEMO_MODE:-true}
+  SECURE_COOKIES: ${SECURE_COOKIES:-true}
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment: { POSTGRES_DB: civicloop, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD}" }
+    volumes: [db:/var/lib/postgresql/data]
+    networks: [inside]
+    healthcheck: { test: [CMD-SHELL, "pg_isready -U postgres -d civicloop"], interval: 5s, timeout: 3s, retries: 12 }
+    logging: *logs
+
+  setup:
+    <<: *app
+    restart: "no"
+    command: [sh, -c, "civicloop setup && civicloop load-open-data && civicloop process-test && civicloop sample-data"]
+    environment:
+      ADMIN_DATABASE_URL: postgresql://${DB_ADMIN:-postgres}:${POSTGRES_PASSWORD}@${DB_HOST:-db}:5432/civicloop?sslmode=${DB_SSLMODE:-prefer}
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD}
+      REPORT_DB_PASSWORD: ${REPORT_DB_PASSWORD}
+      SIM_CRM_EVENT_SECRET: ${SIM_CRM_EVENT_SECRET}
+      SIM_WORK_EVENT_SECRET: ${SIM_WORK_EVENT_SECRET}
+      CONSOLE_USER: ${CONSOLE_USER:-operator}
+      CONSOLE_PASSWORD: ${CONSOLE_PASSWORD}
+    networks: [inside]
+    healthcheck: { disable: true }
+    depends_on: { db: { condition: service_healthy } }
+
+  api:
+    <<: *app
+    environment: *app-env
+    networks: [inside, front]
+    depends_on: { setup: { condition: service_completed_successfully } }
+
+  worker:
+    <<: *app
+    command: [civicloop, worker]
+    environment: *app-env
+    networks: [inside]
+    healthcheck: { disable: true }   # /readyz on the API checks the worker's heartbeat
+    stop_grace_period: 20s
+    depends_on: { setup: { condition: service_completed_successfully } }
+
+  simulators:
+    <<: *app
+    command: [uvicorn, --factory, "simulators.app:create_app", --host, 0.0.0.0, --port, "8000", --no-access-log]
+    environment:
+      CIVICLOOP_URL: http://api:8000
+      SIMULATOR_DB: /data/simulators.db
+      CRM_CLIENT_ID: ${CRM_CLIENT_ID}
+      CRM_CLIENT_SECRET: ${CRM_CLIENT_SECRET}
+      WORK_CLIENT_ID: ${WORK_CLIENT_ID}
+      WORK_CLIENT_SECRET: ${WORK_CLIENT_SECRET}
+      SIM_CRM_EVENT_SECRET: ${SIM_CRM_EVENT_SECRET}
+      SIM_WORK_EVENT_SECRET: ${SIM_WORK_EVENT_SECRET}
+    volumes: [simulators:/data]
+    networks: [inside]
+
+  web:
+    image: nginx:1.28-alpine
+    restart: unless-stopped
+    ports: ["${HTTP_PORT:-8080}:80"]
+    volumes: [./infra/nginx/http.conf:/etc/nginx/conf.d/default.conf:ro, ./infra/nginx/common.inc:/etc/nginx/common.inc:ro]
+    networks: [front]
+    depends_on: { api: { condition: service_healthy } }
+    logging: *logs
+
+networks:
+  front: {}
+  inside: {}
+
+volumes:
+  db: {}
+  simulators: {}

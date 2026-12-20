@@ -1,0 +1,52 @@
+/// Incidents and drills
+table Incident
+	lineageTag: 10ffe7ed-742b-5353-b703-44032f248080
+
+	column 'Incident id'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8d5bc91f-7f75-56b6-8d56-4e19425b7c47
+		summarizeBy: none
+		sourceColumn: Incident id
+
+	column Title
+		dataType: string
+		lineageTag: 1115325e-4c3e-5cfd-8176-4322029b655e
+		summarizeBy: none
+		sourceColumn: Title
+
+	column Kind
+		dataType: string
+		lineageTag: d7a5b449-4e05-5dfb-a5c8-a4baafd91381
+		summarizeBy: none
+		sourceColumn: Kind
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: c569ff2d-7ddc-5519-a6c3-75710a2a35e9
+		summarizeBy: none
+		sourceColumn: Date
+
+	column 'Minutes to detect'
+		dataType: double
+		lineageTag: 978e7961-c2ac-5734-8ba6-03bad754de8c
+		summarizeBy: none
+		sourceColumn: Minutes to detect
+
+	column 'Minutes to resolve'
+		dataType: double
+		lineageTag: 88c4fea2-3891-5c83-b2cb-c34b0382c070
+		summarizeBy: none
+		sourceColumn: Minutes to resolve
+
+	column 'Root cause'
+		dataType: string
+		lineageTag: 22468f17-1e7d-5773-add1-fad1aefd4d8c
+		summarizeBy: none
+		sourceColumn: Root cause
+
+	partition Incident = m
+		mode: import
+		source = Load("fact_incident", {{"incident_id", Int64.Type, "Incident id"}, {"title", type text, "Title"}, {"kind", type text, "Kind"}, {"date", type date, "Date"}, {"minutes_to_detect", type number, "Minutes to detect"}, {"minutes_to_resolve", type number, "Minutes to resolve"}, {"root_cause", type text, "Root cause"}})

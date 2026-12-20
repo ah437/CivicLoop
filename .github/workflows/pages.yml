@@ -1,0 +1,28 @@
+# Publishes the saved demonstration. Turn on Pages first: Settings, Pages, Source: GitHub Actions.
+name: Website
+on:
+  push: { branches: [main], paths: ["web/**", "scripts/build_static_site.py", ".github/workflows/pages.yml"] }
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages }
+
+jobs:
+  ready:
+    runs-on: ubuntu-24.04
+    outputs: { pages: "${{ steps.ask.outputs.pages }}" }
+    steps:
+      - id: ask
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: echo "pages=$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages)" | tee -a "$GITHUB_OUTPUT"
+  publish:
+    needs: ready
+    if: needs.ready.outputs.pages == 'true'
+    runs-on: ubuntu-24.04
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_static_site.py _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+      - id: deploy
+        uses: actions/deploy-pages@v4
