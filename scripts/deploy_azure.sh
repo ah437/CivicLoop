@@ -7,6 +7,10 @@ cd "$(dirname "$0")/.."
 vault="${1:?vault name}" db_host="${2:?database host}" address="${3:?web address}" email="${4:?email}"
 umask 077
 
+echo "waiting for the first-start setup to finish"
+# 2 means it finished with warnings, which is fine
+cloud-init status --wait > /dev/null || [[ $? -eq 2 ]] || { echo "first-start setup failed; see /var/log/cloud-init-output.log" >&2; exit 1; }
+
 secret() {
     local token
     token=$(curl -sf -H Metadata:true "http://169.254.169.254/metadata/identity/oauth2/token?api-version=2018-02-01&resource=https://vault.azure.net" | jq -r .access_token)
@@ -25,4 +29,10 @@ if ! sudo test -f /etc/letsencrypt/live/civicloop/fullchain.pem; then
 fi
 compose=(docker compose -f compose.yaml -f compose.azure.yaml)
 "${compose[@]}" up -d --build --wait --remove-orphans
+# The first certificate came from a temporary web server on port 80. Nginx has that port now,
+# so renewals go through it, and it loads the new certificate afterwards.
+if ! sudo grep -q webroot /etc/letsencrypt/renewal/civicloop.conf; then
+    sudo certbot reconfigure --non-interactive --cert-name civicloop --webroot -w /var/www/certbot \
+        --deploy-hook "docker exec civicloop-web-1 nginx -s reload"
+fi
 curl -sf --retry 12 --retry-delay 5 --retry-all-errors "https://$address/readyz" && echo " https://$address is up"
