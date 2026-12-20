@@ -1,12 +1,12 @@
 """What a resident reads. This is the product: say what happened, why, and what to do next.
 
-This is wording version B. docs/product/wording-test.md compares it with a plain system wording (A).
+This is wording version C: version B after the review in docs/product/wording-review.md.
 """
 
 from typing import Any
 
-VERSION = "B"
-CONTACT = "Questions? Contact 311 and give your reference number."
+VERSION = "C"
+CONTACT = "Questions? Contact us and give your reference number."
 
 
 def resident_view(r: dict[str, Any], updates: list[dict[str, Any]]) -> dict[str, Any]:
@@ -32,10 +32,10 @@ def resident_view(r: dict[str, Any], updates: list[dict[str, Any]]) -> dict[str,
         headline, what = "Work has started", f"{_cap(team)} is working on it."
         following = "You do not need to do anything. We will tell you the result."
     elif r["status"] == "ASSIGNED":
-        headline, what = "With the right team", f"{_cap(team)} has your request."
+        headline, what = "A team has your request", f"We sent it to {team}."
         if r["moves"]:
-            headline = "Moved to the right team"
-            what = f"Your request first went to a different team. {_cap(team)} has it now."
+            headline = "Moved to a different team"
+            what = f"Your request first went to another team. {_cap(team)} has it now."
         following = "You do not need to do anything. Your reference number stays the same."
     else:
         headline, what = "We have your report", f"We are sending it to {team}."

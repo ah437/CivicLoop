@@ -8,7 +8,7 @@ import httpx
 from fastapi import APIRouter, Depends
 from pydantic import BaseModel, Field
 
-from .. import __version__, log, views
+from .. import __version__, log, security, views, wording_test
 from ..db import transaction
 from ..errors import Problem
 from .deps import Config, Conn, Pool, limit
@@ -77,6 +77,65 @@ def read_demo(run_id: str, conn: Conn) -> dict:
     expected = 2 if rows and rows[0]["scenario"] == "duplicate" else 1
     done = len(requests) >= expected and all(r["status"] == "CLOSED" for r in requests) and waiting["n"] == 0
     return {"run_id": run_id, "scenario": rows[0]["scenario"] if rows else None, "finished": done, "requests": requests}
+
+
+def _choices(options: dict[str, str]) -> list[dict[str, str]]:
+    return [{"code": code, "text": text} for code, text in options.items()]
+
+
+@router.post("/public/v1/wording-test", status_code=201, tags=["Wording test"], dependencies=[Depends(limit(10, 60))])
+def start_wording_test(p: Pool, s: Config) -> dict:
+    """Begin one person's test. The token holds their code and which wording they see."""
+    with transaction(p) as conn:
+        row: Any = conn.execute("SELECT 'W' || lpad(nextval('product.participant_seq')::text, 4, '0') AS participant").fetchone()
+        version = wording_test.version_for(row["participant"])
+        conn.execute("INSERT INTO product.test_participant (participant, round, wording_version) VALUES (%s, %s, %s)",
+                     (row["participant"], wording_test.ROUND, version))
+        return {"token": security.make_token(s.signing_key, row["participant"], "wording-test", 120, version=version),
+                "cards": wording_test.cards(conn, version), "happened": _choices(wording_test.HAPPENED),
+                "next": _choices(wording_test.NEXT), "sure": _choices(wording_test.SURE)}
+
+
+def _participant(token: str, s: Config) -> tuple[str, str]:
+    claims = security.read_token((s.signing_key, s.previous_signing_key), token, "wording-test")
+    if not claims:
+        raise Problem(401, "test_ended", "This test has ended", "Reload the page to start again")
+    return claims["sub"], claims["version"]
+
+
+class WordingAnswer(BaseModel):
+    token: str = Field(max_length=600)
+    scenario: Literal["cancelled", "duplicate", "wrong-division", "completed"]
+    happened: Literal["DONE", "NOT_FOUND", "JOINED", "MOVED", "REFUSED", "CANNOT_TELL"]
+    next: Literal["NOTHING", "REPORT_IF_BACK", "REPORT_WITH_DETAIL", "ASK", "CANNOT_TELL"]
+    sure: Literal["VERY", "SOMEWHAT", "NOT"]
+    seconds: int = Field(ge=0, le=3600)
+
+
+@router.post("/public/v1/wording-test/answers", status_code=204, tags=["Wording test"], dependencies=[Depends(limit(60, 60))])
+def wording_answer(body: WordingAnswer, p: Pool, s: Config) -> None:
+    """Score and save one answer. The first answer to each case counts."""
+    participant, version = _participant(body.token, s)
+    with transaction(p) as conn:
+        conn.execute("""INSERT INTO product.test_answer (round, participant, scenario, wording_version, answer, seconds, data_class)
+            VALUES (%s, %s, %s, %s, %s, %s, 'REAL') ON CONFLICT DO NOTHING""",
+                     (wording_test.ROUND, participant, body.scenario, version,
+                      wording_test.score(body.scenario, body.happened, body.next, body.sure), body.seconds))
+
+
+class WordingEnd(BaseModel):
+    token: str = Field(max_length=600)
+    reported_before: bool
+    seen_before: bool
+    comment: str = Field(default="", max_length=500)
+
+
+@router.post("/public/v1/wording-test/end", status_code=204, tags=["Wording test"], dependencies=[Depends(limit(10, 60))])
+def end_wording_test(body: WordingEnd, p: Pool, s: Config) -> None:
+    participant, _ = _participant(body.token, s)
+    with transaction(p) as conn:
+        conn.execute("""UPDATE product.test_participant SET reported_before = %s, seen_before = %s, comment = %s, finished_at = now()
+            WHERE participant = %s AND finished_at IS NULL""", (body.reported_before, body.seen_before, body.comment.strip(), participant))
 
 
 class PageCount(BaseModel):

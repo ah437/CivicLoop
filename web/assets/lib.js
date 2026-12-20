@@ -51,7 +51,7 @@ export async function api(path, { method = "GET", body } = {}) {
   }
   const isJson = (response.headers.get("content-type") ?? "").includes("json");
   if (!response.ok) throw new ApiError(response.status, isJson ? await response.json() : {});
-  return isJson ? response.json() : null;
+  return isJson && response.status !== 204 ? response.json() : null;
 }
 
 export const saved = () => document.documentElement.dataset.mode === "saved";
