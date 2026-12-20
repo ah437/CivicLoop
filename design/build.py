@@ -221,6 +221,10 @@ def app_assets() -> None:
     (ROOT / "web/assets/icon.svg").write_text(
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="{NAVY}"/>'
         f'<g transform="translate(9 9) scale(.72)">{mark(WHITE)}</g></svg>\n', encoding="utf-8")
+    for color in (NAVY, BLUE, AMBER, CANARY, PINK, RED, GREEN):     # swatches for docs/brand.md
+        (ROOT / f"docs/images/colour-{color[1:]}.svg").write_text(
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="40" height="20"><rect x=".5" y=".5" width="39" height="19" rx="4" '
+            f'fill="{color}" stroke="{LINE}"/></svg>\n', encoding="utf-8")
     c = Canvas(1440, 420, "", None)
     c.wards(150, -150, 1500, "#1b2560", "#34407f", 1, 1.3)
     (ROOT / "web/assets/brand/city.svg").write_text(c.svg().replace("<title></title>", "").replace(' clip-path="url(#card)"', ""), encoding="utf-8")

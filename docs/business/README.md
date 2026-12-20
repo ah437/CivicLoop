@@ -16,7 +16,7 @@ Somebody reports an issue to 311, and later the request closes. If a crew fixed 
 | Vancouver does publish a closing reason, like *Issue not found or inaccessible* | [Vancouver open data](https://opendata.vancouver.ca/explore/dataset/3-1-1-service-requests/) |
 
 > [!NOTE]
-> The City already knows about this. That same report describes a programme called Closing the Loop, with reassignment notices and duplicate flagging due by the end of 2026 and clear outcomes for every request by the end of 2027. CivicLoop isn't claiming to have spotted something new. It works through what the systems behind that would actually need to do.
+> The City already knows about this. That same report describes a program called Closing the Loop, with reassignment notices and duplicate flagging due by the end of 2026 and clear outcomes for every request by the end of 2027. CivicLoop isn't claiming to have spotted something new. It works through what the systems behind that would actually need to do.
 
 ## How it works today
 

@@ -42,7 +42,7 @@ That isn't rare. Toronto's 2025 file has 500,269 requests, and **51,669 of them 
 
 <p align="center"><img src="docs/images/cancelled-by-ward.svg" alt="Map of Toronto's 25 wards. The share of requests cancelled runs from 8 to 13 percent" width="86%"></p>
 
-Vancouver publishes a closing reason, so it can be done. Toronto has said it's working on this too: a [June 2026 City report](https://www.toronto.ca/legdocs/mmis/2026/cc/bgrd/backgroundfile-288660.pdf) commits to clearer outcomes by the end of 2027. CivicLoop explores what the systems underneath would need to do to make that possible.
+Vancouver publishes a closing reason, so it can be done. Toronto has said it's working on this too: a [June 2026 City report](https://www.toronto.ca/legdocs/mmis/2026/cc/bgrd/backgroundfile-288660.pdf) plans clearer outcomes for every request by the end of 2027. CivicLoop explores what the systems underneath would need to do to make that possible.
 
 ## How it works
 

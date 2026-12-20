@@ -14,13 +14,13 @@ The logo is a loop in three segments, one per copy, closed by a tick.
 
 | | Name | Hex | Used for |
 |---|---|---|---|
-| ![](https://img.shields.io/badge/-%20-141c4a) | Navy | `#141c4a` | Headers, buttons, the ring |
-| ![](https://img.shields.io/badge/-%20-3f56b0) | Blue | `#3f56b0` | Charts, icons, focus |
-| ![](https://img.shields.io/badge/-%20-f0b429) | Amber | `#f0b429` | The main action, messages on the move |
-| ![](https://img.shields.io/badge/-%20-fff1b3) | Canary | `#fff1b3` | The team copy, ServiceNow |
-| ![](https://img.shields.io/badge/-%20-fbdde4) | Pink | `#fbdde4` | The system copy, the database |
-| ![](https://img.shields.io/badge/-%20-b81f2d) | Red | `#b81f2d` | Reference numbers, failures |
-| ![](https://img.shields.io/badge/-%20-176b3a) | Green | `#176b3a` | Delivered, healthy |
+| <img src="images/colour-141c4a.svg" alt="" width="40" height="20"> | Navy | `#141c4a` | Headers, buttons, the ring |
+| <img src="images/colour-3f56b0.svg" alt="" width="40" height="20"> | Blue | `#3f56b0` | Charts, icons, focus |
+| <img src="images/colour-f0b429.svg" alt="" width="40" height="20"> | Amber | `#f0b429` | The main action, messages on the move |
+| <img src="images/colour-fff1b3.svg" alt="" width="40" height="20"> | Canary | `#fff1b3` | The team copy, ServiceNow |
+| <img src="images/colour-fbdde4.svg" alt="" width="40" height="20"> | Pink | `#fbdde4` | The system copy, the database |
+| <img src="images/colour-b81f2d.svg" alt="" width="40" height="20"> | Red | `#b81f2d` | Reference numbers, failures |
+| <img src="images/colour-176b3a.svg" alt="" width="40" height="20"> | Green | `#176b3a` | Delivered, healthy |
 
 Type is [Overpass](https://overpassfont.org), which descends from highway signs. Reference numbers and code use Overpass Mono. Icons are from [Lucide](https://lucide.dev).
 
