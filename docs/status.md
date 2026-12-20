@@ -8,7 +8,7 @@ What works, what's been proven, and what still needs an account, a machine or a 
 
 | What | How |
 |---|---|
-| The service, rules, API, worker and simulators | 131 automated tests on every push |
+| The service, rules, API, worker and simulators | 147 automated tests on every push |
 | Starting from a fresh clone with Docker | CI does it on a clean machine, every push |
 | Backup and restore | Same |
 | The website, both live and offline | Tested in a real browser |
@@ -18,9 +18,9 @@ What works, what's been proven, and what still needs an account, a machine or a 
 
 | What | Checked so far | What it needs |
 |---|---|---|
-| Salesforce | Client works against the simulator. The metadata is valid XML | A free Developer Edition org and about a day. [Steps](integrations/salesforce.md#connect-a-real-org) |
-| ServiceNow | Client works against the simulator. The scripts have valid syntax | A free developer instance and about a day. [Steps](integrations/servicenow.md#connect-a-real-instance) |
-| Azure | Bicep compiles, scripts pass ShellCheck | A subscription and a few hours. It might cost money. [Steps](getting-started.md#azure) |
+| Salesforce | Client works against the simulator. The metadata is valid XML, but the Apex hasn't been compiled | A free Developer Edition org and about a day. [Steps](integrations/salesforce.md#connect-a-real-org) |
+| ServiceNow | Client works against the simulator. Both scripts run in Node on stand-ins for ServiceNow's objects, and the API accepts what they send | A free developer instance and about a day. [Steps](integrations/servicenow.md#connect-a-real-instance) |
+| Azure | Bicep compiles, scripts pass ShellCheck. The DB setup works with a limited admin like Azure's | A subscription and a few hours. It might cost money. [Steps](getting-started.md#azure) |
 | Access-review script | Passes PowerShell's analyzer | A deployed resource group |
 | Power BI report | Files match Microsoft's schemas, and the model loads in Microsoft's own library | Windows and an hour. [Steps](operations/power-bi.md#opening-it) |
 | Public demo site | The offline copy works in a browser test | One GitHub setting. [Steps](getting-started.md#the-demo-on-github-pages) |
@@ -29,7 +29,7 @@ What works, what's been proven, and what still needs an account, a machine or a 
 
 | What | Why it matters |
 |---|---|
-| Testing the wording with real people | The whole idea is that people *understand* the answer, and nobody's checked that. [The script is ready](product/wording-test.md) |
+| Testing the wording with real people | The whole idea is that people *understand* the answer, and nobody's checked that. [The online test is built](product/wording-test.md) and needs people. A [review](product/wording-review.md) fixed four messages first |
 | Interviews with residents or 311 staff | The process maps rely on public documents |
 | Acceptance tests with someone playing the business | They pass as automated tests, but no one else has judged them |
 | A drill in Azure | Needs the deployment first |

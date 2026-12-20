@@ -2,7 +2,7 @@
 
 # Testing
 
-131 tests, run on every push by [GitHub Actions](https://github.com/ah437/CivicLoop/actions). They use a real PostgreSQL, real HTTP between the parts and a real browser, so there's very little mocking. Coverage sits at 91%.
+147 tests, run on every push by [GitHub Actions](https://github.com/ah437/CivicLoop/actions). They use a real PostgreSQL, real HTTP between the parts and a real browser, so there's very little mocking. Coverage sits at 91%.
 
 | Suite | What it checks | File |
 |---|---|---|
@@ -12,6 +12,7 @@
 | Failure | 2,000 requests through a very bad network | [`test_failure.py`](../../tests/test_failure.py) |
 | Security | Every way to be refused | [`test_security.py`](../../tests/test_security.py) |
 | UI | A visitor, a phone, an operator, and the offline copy of the site | [`test_website.py`](../../tests/test_website.py) |
+| ServiceNow scripts | The two real scripts, run in Node on stand-ins for ServiceNow's objects, with the API receiving what they send | [`test_servicenow_scripts.py`](../../tests/test_servicenow_scripts.py) |
 | Everything else | Reporting views, resident wording, CLI commands, data files | [`tests/`](../../tests) |
 
 A second CI job starts the whole stack in containers on a clean machine, following the README. It runs a demo, puts it under load, takes a backup, deletes the DB volume and restores it.
@@ -50,7 +51,7 @@ Keep in mind the simulators answer in milliseconds. The real products won't.
 
 ## Accessibility
 
-All four pages pass axe-core with zero violations. That only catches some problems, and nobody has gone through the site with a screen reader yet.
+All five pages pass axe-core with zero violations. That only catches some problems, and nobody has gone through the site with a screen reader yet.
 
 ## Running the tests
 

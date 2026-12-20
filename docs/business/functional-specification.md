@@ -29,7 +29,7 @@ stateDiagram-v2
 | CivicLoop | Salesforce `Status` | ServiceNow `state` | Resident sees |
 |---|---|---|---|
 | Received | New | | We have your report |
-| With a team | Assigned | 1 | With the right team, or Moved to the right team |
+| With a team | Assigned | 1 | A team has your request, or Moved to a different team |
 | In progress | Working | 2 | Work has started |
 | Linked | Linked | No order | Already reported. We joined the two reports |
 | Closed, done | Closed | 3 | Done |

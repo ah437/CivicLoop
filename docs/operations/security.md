@@ -38,10 +38,13 @@ The data is fake, but the design assumes it isn't.
 - The server reads the DB password from Key Vault using its own managed identity.
 - [`access-review.ps1`](../../scripts/access-review.ps1) lists who has access and flags anything odd. Run it monthly.
 
+## Changing the signing key
+
+Move the current `SIGNING_KEY` to `PREVIOUS_SIGNING_KEY`, put a new value in `SIGNING_KEY`, and restart the API. Tokens signed with either key work, so nobody gets signed out. Clear the old one a day later.
+
 ## Known gaps
 
 - **No SSO or MFA.** Entra ID should go in before any real staff log in.
-- **One signing key.** Rotating it logs everyone out. Supporting two overlapping keys would fix that.
 - **No external review or pen test.**
 - **Secrets sit in a file on the server**, readable only by its owner. Loading them from Key Vault at startup would be better.
 
