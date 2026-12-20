@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/FastAPI-141c4a?logo=fastapi&logoColor=white" alt="FastAPI">
   <img src="https://img.shields.io/badge/PostgreSQL-16-141c4a?logo=postgresql&logoColor=white" alt="PostgreSQL 16">
   <img src="https://img.shields.io/badge/Docker-Compose-141c4a?logo=docker&logoColor=white" alt="Docker Compose">
-  <img src="https://img.shields.io/badge/tests-131-176b3a" alt="131 tests">
+  <img src="https://img.shields.io/badge/tests-147-176b3a" alt="147 tests">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-56608a" alt="MIT licence"></a>
 </p>
 
@@ -22,14 +22,11 @@
   <a href="docs/README.md"><b>Docs</b></a>
 </p>
 
-> [!IMPORTANT]
-> **CivicLoop is an independent portfolio project inspired by the City of Toronto's 311 service.** It isn't an official City product, it isn't connected to any City system, and the City hasn't endorsed it. To report a real problem, use [311 Toronto](https://www.toronto.ca/home/311-toronto-at-your-service/).
-
 ## What is CivicLoop?
 
 When a resident reports a problem to their city, the report often has to pass through more than one system before anyone fixes it. CivicLoop keeps that request in sync from start to finish, and makes sure the resident finds out how it ended.
 
-It's an integration service between two systems: Salesforce, where the report comes in, and ServiceNow, where the crew gets its work order. Both are simulated here, and so is every request. The 311 statistics are real public data.
+It's an integration service between two systems: Salesforce, where the report comes in, and ServiceNow, where the crew gets its work order. It runs out of the box against simulated copies of both, with made-up requests and real public 311 statistics.
 
 ## What is Toronto 311?
 
@@ -173,7 +170,7 @@ src/civicloop/       the service: API, business rules, worker, integrations
 src/simulators/      stand-ins for Salesforce and ServiceNow that can fail on demand
 db/migrations/       tables, constraints, triggers, roles and reporting views
 web/                 the UI
-tests/               131 tests, including the failure test
+tests/               147 tests, including the failure test
 integrations/        config for real Salesforce and ServiceNow accounts
 powerbi/             the report and its data model, as text files
 infra/               Nginx and Azure
@@ -194,7 +191,9 @@ Worth knowing before you dig in:
 
 [Project status](docs/status.md) has the full list and the next step for each one. There's also a note on [how this was built](docs/how-this-was-built.md), including the AI assistance.
 
-## Licence and data
+## About this project
+
+CivicLoop is an independent portfolio project inspired by 311 Toronto. It isn't affiliated with or endorsed by the City of Toronto. To report a real problem, use [311 Toronto](https://www.toronto.ca/home/311-toronto-at-your-service/).
 
 The code is [MIT](LICENSE). City data contains information licensed under the [Open Government Licence – Toronto](https://open.toronto.ca/open-data-licence/) and the [Open Government Licence – Vancouver](https://opendata.vancouver.ca/pages/licence/).
 

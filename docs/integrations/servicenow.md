@@ -3,7 +3,7 @@
 # ServiceNow
 
 > [!IMPORTANT]
-> Tested against the simulator, not a real instance yet.
+> Not connected to a real instance yet. The client is tested against the simulator, and [both scripts are run in Node](../../tests/test_servicenow_scripts.py) on stand-ins for ServiceNow's objects.
 
 ServiceNow is where the crew works. CivicLoop creates and cancels work orders through the Table API. A business rule queues an event whenever the crew changes one, and a scheduled job sends it back.
 
@@ -55,7 +55,7 @@ You'll need a free Personal Developer Instance. ServiceNow reclaims idle ones, s
 7. In `.env`, set `WORK_BASE_URL`, `WORK_CLIENT_ID` and `WORK_CLIENT_SECRET`. Restart the worker.
 8. Create a request, then accept, start and close its order. Watch the operations page.
 
-**Check these first**, because the simulator can't prove them: both scripts run, the integration user doesn't have more access than it needs, and the client-credentials grant is enabled on your release.
+**Check these first**, because the simulator can't prove them: the integration user doesn't have more access than it needs, and the client-credentials grant is enabled on your release.
 
 ---
 

@@ -1,0 +1,48 @@
+[Docs](../README.md) / [Product](README.md) / **Wording review**
+
+# Wording review
+
+Every message a resident can get, read one by one against five questions. This is a review by the project, with AI help. It is **not user testing**: nobody outside the project took part. It exists so the [first real test](wording-test.md) isn't spent finding obvious mistakes.
+
+1. Is it true at the moment it's shown?
+2. Does it say what happened, in words a resident uses?
+3. Does it say what to do next?
+4. Does it match what's on the screen?
+5. Could following it cause trouble?
+
+## What was wrong
+
+| Message | Problem | Now |
+|---|---|---|
+| **With the right team** | Not known yet. The team hasn't accepted it, and one demo moves it straight after | **A team has your request** |
+| **Moved to the right team** | Same thing. A request can move twice | **Moved to a different team** |
+| *Read the note from the team below* | The note is shown above this line, and reading it isn't a next step | *Read the note from the team. If you still need help, contact us and give your reference number.* |
+| *Contact 311 and give your reference number* | Someone could call the real 311 with a number from this demo | *Contact us and give your reference number* |
+
+These make up wording version C.
+
+## What held up
+
+- All seven outcomes say what happened and what to do next.
+- No message uses *cancelled*, *work order*, *division*, *duplicate* or *reassigned*. A [test](../../tests/test_wording.py) checks this.
+- It reads at about a grade 4 level (Flesch-Kincaid), and no sentence is longer than 18 words.
+
+## Workflow problems found on the way
+
+| Where | Problem | Fixed |
+|---|---|---|
+| Website | A reply with no content was treated as an error. Page counts hid it. Walking through the new test exposed it | Yes, with a browser test |
+| Connecting real products | The public demo would have sent made-up cases to the real Salesforce org, where every update fails | Demo traffic always stays on the simulators |
+| Salesforce errors | Two errors that clear up by themselves were treated as permanent, so a person would've been called for nothing | Retried, with a test for each |
+
+## Still a guess
+
+- Whether people read past the headline.
+- Whether *Already reported. We joined the two reports* sounds like a brush-off.
+- Whether *The work was not done* sounds like blame.
+
+Only real people can answer those.
+
+---
+
+Previous: [Wording test](wording-test.md) &nbsp;|&nbsp; Next: [Business analysis](../business/README.md)

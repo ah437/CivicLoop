@@ -30,7 +30,8 @@ Otherwise, the docs follow the folders. Open any folder on GitHub and its landin
 - **[Strategy](product/README.md)**: the user, the question, the alternatives and the metrics
 - **[User stories](product/user-stories.md)**: six stories with acceptance criteria
 - **[Roadmap](product/roadmap.md)**: RICE scores, releases, and what got stopped
-- **[Wording test](product/wording-test.md)**: a ready-to-run usability test
+- **[Wording test](product/wording-test.md)**: the online test, and the script for live sessions
+- **[Wording review](product/wording-review.md)**: what was wrong before anyone tested it
 
 ### [Business analysis](business/README.md)
 - **[Problem and processes](business/README.md)**: evidence, today's process and the proposed one

@@ -40,6 +40,8 @@ CivicLoop sends every one of its fields on every update, so an update that's sen
 | 401 `INVALID_SESSION_ID` | Token ended | Get a new token once, then stop |
 | 400 `INVALID_FIELD` | A field was renamed or removed | Stop. A person must fix the field |
 | 400 `FIELD_CUSTOM_VALIDATION_EXCEPTION` | A validation rule refused the update | Stop |
+| 400 `UNABLE_TO_LOCK_ROW` | Someone else is saving the same case | Try again |
+| 403 `REQUEST_LIMIT_EXCEEDED` | The daily API limit is used up | Try again in 15 minutes |
 | 404 | The case was deleted | Stop |
 | 429, 5xx, no answer | Busy or down | Try again |
 
@@ -47,13 +49,14 @@ CivicLoop sends every one of its fields on every update, so an update that's sen
 
 You'll need a free Developer Edition org and the Salesforce CLI. The metadata is in [`integrations/salesforce`](../../integrations/salesforce).
 
-1. Add the five `Status` values to the Case picklist: Setup, Object Manager, Case, Fields, Status.
-2. Create an **External Client App** with the client-credentials flow and the `api` scope. Run it as an integration user who can read and edit cases and nothing else. (Skip the username-password flow. Salesforce is retiring it for connected apps.)
-3. Create a named credential called `CivicLoop` that points to your CivicLoop address and signs in with a client from `civicloop create-client salesforce --scope events:crm`.
-4. Deploy: `cd integrations/salesforce && sf project deploy start --test-level RunLocalTests`.
-5. Give the integration user and your agents access to the new fields with a permission set.
-6. In `.env`, set `CRM_BASE_URL` to `https://<your-domain>.my.salesforce.com`, and `CRM_CLIENT_ID` and `CRM_CLIENT_SECRET` from step 2. Restart the worker.
-7. Create a case with a request type and a location. Check that a reference number appears on it.
+1. Create an **External Client App** with the client-credentials flow and the `api` scope. Run it as an integration user who can read and edit cases and nothing else. (Skip the username-password flow. Salesforce is retiring it for connected apps.)
+2. Create a named credential called `CivicLoop` that points to your CivicLoop address and signs in with a client from `civicloop create-client salesforce --scope events:crm`.
+3. Deploy: `cd integrations/salesforce && sf project deploy start --test-level RunLocalTests`. This adds the fields, the status values, the trigger, the validation rule and two permission sets.
+4. Assign **CivicLoop Integration** to the integration user, and **CivicLoop Agent** to whoever creates cases.
+5. In `.env`, set `CRM_BASE_URL` to `https://<your-domain>.my.salesforce.com`, and `CRM_CLIENT_ID` and `CRM_CLIENT_SECRET` from step 1. Restart the worker. The public demo keeps using the simulators.
+6. Create a case with a request type and a location. Check that a reference number appears on it.
+
+**No ServiceNow yet?** Set `SIM_AUTOPLAY=true`, and a simulated crew finishes work orders that come from real cases. Use `7 Placeholder Crescent` as the location to get a crew that finds nothing.
 
 **Check these first**, because the simulator can't prove them: the Apex compiles, the trigger fires on insert, the integration user can write every field, and the picklist accepts all five statuses.
 
