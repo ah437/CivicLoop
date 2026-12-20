@@ -1,5 +1,5 @@
 /// All measures, in one place
-table Measures
+table Figures
 	lineageTag: 64987d55-9f6d-5c77-8cbb-e8fe7f09c844
 
 	/// Messages sent to Salesforce or ServiceNow
@@ -63,7 +63,7 @@ table Measures
 		lineageTag: c590db89-0894-517d-8ef9-d53ee7af00aa
 
 	/// Main measure: the person could say what happened and what to do next
-	measure 'Understood' = CALCULATE([Answers], 'Test answer'[Answer] = "CORRECT")
+	measure 'Understood' = IF([Answers] > 0, CALCULATE([Answers], 'Test answer'[Answer] = "CORRECT"))
 		formatString: #,0
 		displayFolder: Product
 		lineageTag: b0fc9a39-072d-52e6-91a8-ea33a7a186b9
@@ -120,6 +120,6 @@ table Measures
 		summarizeBy: none
 		sourceColumn: Placeholder
 
-	partition Measures = m
+	partition Figures = m
 		mode: import
 		source = #table(type table [Placeholder = Int64.Type], {})

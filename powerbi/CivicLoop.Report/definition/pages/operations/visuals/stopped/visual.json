@@ -20,13 +20,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Figures"
                     }
                   },
                   "Property": "Stopped messages"
                 }
               },
-              "queryRef": "Measures.Stopped messages",
+              "queryRef": "Figures.Stopped messages",
               "nativeQueryRef": "Stopped messages"
             }
           ]

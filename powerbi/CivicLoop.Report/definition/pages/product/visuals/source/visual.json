@@ -20,13 +20,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Figures"
                     }
                   },
                   "Property": "Where the answers come from"
                 }
               },
-              "queryRef": "Measures.Where the answers come from",
+              "queryRef": "Figures.Where the answers come from",
               "nativeQueryRef": "Where the answers come from"
             }
           ]

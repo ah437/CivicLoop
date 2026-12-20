@@ -38,13 +38,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Figures"
                     }
                   },
                   "Property": "Kept one reference"
                 }
               },
-              "queryRef": "Measures.Kept one reference",
+              "queryRef": "Figures.Kept one reference",
               "nativeQueryRef": "Kept one reference"
             }
           ]

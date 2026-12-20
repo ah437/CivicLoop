@@ -38,13 +38,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Figures"
                     }
                   },
                   "Property": "Failed attempts"
                 }
               },
-              "queryRef": "Measures.Failed attempts",
+              "queryRef": "Figures.Failed attempts",
               "nativeQueryRef": "Failed attempts"
             }
           ]
@@ -57,7 +57,7 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "Measures"
+                    "Entity": "Figures"
                   }
                 },
                 "Property": "Failed attempts"

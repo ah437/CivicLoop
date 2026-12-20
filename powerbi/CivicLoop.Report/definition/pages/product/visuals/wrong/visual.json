@@ -20,13 +20,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Figures"
                     }
                   },
                   "Property": "Confident but wrong, of all answers"
                 }
               },
-              "queryRef": "Measures.Confident but wrong, of all answers",
+              "queryRef": "Figures.Confident but wrong, of all answers",
               "nativeQueryRef": "Confident but wrong, of all answers"
             }
           ]
