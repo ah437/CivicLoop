@@ -3,6 +3,7 @@
 #
 #   ./scripts/azure_up.sh plan  <region> <alert email>    shows what would be created, changes nothing
 #   ./scripts/azure_up.sh apply <region> <alert email>    creates it, sets up the server, checks it works
+#   ./scripts/azure_up.sh server <alert email>            sets up or updates the server only
 #   ./scripts/azure_up.sh check                           checks a running deployment again
 #
 # Student subscriptions only allow a few regions: az policy assignment list shows which.
@@ -36,7 +37,20 @@ check() {
     az postgres flexible-server show -g "$group" -n "$(outputs databaseHost | cut -d. -f1)" --query network.publicNetworkAccess -o tsv
 }
 
+server() {
+    local vault db address
+    vault=$(outputs vaultName) db=$(outputs databaseHost) address=$(outputs address)
+    # Runs on the server as root. The same steps as docs/getting-started.md, without SSH.
+    az vm run-command invoke -g "$group" -n civicloop-vm --command-id RunShellScript --query 'value[0].message' -o tsv --scripts "
+        set -e
+        cloud-init status --wait > /dev/null || [ \$? -eq 2 ]
+        [ -d /opt/civicloop/.git ] || sudo -u azureuser git clone -q https://github.com/ah437/CivicLoop.git /opt/civicloop
+        cd /opt/civicloop && sudo -u azureuser git fetch -q && sudo -u azureuser git checkout -q '${BRANCH:-main}' && sudo -u azureuser git pull -q
+        sudo -u azureuser ./scripts/deploy_azure.sh '$vault' '$db' '$address' '$1' 2>&1 | grep -v '^#' | tail -25"
+}
+
 if [[ "$step" == check ]]; then check; exit; fi
+if [[ "$step" == server ]]; then server "${2:?email}"; check; exit; fi
 region="${2:?region, such as northcentralus}" email="${3:?email for alerts and the certificate}"
 
 [[ -f ~/.ssh/civicloop.pub ]] || ssh-keygen -q -t ed25519 -N '' -f ~/.ssh/civicloop -C civicloop
@@ -51,13 +65,6 @@ if [[ "$step" == plan ]]; then
 fi
 
 az deployment group create -g "$group" -n main -f infra/azure/main.bicep -p infra/azure/main.bicepparam -o none
-vault=$(outputs vaultName) db=$(outputs databaseHost) address=$(outputs address)
-echo "created: $address, $db, $vault"
-# Runs on the server as root. The same steps as docs/getting-started.md, without SSH.
-az vm run-command invoke -g "$group" -n civicloop-vm --command-id RunShellScript --query 'value[0].message' -o tsv --scripts "
-    set -e
-    cloud-init status --wait > /dev/null || [ \$? -eq 2 ]
-    [ -d /opt/civicloop/.git ] || sudo -u azureuser git clone -q https://github.com/ah437/CivicLoop.git /opt/civicloop
-    cd /opt/civicloop && sudo -u azureuser git pull -q
-    sudo -u azureuser ./scripts/deploy_azure.sh '$vault' '$db' '$address' '$email' 2>&1 | tail -25"
+echo "created: $(outputs address)"
+server "$email"
 check
