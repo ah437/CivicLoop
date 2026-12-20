@@ -4,7 +4,7 @@
     python scripts/drill.py asleep         ServiceNow stops answering for 45 seconds
     python scripts/drill.py renamed        ServiceNow renames a field we depend on
 
-Run it against a local copy only. Reads the console password from .env. Follow along in
+Run it against your own copy only. Where cookies are HTTPS-only, as in Azure, set CIVICLOOP_URL to the https address. Reads the console password from .env. Follow along in
 docs/operations/README.md, and write down what you saw before you read the result.
 """
 
@@ -27,7 +27,9 @@ if name not in DRILLS:
 fault, needs_replay = DRILLS[name]
 env = dict(line.split("=", 1) for line in (pathlib.Path(__file__).parents[1] / ".env").read_text(encoding="utf-8").splitlines()
            if "=" in line and not line.startswith("#"))
-api = httpx.Client(base_url=os.environ.get("CIVICLOOP_URL", "http://localhost:8000"), headers={"X-CivicLoop-Request": "1"}, timeout=15)
+# Stop at the first refusal: a drill that carries on after one would measure nothing.
+api = httpx.Client(base_url=os.environ.get("CIVICLOOP_URL", "http://localhost:8000"), headers={"X-CivicLoop-Request": "1"}, timeout=15,
+                   event_hooks={"response": [lambda r: r.raise_for_status()]})
 sim = httpx.Client(base_url=os.environ.get("SIMULATOR_URL", "http://localhost:8100"), timeout=15)
 api.post("/console/v1/session", json={"username": env.get("CONSOLE_USER", "operator"), "password": env["CONSOLE_PASSWORD"]}).raise_for_status()
 
