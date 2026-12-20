@@ -1,6 +1,6 @@
 [project]
 name = "civicloop"
-version = "1.0.1"
+version = "1.1.0"
 description = "Keeps a simulated 311 request in step between a CRM and a work-order system. Independent student project."
 requires-python = ">=3.12"
 dependencies = [
