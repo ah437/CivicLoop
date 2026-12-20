@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://civicloop-4zjzla.northcentralus.cloudapp.azure.com"><img src="https://img.shields.io/badge/live_demo-Azure-f0b429?logo=microsoftazure&logoColor=white" alt="Live demo on Azure"></a>
   <a href="https://github.com/ah437/CivicLoop/actions/workflows/ci.yml"><img src="https://github.com/ah437/CivicLoop/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
   <img src="https://img.shields.io/badge/Python-3.13-141c4a?logo=python&logoColor=white" alt="Python 3.13">
   <img src="https://img.shields.io/badge/FastAPI-141c4a?logo=fastapi&logoColor=white" alt="FastAPI">
@@ -13,6 +14,7 @@
 </p>
 
 <p align="center">
+  <a href="https://civicloop-4zjzla.northcentralus.cloudapp.azure.com"><b>Live demo</b></a> &nbsp;|&nbsp;
   <a href="#what-is-toronto-311"><b>Toronto 311</b></a> &nbsp;|&nbsp;
   <a href="#the-problem"><b>Problem</b></a> &nbsp;|&nbsp;
   <a href="#how-it-works"><b>How it works</b></a> &nbsp;|&nbsp;
@@ -75,7 +77,7 @@ CivicLoop takes the 311 idea, one place to report and one number to track, and w
 | **Automation** | Routing, retries and duplicate checks run on their own. A person steps in only when the rules can't decide or a message keeps failing. |
 | **Operational visibility** | Staff can see what's stuck and why, fix it, and trace any request through both systems. |
 
-Here's one request that went to the wrong team first. You see it from three sides: what the resident sees, what the business rules decided, and every message the software sent.
+[Try it live](https://civicloop-4zjzla.northcentralus.cloudapp.azure.com), or watch one request that went to the wrong team first. You see it from three sides: what the resident sees, what the business rules decided, and every message the software sent.
 
 <p align="center"><img src="docs/images/demo.gif" alt="Demo: a report goes to the wrong team, gets moved, and closes with the same reference number" width="100%"></p>
 
@@ -147,7 +149,7 @@ Four pages on top of the same DB: delivery performance, what people understood, 
 | **Data** | PostgreSQL 16 with triggers, partial indexes and separate roles. Plain SQL migrations |
 | **Integrations** | Salesforce REST API, ServiceNow Table API, OAuth 2.0 client credentials |
 | **Frontend** | HTML, CSS and JavaScript modules. No framework and no build step |
-| **Infrastructure** | Docker Compose, Nginx, Azure (Bicep), Bash, PowerShell |
+| **Infrastructure** | Docker Compose, Nginx, Azure (Bicep, VM, PostgreSQL Flexible Server, Key Vault, Monitor), Bash, PowerShell |
 | **Quality** | pytest, Playwright, ruff, mypy, GitHub Actions |
 | **Reporting** | Power BI project files over read-only SQL views |
 
@@ -193,7 +195,7 @@ docs/                everything else
 | **Power BI report** | Working. Opened and checked in Power BI Desktop against the raw data |
 | **Salesforce** | Client, Apex and metadata are written. Next: connect a real org |
 | **ServiceNow** | Client is written, and both scripts are tested in Node. Next: connect a real instance |
-| **Azure** | The Bicep compiles. Next: deploy it |
+| **Azure** | Running at [civicloop-4zjzla.northcentralus.cloudapp.azure.com](https://civicloop-4zjzla.northcentralus.cloudapp.azure.com). Deployed with one command, and checked from outside |
 | **User testing** | The [online test](docs/product/wording-test.md) is built. Next: real people |
 
 [Full status](docs/status.md), including what's simulated. There's also a note on [how this was built](docs/how-this-was-built.md), including the AI assistance.

@@ -11,6 +11,8 @@ Some of these broke by accident. Most were broken on purpose, to see how long it
 | 3 | [Salesforce refuses sign-in](#3-salesforce-refuses-sign-in) | Drill | 1 s | 31 s |
 | 4 | [ServiceNow stops answering](#4-servicenow-stops-answering) | Drill | 1 s | 69 s, by itself |
 | 5 | [ServiceNow renames a field](#5-servicenow-renames-a-field) | Drill | 1 s | 31 s |
+| 6 | [The first Azure deployment](#6-the-first-azure-deployment) | **Real** | At once | Same hour |
+| 7 | [ServiceNow stops answering, in Azure](#7-servicenow-stops-answering-in-azure) | Drill | 1 s | 63 s, by itself |
 
 Still to do: blocked web traffic in Azure, which needs a deployed server.
 
@@ -57,6 +59,23 @@ This one's the most interesting, because every test was passing.
 **Result.** Parked after one try, with a message that says what to look at: *ServiceNow ignored the correlation_id filter; check the table's fields*. After the fix, *Send again* delivered it.
 
 **Why it matters.** ServiceNow doesn't return an error here. It skips the unknown filter and hands back any work order it likes. A client that trusted that would've attached the request to somebody else's job.
+
+## 6. The first Azure deployment
+
+**What happened.** The 14 resources were created in 9 minutes. Setting up the server then failed twice, and a drill failed once.
+
+| Problem | Why nothing caught it before | Fix |
+|---|---|---|
+| Four services built the same image at the same time. Docker on Ubuntu 24.04 refuses that | CI runs a newer Docker, which allows it | Only `setup` builds now |
+| Certificate renewal would've failed after 90 days, because Nginx holds port 80 | It only shows up three months in | Renewals go through Nginx |
+| The drill was signed out without saying so | Cookies are HTTPS-only in Azure, and the drill used plain HTTP inside Docker | The drill stops at the first refusal, and uses the HTTPS address |
+| The student subscription only allows 5 regions, none in Canada | The policy is set by the university | North Central US |
+
+**What changed.** [`azure_up.sh`](../../scripts/azure_up.sh) does the whole thing in one command, without SSH, and checks the result from outside.
+
+## 7. ServiceNow stops answering, in Azure
+
+Drill 4 again, on the real deployment, against the managed database. Noticed after 1 second, retried with backoff, and the request closed normally 63 seconds after the fault began. Nobody had to touch it. Taking a backup and restoring it into a scratch database took 2 seconds.
 
 ## Practice: an index disappears
 

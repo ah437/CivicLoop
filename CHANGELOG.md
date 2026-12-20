@@ -1,6 +1,9 @@
 # Changelog
 
-## Unreleased
+## 1.1.0, 20 December 2026
+
+- Deployed to Azure with one command, and checked from outside. A drill, a backup restore and the access review ran there
+- Fixed: parallel image builds failed on the server, and the drill was signed out over plain HTTP
 
 - Power BI: the report now opens in Power BI Desktop, its numbers are checked, and the docs have real screenshots
 - Online wording test that scores itself and stores no personal details

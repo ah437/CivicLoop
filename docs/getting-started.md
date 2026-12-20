@@ -55,29 +55,22 @@ To record fresh runs, start the app and run `python scripts/record_demos.py http
 
 ## Azure
 
-> [!WARNING]
-> The Bicep compiles, but this has never been deployed. Expect to fix something. Check current pricing first, and delete the resource group when you're done.
-
-From your machine, with the Azure CLI and an SSH key:
+Deployed and running since 20 December 2026. From [Azure Cloud Shell](https://shell.azure.com), with nothing to install:
 
 ```bash
-az group create -n civicloop -l northcentralus     # student subscriptions allow only a few regions; see below
-export ADMIN_ADDRESS="$(curl -s https://api.ipify.org)/32" SSH_PUBLIC_KEY="$(cat ~/.ssh/id_ed25519.pub)"
-export ALERT_EMAIL=you@example.com DATABASE_PASSWORD="$(python3 -c 'import secrets; print(secrets.token_hex(20))')"
-
-# look before you create
-az deployment group what-if -g civicloop -f infra/azure/main.bicep -p infra/azure/main.bicepparam
-az deployment group create  -g civicloop -f infra/azure/main.bicep -p infra/azure/main.bicepparam --query properties.outputs
+git clone https://github.com/ah437/CivicLoop.git && cd CivicLoop
+./scripts/azure_up.sh plan  northcentralus you@example.com    # shows the 14 resources, creates nothing
+./scripts/azure_up.sh apply northcentralus you@example.com    # about 10 minutes, then it checks itself
 ```
 
-Then on the server (`ssh azureuser@<address>`):
+`apply` creates the resources from [`main.bicep`](../infra/azure/main.bicep), sets up the server through `az vm run-command` (so SSH stays closed), gets a certificate, and starts everything. Then it checks from outside that HTTPS works, the demo finishes, only ports 80 and 443 answer, and the database has no public address. `./scripts/azure_up.sh check` repeats those checks, and `server` sets up the server again without touching anything else.
 
-```bash
-git clone https://github.com/ah437/CivicLoop.git /opt/civicloop && cd /opt/civicloop
-./scripts/deploy_azure.sh <vaultName> <databaseHost> <address> you@example.com
-```
-
-Once it's up, check from outside that only ports 80 and 443 answer, run a drill, and restore a backup on your laptop. Anything you learn belongs in [incidents](operations/incidents.md).
+| Good to know | |
+|---|---|
+| **Region** | Student subscriptions allow only some regions. `az policy assignment list` shows which. CivicLoop runs in North Central US |
+| **Cost** | About US$35 to 40 a month at list prices, before any free-tier allowance. Server, DB and disk are most of it |
+| **Memory** | The server has 1 GB. It runs fine, and swap covers the image build |
+| **Monthly** | `./scripts/restore_check.sh` on the server proves the newest backup restores. `./scripts/access-review.ps1` lists who has access |
 
 ```bash
 az group delete -n civicloop      # removes everything and stops the bill

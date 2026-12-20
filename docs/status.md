@@ -12,6 +12,7 @@ What works, what's been proven, and what still needs an account, a machine or a 
 | Starting from a fresh clone with Docker | CI does it on a clean machine, every push |
 | Backup and restore | Same |
 | The website, both live and offline | Tested in a real browser |
+| Azure | Running at [civicloop-4zjzla.northcentralus.cloudapp.azure.com](https://civicloop-4zjzla.northcentralus.cloudapp.azure.com) since 20 December 2026. Checked from outside: HTTPS, demo, ports, private DB. A drill, a backup restore and the access review ran there. [How](getting-started.md#azure) |
 | The Power BI report | Opened in Power BI Desktop. Every expected number matched, filters and drill-through work. [Details](operations/power-bi.md#whats-been-checked) |
 | The Toronto and Vancouver numbers | The loader checks hashes and totals. A fresh download from the City on 20 December 2026 gave identical Toronto counts |
 
@@ -21,8 +22,6 @@ What works, what's been proven, and what still needs an account, a machine or a 
 |---|---|---|
 | Salesforce | Client works against the simulator. The metadata is valid XML, but the Apex hasn't been compiled | A free Developer Edition org and about a day. [Steps](integrations/salesforce.md#connect-a-real-org) |
 | ServiceNow | Client works against the simulator. Both scripts run in Node on stand-ins for ServiceNow's objects, and the API accepts what they send | A free developer instance and about a day. [Steps](integrations/servicenow.md#connect-a-real-instance) |
-| Azure | Bicep compiles, scripts pass ShellCheck. The DB setup works with a limited admin like Azure's | A subscription and a few hours. It might cost money. [Steps](getting-started.md#azure) |
-| Access-review script | Passes PowerShell's analyzer | A deployed resource group |
 | Public demo site | The offline copy works in a browser test | One GitHub setting. [Steps](getting-started.md#the-demo-on-github-pages) |
 
 ## Not started
@@ -32,7 +31,6 @@ What works, what's been proven, and what still needs an account, a machine or a 
 | Testing the wording with real people | The whole idea is that people *understand* the answer, and nobody's checked that. [The online test is built](product/wording-test.md) and needs people. A [review](product/wording-review.md) fixed four messages first |
 | Interviews with residents or 311 staff | The process maps rely on public documents |
 | Acceptance tests with someone playing the business | They pass as automated tests, but no one else has judged them |
-| A drill in Azure | Needs the deployment first |
 
 ## What's real, what's simulated
 

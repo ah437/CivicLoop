@@ -4,6 +4,11 @@
    "version": "1.0.0",
    "date": "2026-12-20",
    "summary": "Five scenarios, three views, operations page, simulators, Power BI project"
+  },
+  {
+   "version": "1.1.0",
+   "date": "2026-12-20",
+   "summary": "Deployed to Azure, Power BI checked in Desktop, online wording test"
   }
  ],
  "decisions": [
@@ -93,6 +98,26 @@
    "resolved_at": "2026-12-20T16:57:49Z",
    "root_cause": "correlation_id no longer existed, so ServiceNow ignored it",
    "record": "docs/operations/incidents.md#5-servicenow-renames-a-field"
+  },
+  {
+   "id": 6,
+   "title": "First Azure deployment",
+   "kind": "REAL",
+   "started_at": "2026-12-20T20:51:00Z",
+   "detected_at": "2026-12-20T21:00:00Z",
+   "resolved_at": "2026-12-20T21:04:00Z",
+   "root_cause": "Parallel builds of one image fail on the server's Docker",
+   "record": "docs/operations/incidents.md#6-the-first-azure-deployment"
+  },
+  {
+   "id": 7,
+   "title": "ServiceNow stops answering, in Azure",
+   "kind": "DRILL",
+   "started_at": "2026-12-20T21:22:42Z",
+   "detected_at": "2026-12-20T21:22:43Z",
+   "resolved_at": "2026-12-20T21:23:45Z",
+   "root_cause": "Work-order system down for 45 seconds, on purpose",
+   "record": "docs/operations/incidents.md#7-servicenow-stops-answering-in-azure"
   }
  ]
 }
