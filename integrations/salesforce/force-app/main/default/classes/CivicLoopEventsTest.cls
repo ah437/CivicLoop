@@ -28,6 +28,32 @@ private class CivicLoopEventsTest {
     }
 
     @IsTest
+    static void withdrawingSendsOneEventOnce() {
+        Case c = newCase();
+        insert c;
+        Answer answer = new Answer(200);
+        Test.setMock(HttpCalloutMock.class, answer);
+        Test.startTest();
+        c.CivicLoop_Withdrawn__c = true;
+        update c;
+        update c;
+        Test.stopTest();
+        Integer sent = 0;
+        for (String body : answer.bodies) if (body.contains('case.withdrawn')) sent++;
+        Assert.areEqual(1, sent);
+    }
+
+    @IsTest
+    static void ordinaryCasesAreLeftAlone() {
+        Answer answer = new Answer(200);
+        Test.setMock(HttpCalloutMock.class, answer);
+        Test.startTest();
+        insert new Case(Subject = 'Not a 311 case');
+        Test.stopTest();
+        Assert.areEqual(0, answer.bodies.size());
+    }
+
+    @IsTest
     static void closingWithoutAnOutcomeIsRefused() {
         Test.setMock(HttpCalloutMock.class, new Answer(200));
         Case c = newCase();
