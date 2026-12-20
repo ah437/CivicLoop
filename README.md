@@ -60,6 +60,8 @@ Measured on GitHub's machines and repeated on every change. [Test results](docs/
 | **Reporting** | [Power BI report](docs/power-bi.md) |
 | **Code** | [`service.py`](src/civicloop/service.py) applies messages, [`rules.py`](src/civicloop/rules.py) decides, [`outbox.py`](src/civicloop/outbox.py) sends, [`test_failure.py`](tests/test_failure.py) tries to break it |
 
+![Real figures: 51,669 of 500,269 Toronto requests cancelled, with no reason given, and the reasons Vancouver publishes](docs/images/real-outcomes.png)
+
 ![The operations page with a stopped message, the reason, and buttons to send it again or skip it](web/assets/operations.png)
 
 ## Built with

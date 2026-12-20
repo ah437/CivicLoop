@@ -66,6 +66,8 @@ The mapping is data (`ref.external_status`), so a new status name in Salesforce 
 
 Six parts, always in this order: a headline, what was reported, what happened, a note from the team if there is one, what to do next, and where to get help. Wording lives in [`wording.py`](../../src/civicloop/wording.py) and in the outcome list.
 
+![A closed request where the crew found nothing: what happened, the note from the team and what to do next](../images/demo-cancelled.png)
+
 Never used in the headline, the explanation or the next step: *cancelled*, *duplicate*, *work order*, *division*, *status*, *reassigned*. A test checks this.
 
 ## F4. Run the service

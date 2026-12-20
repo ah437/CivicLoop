@@ -13,6 +13,8 @@ One report, for the people who run and improve the service. It answers four ques
 
 ![Preview of the Operations page, drawn by a script from the report's layout and data](images/power-bi-preview-operations.png)
 
+![Preview of the Process page](images/power-bi-preview-process.png)
+
 *Drawn by a script from the report's own layout and sample files, to check the arrangement. Power BI will look different.*
 
 ## First opening
