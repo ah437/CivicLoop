@@ -92,7 +92,7 @@ time { font-variant-numeric: tabular-nums; color: var(--ink-soft); }
 
 .messages { font-size: .88rem; }
 .messages li { padding: 7px 0 5px; border-bottom: 1px solid #e3a9b6; display: grid; grid-template-columns: 4.9em 1fr; gap: 0 8px; }
-.messages code, code { font: 500 .93em/1.4 "Overpass Mono", monospace; overflow-wrap: anywhere; }
+.messages code, code { font: 500 .93em/1.4 "Overpass Mono", monospace; overflow-wrap: anywhere; font-variant-ligatures: none; }
 .messages .what { font-weight: 600; }
 .messages .why { grid-column: 2; line-height: 1.35; }
 .bad { color: #9c1724; font-weight: 700; } .ok { color: var(--good); font-weight: 700; }
@@ -118,7 +118,7 @@ table { border-collapse: collapse; width: 100%; font-size: .93rem; margin-top: 1
 th, td { text-align: left; padding: 8px 12px 6px 0; border-bottom: 1px solid var(--rule-faint); vertical-align: top; }
 th { font-weight: 700; border-bottom-color: var(--ink); }
 td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
-.scroll { overflow-x: auto; }
+.scroll { overflow-x: auto; } td > a, td > time { white-space: nowrap; }
 .sheet > .source { font-size: .87rem; color: var(--ink-soft); margin-top: 18px; }
 .prose > * { max-width: 70ch; } .prose > * + * { margin-top: 12px; } .prose h2 { margin-top: 30px; }
 .prose ul { list-style: disc; padding-left: 1.2em; } .prose li + li { margin-top: 5px; }

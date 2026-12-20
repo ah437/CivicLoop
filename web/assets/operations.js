@@ -34,7 +34,7 @@ const open = (reference) => (reference ? h("a", { href: `#${reference}` }, refer
 function parkedRow(p) {
   const url = `${base}parked/${p.id}/`;
   return [open(p.reference), `${p.target === "CRM" ? "Salesforce" : "ServiceNow"}: ${p.operation.replace("_", " ")}`, p.last_error,
-    `${p.attempts} tries, ${p.behind} waiting behind`,
+    `${p.attempts === 1 ? "1 try" : `${p.attempts} tries`}, ${p.behind} waiting behind`,
     user.role === "operator" ? h("div", { class: "row-actions" },
       h("button", { class: "small", onclick: () => act(async () => { await api(`${url}replay`, { method: "POST" }); return `Message ${p.id} will be sent again now.`; }) }, "Send again"),
       h("button", { class: "small quiet", onclick: async () => {

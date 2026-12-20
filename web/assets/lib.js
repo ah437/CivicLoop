@@ -41,4 +41,5 @@ export async function api(path, { method = "GET", body } = {}) {
 }
 
 // Counts only. Nothing about the visitor is sent.
-export const count = (event) => { api("public/v1/page-counts", { method: "POST", body: { event } }).catch(() => {}); };
+export const saved = () => document.documentElement.dataset.mode === "saved";
+export const count = (event) => { if (!saved()) api("public/v1/page-counts", { method: "POST", body: { event } }).catch(() => {}); };

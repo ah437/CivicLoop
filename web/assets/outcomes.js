@@ -1,8 +1,8 @@
 // Real public data. Uses the service, or saved figures when the service is not there.
-import { $, api, h, number, percent } from "./lib.js";
+import { $, api, h, number, percent, saved } from "./lib.js";
 
 async function load(city) {
-  if (document.documentElement.dataset.mode !== "saved") {
+  if (!saved()) {
     try { return await api(`public/v1/open-data/${city}?top=50`); } catch { /* use the saved figures */ }
   }
   return (await fetch(`assets/recordings/${city}.json`)).json();

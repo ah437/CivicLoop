@@ -1,5 +1,5 @@
 // The demonstration. Runs live when the service is there, or plays a saved run when it is not.
-import { $, api, count, h } from "./lib.js";
+import { $, api, count, h, saved } from "./lib.js";
 import { blankCopies, threeCopies } from "./copies.js";
 
 const copies = $("#copies"), message = $("#message"), button = $("#send"), choices = $("#choices");
@@ -64,7 +64,7 @@ $("#report").addEventListener("submit", async (event) => {
   delete copies.dataset.reference;
   count("DEMO_STARTED");
   try {
-    if (document.documentElement.dataset.mode === "saved") await recorded(scenario, turn);
+    if (saved()) await recorded(scenario, turn);
     else await live(scenario, turn);
   } catch (error) {
     if (error.status === 429) { message.textContent = error.message; button.disabled = false; return; }
