@@ -53,6 +53,10 @@ sequenceDiagram
 | The worker dies while sending | Its database lock ends, and another worker sends the message again. Every call is safe to repeat |
 | Both systems look fine but disagree | The comparison every 15 minutes finds it |
 
+Here ServiceNow was down when the order was created. The pink copy shows three failed tries and the one that worked:
+
+![A request during an outage, with three failed tries before the order was created](../images/demo-system-down.png)
+
 A stopped message holds back later messages **about the same case or order only**. Sending a newer status first and an older one later would undo the newer one.
 
 ## Limits

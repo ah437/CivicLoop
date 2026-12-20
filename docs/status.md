@@ -10,7 +10,7 @@ What works, what has been proved, and what still needs an account, a computer or
 | Start from a fresh copy with Docker | Every change, on a clean GitHub machine |
 | Backup and restore | Every change |
 | The website, live and saved | Tests in a real browser |
-| Real Toronto and Vancouver figures | Loader checks fingerprints and totals. Two independent public copies of Toronto's file were identical |
+| Real Toronto and Vancouver figures | Loader checks fingerprints and totals. A fresh download from the City on 20 December 2026 gave exactly the same Toronto counts |
 
 ## Written, but not proved
 

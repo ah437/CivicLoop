@@ -9,7 +9,7 @@
   "sha256": "34f6e62f9746c57c2dcac46194f89067cd80a4572068a9f3b12a3b69fb61021b",
   "dataset": "https://open.toronto.ca/dataset/311-service-requests-customer-initiated/",
   "licence": "Contains information licensed under the Open Government Licence - Toronto",
-  "provenance": "Real public data: every 2025 row of the City's customer-initiated request file. The file came from two independent public copies on GitHub with identical bytes, not straight from the City's site."
+  "provenance": "Real public data: every 2025 row of the City's customer-initiated request file. Downloaded again from the City on 20 December 2026, with exactly the same counts."
  },
  {
   "city": "Vancouver",
