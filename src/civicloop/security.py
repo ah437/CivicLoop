@@ -38,9 +38,12 @@ def make_token(key: str, subject: str, audience: str, minutes: int, **claims: An
                        "exp": now + minutes * 60, "jti": secrets.token_hex(8), **claims}, key, algorithm="HS256")
 
 
-def read_token(key: str, token: str, audience: str) -> dict[str, Any] | None:
-    try:
-        return jwt.decode(token, key, algorithms=["HS256"], audience=audience, issuer=ISSUER,
-                          options={"require": ["exp", "sub", "aud", "iss"]})
-    except jwt.PyJWTError:
-        return None
+def read_token(keys: tuple[str | None, ...], token: str, audience: str) -> dict[str, Any] | None:
+    """Accept a token signed with any of `keys`, so the key can be changed without signing everyone out."""
+    for key in filter(None, keys):
+        try:
+            return jwt.decode(token, key, algorithms=["HS256"], audience=audience, issuer=ISSUER,
+                              options={"require": ["exp", "sub", "aud", "iss"]})
+        except jwt.PyJWTError:
+            continue
+    return None

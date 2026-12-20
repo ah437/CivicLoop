@@ -44,8 +44,11 @@ class SystemSettings:
 class Settings:
     database_url: str = field(repr=False)
     signing_key: str = field(repr=False)
+    previous_signing_key: str | None = field(repr=False)
     crm: SystemSettings
     work: SystemSettings
+    demo_crm: SystemSettings | None      # set when the demo must keep using the simulators
+    demo_work: SystemSettings | None
     salesforce_api_version: str
     servicenow_table: str
     demo_mode: bool
@@ -59,20 +62,33 @@ class Settings:
     web_dir: str
 
 
+def _demo(system: str, main_url: str) -> SystemSettings | None:
+    """The simulator's address for the demo, when the main address is the real product."""
+    url = os.environ.get(f"DEMO_{system}_BASE_URL", "").rstrip("/")
+    if not url or url == main_url:
+        return None
+    return SystemSettings(url, os.environ.get(f"DEMO_{system}_CLIENT_ID", "civicloop"), _secret(f"DEMO_{system}_CLIENT_SECRET"))
+
+
 def load() -> Settings:
+    crm_url = os.environ.get("CRM_BASE_URL", "http://localhost:8100/salesforce").rstrip("/")
+    work_url = os.environ.get("WORK_BASE_URL", "http://localhost:8100/servicenow").rstrip("/")
     return Settings(
         database_url=_secret("DATABASE_URL"),
         signing_key=_secret("SIGNING_KEY", 32),
+        previous_signing_key=_secret("PREVIOUS_SIGNING_KEY", 32) if os.environ.get("PREVIOUS_SIGNING_KEY") else None,
         crm=SystemSettings(
-            os.environ.get("CRM_BASE_URL", "http://localhost:8100/salesforce").rstrip("/"),
+            crm_url,
             os.environ.get("CRM_CLIENT_ID", "civicloop"),
             _secret("CRM_CLIENT_SECRET"),
         ),
         work=SystemSettings(
-            os.environ.get("WORK_BASE_URL", "http://localhost:8100/servicenow").rstrip("/"),
+            work_url,
             os.environ.get("WORK_CLIENT_ID", "civicloop"),
             _secret("WORK_CLIENT_SECRET"),
         ),
+        demo_crm=_demo("CRM", crm_url),
+        demo_work=_demo("WORK", work_url),
         salesforce_api_version=os.environ.get("SALESFORCE_API_VERSION", "v62.0"),
         servicenow_table=os.environ.get("SERVICENOW_TABLE", "u_civicloop_work_order"),
         demo_mode=_flag("DEMO_MODE"),
