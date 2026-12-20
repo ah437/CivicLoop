@@ -1,9 +1,9 @@
 # Security
 
-This is a student project with simulated data. There is no live service that holds personal information.
+CivicLoop is a portfolio project running on simulated data. There's no live service holding anyone's personal information.
 
-Found a weakness? Please report it privately: **Security** tab, **Report a vulnerability**. If that is not available, open an issue that says only that you found something, without details.
+Found a weakness anyway? Report it privately under the **Security** tab, **Report a vulnerability**. If that isn't available, open an issue that says you found something, and leave the details out.
 
-Say what you did, what happened, and what you expected. The [security notes](docs/technical/security.md) list the known gaps.
+It helps to include what you did, what happened and what you expected. The [security notes](docs/operations/security.md#known-gaps) already list the known gaps.
 
-Please do not send test requests to the City of Toronto's 311 service, and do not test anything that belongs to the City.
+Please don't send test requests to Toronto's real 311 service, and don't test anything that belongs to the City.

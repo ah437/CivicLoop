@@ -1,6 +1,6 @@
 """ServiceNow: the division's work order. Uses the Table API on one custom table.
 
-See docs/technical/integration-servicenow.md for the table definition.
+See docs/integrations/servicenow.md for the table definition.
 """
 
 from typing import Any

@@ -1,6 +1,8 @@
+[Docs](../README.md) / [Product](README.md) / **User stories**
+
 # User stories
 
-Each story names the need, how to tell it is done, and what was left out. The tests are linked from [traceability](../business/traceability.md).
+What each story needs, how to tell it's done, and what was left out on purpose. [Traceability](../business/traceability.md) links each requirement to its tests.
 
 ## 1. I know why it closed
 
@@ -10,7 +12,7 @@ Each story names the need, how to tell it is done, and what was left out. The te
 - Given they choose *Not found*, then I read what that means, the crew's note if there is one, and what to do next.
 - The answer never uses *cancelled*, *work order* or *division*.
 
-**Left out:** a place to argue with the decision. It needs someone to read and answer, so it is a service, not a screen.
+**Left out:** a place to argue with the decision. Someone would have to read and answer those, which makes it a service, not a screen.
 **Size:** 3 points. **Built.** FR-04, FR-05, FR-11
 
 ## 2. I only report it once
@@ -41,9 +43,9 @@ Each story names the need, how to tell it is done, and what was left out. The te
 **As** a crew member, **I want** to close a job in a few seconds, **so that** I can get to the next one.
 
 - I choose from a short list. I write a note only if I choose *Another reason*.
-- If I press the button twice, or have no signal and it sends later, nothing goes wrong.
+- If I tap twice, or lose signal and it sends later, nothing breaks.
 
-**Left out:** the crew's own screen. They keep using ServiceNow.
+**Left out:** the crew's own screen. They stay in ServiceNow.
 **Size:** 3 points. **Built, against the simulator.** FR-05, FR-07
 
 ## 5. I find out before residents do
@@ -54,7 +56,7 @@ Each story names the need, how to tell it is done, and what was left out. The te
 - I can send it again, or skip it with a reason. Either is recorded with my name.
 - I can find everything about one request from any of its numbers.
 
-**Left out:** alerts to a phone. A script can call a webhook.
+**Left out:** alerts to a phone. There's a script that can call a webhook.
 **Size:** 5 points. **Built.** FR-12, FR-13
 
 ## 6. I know when to expect it
@@ -64,5 +66,9 @@ Each story names the need, how to tell it is done, and what was left out. The te
 - Given a team sets or changes a date, then I see the new date and why it changed.
 - Given the date passes, then I am told, and so is the team.
 
-**Not built.** It needs dates that teams trust. A wrong date is worse than none.
+**Not built.** It needs dates that teams actually trust, and a wrong date is worse than none.
 **Size:** 8 points. On the [roadmap](roadmap.md)
+
+---
+
+Previous: [Product](README.md) &nbsp;|&nbsp; Next: [Roadmap](roadmap.md)

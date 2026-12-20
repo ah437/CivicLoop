@@ -1,6 +1,8 @@
+[Docs](../README.md) / [Business analysis](README.md) / **Fit-gap**
+
 # Fit-gap
 
-Could Salesforce and ServiceNow do this on their own? This compares what the products do out of the box with what the [requirements](requirements.md) ask for. It comes from product documentation and developer guides, not from a vendor or a live system.
+Could Salesforce and ServiceNow just do this themselves? Partly. This compares what they do out of the box with what the [requirements](requirements.md) need. It's based on product documentation, not on a vendor's input or a live system.
 
 | Need | Salesforce | ServiceNow | Gap | Filled by |
 |---|---|---|---|---|
@@ -22,9 +24,9 @@ Could Salesforce and ServiceNow do this on their own? This compares what the pro
 | **B. An integration platform**, such as MuleSoft or Azure Logic Apps | Ready-made connectors and monitoring | Licence cost. Business rules end up in diagrams that are hard to test |
 | **C. A small service in the middle** (chosen) | Rules in one place with tests. One history. A new system is a new connector | Someone must run it. It can fail too, so it needs a runbook |
 
-**C was chosen because this project is about understanding the problem**, and C shows every part of it. A city that already pays for an integration platform should look hard at B first, and keep the rules, the outcome list and the tests.
+**Option C won here because the point of the project is to understand the problem**, and C puts every part of it in the open. A city that already pays for an integration platform should take a hard look at B first. The rules, the outcome list and the tests would still carry over.
 
-## Configuration compared with code
+## What needs a release, and what doesn't
 
 | Change | Who can make it |
 |---|---|
@@ -32,3 +34,7 @@ Could Salesforce and ServiceNow do this on their own? This compares what the pro
 | A new team or request type | Data change, plus a group in ServiceNow and a value in Salesforce |
 | A new outcome | Data change, plus the list in the ServiceNow business rule. See the [change request](change-request-01.md) |
 | A new rule or a new system | Code, tests and a release |
+
+---
+
+Previous: [Functional specification](functional-specification.md) &nbsp;|&nbsp; Next: [Acceptance tests](acceptance-tests.md)

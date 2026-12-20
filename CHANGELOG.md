@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1, 20 December 2026
+
+Design and documentation. No change to the API, the DB or the business rules.
+
+- New identity: logo, colours, and a toolkit that draws every diagram
+- Redesigned UI, with a live route that shows each message travelling between systems
+- Picking a situation now shows a saved example right away
+- Map of cancelled requests by ward on the real-data page
+- README rewritten, docs reorganised into five sections
+
 ## 1.0.0, 20 December 2026
 
 First complete version.
@@ -13,6 +23,6 @@ First complete version.
 - Containers, Azure definition, backup, restore, drills and access review
 - 24 requirements, each with a test
 
-Five defects were found and fixed along the way. [Incidents](docs/technical/incidents.md) lists them.
+Five defects were found and fixed along the way. [Incidents](docs/operations/incidents.md) lists them.
 
 **Not yet proved:** real Salesforce, real ServiceNow, Azure, Power BI Desktop, and usability with real people. See [status](docs/status.md).

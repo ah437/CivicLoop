@@ -12,6 +12,20 @@ export function h(tag, props = {}, ...children) {
   return el;
 }
 
+const SVG = "http://www.w3.org/2000/svg";
+export function svg(tag, props = {}, ...children) {
+  const el = document.createElementNS(SVG, tag);
+  for (const [key, value] of Object.entries(props)) {
+    if (key.startsWith("on")) el.addEventListener(key.slice(2), value);
+    else el.setAttribute(key, value);
+  }
+  el.append(...children.flat());
+  return el;
+}
+// Decorative: the text beside an icon always says the same thing.
+export const icon = (name) => svg("svg", { class: "icon", "aria-hidden": "true" }, svg("use", { href: `assets/icons.svg#${name}` }));
+export const pill = (tone, text, symbol) => h("span", { class: `pill ${tone}` }, symbol && icon(symbol), text);
+
 export const $ = (selector, root = document) => root.querySelector(selector);
 export const number = (n) => Number(n).toLocaleString("en-CA");
 export const percent = (part, whole) => (whole ? `${((100 * part) / whole).toFixed(1)}%` : "0%");
@@ -40,6 +54,6 @@ export async function api(path, { method = "GET", body } = {}) {
   return isJson ? response.json() : null;
 }
 
-// Counts only. Nothing about the visitor is sent.
 export const saved = () => document.documentElement.dataset.mode === "saved";
+// Counts only. Nothing about the visitor is sent.
 export const count = (event) => { if (!saved()) api("public/v1/page-counts", { method: "POST", body: { event } }).catch(() => {}); };

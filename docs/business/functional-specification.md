@@ -1,10 +1,13 @@
+[Docs](../README.md) / [Business analysis](README.md) / **Functional specification**
+
 # Functional specification
 
-What each part does, in enough detail to build or test it. Rules are in [decision tables](decision-tables.md). Message formats are in the [API guide](../technical/api.md).
+What each part does, in enough detail to build or test it. The rules themselves are in the [decision tables](decision-tables.md), and message formats are in the [API docs](../architecture/api.md).
 
 ## Status
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Segoe UI, Arial, sans-serif", "primaryColor": "#ffffff", "primaryBorderColor": "#1d2758", "primaryTextColor": "#1d2758", "lineColor": "#56608a", "secondaryColor": "#fff1b3", "tertiaryColor": "#f4f6fb", "clusterBkg": "#f4f6fb", "clusterBorder": "#c9d0e6", "edgeLabelBackground": "#ffffff", "actorBkg": "#ffffff", "actorBorder": "#1d2758", "signalColor": "#1d2758", "noteBkgColor": "#fff1b3", "noteBorderColor": "#e2c65a", "activationBkgColor": "#e6eaf6"}}}%%
 stateDiagram-v2
     [*] --> Received
     Received --> WithTeam: work order saved, or team accepts
@@ -21,7 +24,7 @@ stateDiagram-v2
     InProgress: In progress
 ```
 
-## Status in each system
+## What each system calls it
 
 | CivicLoop | Salesforce `Status` | ServiceNow `state` | Resident sees |
 |---|---|---|---|
@@ -34,7 +37,7 @@ stateDiagram-v2
 | Closed, withdrawn | Closed | 4 | Closed at your request |
 | Needs a supervisor | Assigned, with a flag | 1 or 2 | We are deciding which team should do this |
 
-The mapping is data (`ref.external_status`), so a new status name in Salesforce needs no code change.
+The mapping is data (`ref.external_status`), so renaming a status in Salesforce doesn't need a code change.
 
 ## F1. Open a request
 
@@ -66,7 +69,7 @@ The mapping is data (`ref.external_status`), so a new status name in Salesforce 
 
 Six parts, always in this order: a headline, what was reported, what happened, a note from the team if there is one, what to do next, and where to get help. Wording lives in [`wording.py`](../../src/civicloop/wording.py) and in the outcome list.
 
-![A closed request where the crew found nothing: what happened, the note from the team and what to do next](../images/demo-cancelled.png)
+<img src="../images/copies-cancelled.png" alt="A closed request where the crew found nothing: what happened, the note from the team and what to do next" width="100%">
 
 Never used in the headline, the explanation or the next step: *cancelled*, *duplicate*, *work order*, *division*, *status*, *reassigned*. A test checks this.
 
@@ -84,3 +87,7 @@ Every change is in the audit log with a name and a time.
 ## F5. Compare records
 
 Every 15 minutes, read both systems and compare: status, outcome and team in Salesforce, and open or closed and the number of copies in ServiceNow. A difference is *on the way* if a message about it is waiting or was sent in the last two minutes. Anything else is a fault.
+
+---
+
+Previous: [Decision tables](decision-tables.md) &nbsp;|&nbsp; Next: [Fit-gap](fit-gap.md)

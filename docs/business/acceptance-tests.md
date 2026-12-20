@@ -1,10 +1,13 @@
+[Docs](../README.md) / [Business analysis](README.md) / **Acceptance tests**
+
 # Acceptance tests
 
-For someone from the business to run by hand. Each one is also covered by an automated test, but a person can judge something a machine cannot: is the answer any good?
+Twenty checks for someone on the business side to run by hand. They're all covered by automated tests too, but a test can't tell you whether the answer is any *good*.
 
-**Status: none has been signed off.** The last column is empty until somebody other than the author runs them.
+> [!IMPORTANT]
+> Nothing here has been signed off yet. The last column stays empty until somebody who didn't build this runs them.
 
-**Before you start:** run the project, open the demo in one tab and the operations page in another. *Crew* steps happen by themselves in the five demo scenarios. For the rest, use the interactive API page at `/api-docs`.
+**Setup:** start the app, then open the demo in one tab and the operations page in another. In the five demo scenarios the crew's steps happen by themselves. For everything else, use the interactive API page at `/api-docs`.
 
 | # | Requirement | Do this | Expect | Result |
 |---|---|---|---|---|
@@ -34,3 +37,7 @@ For someone from the business to run by hand. Each one is also covered by an aut
 1. Without looking back, what happened to the request in test 05? What would you do next?
 2. Which word or sentence would you change first?
 3. What would you need to see before you used this at work?
+
+---
+
+Previous: [Fit-gap](fit-gap.md) &nbsp;|&nbsp; Next: [Change request](change-request-01.md)

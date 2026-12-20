@@ -1,71 +1,163 @@
-# CivicLoop 311
+<p align="center">
+  <img src="docs/images/banner.svg" alt="CivicLoop: when a 311 request closes, the resident should know why" width="100%">
+</p>
 
-[![CI](https://github.com/ah437/CivicLoop/actions/workflows/ci.yml/badge.svg)](https://github.com/ah437/CivicLoop/actions/workflows/ci.yml)
+<p align="center">
+  <a href="https://github.com/ah437/CivicLoop/actions/workflows/ci.yml"><img src="https://github.com/ah437/CivicLoop/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <img src="https://img.shields.io/badge/Python-3.13-141c4a?logo=python&logoColor=white" alt="Python 3.13">
+  <img src="https://img.shields.io/badge/FastAPI-141c4a?logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PostgreSQL-16-141c4a?logo=postgresql&logoColor=white" alt="PostgreSQL 16">
+  <img src="https://img.shields.io/badge/Docker-Compose-141c4a?logo=docker&logoColor=white" alt="Docker Compose">
+  <img src="https://img.shields.io/badge/tests-131-176b3a" alt="131 tests">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-56608a" alt="MIT licence"></a>
+</p>
 
-**When a 311 request closes, the resident should know what happened and why.** CivicLoop keeps one request in step between the system that takes the report (Salesforce) and the system that sends the crew (ServiceNow), and turns the result into a plain answer.
+<p align="center">
+  <a href="#the-problem"><b>Problem</b></a> &nbsp;|&nbsp;
+  <a href="#how-it-works"><b>How it works</b></a> &nbsp;|&nbsp;
+  <a href="#architecture"><b>Architecture</b></a> &nbsp;|&nbsp;
+  <a href="#the-app"><b>Screenshots</b></a> &nbsp;|&nbsp;
+  <a href="#quick-start"><b>Quick start</b></a> &nbsp;|&nbsp;
+  <a href="docs/README.md"><b>Docs</b></a>
+</p>
 
-> Independent student project. Not affiliated with the City of Toronto. Every request is simulated, and Salesforce and ServiceNow are stand-ins that run with the project. The figures on the *Real outcomes* page are real public data.
+## What is CivicLoop?
 
-![One request shown as three copies: what the resident reads, what the rules decided, and what the software sent](docs/images/demo-wrong-team.png)
+CivicLoop is an integration service that keeps one 311 request in sync between two systems: Salesforce, where the report comes in, and ServiceNow, where the crew gets its work order. When the job closes, CivicLoop makes sure there's a reason attached, and turns it into something a resident can actually read.
 
-## Why
+You can watch it happen. Pick a situation, send the report, and follow the same request from three sides: what the resident sees, what the business rules decided, and every message the software sent.
 
-Toronto's 2025 file of 311 requests has 500,269 rows. 51,669 of them are cancelled, and the file has no column for a reason. Vancouver publishes one. The City's own [June 2026 report](https://www.toronto.ca/legdocs/mmis/2026/cc/bgrd/backgroundfile-288660.pdf) says duplicate requests are often cancelled and customers then cannot see progress. It plans clearer outcomes for all requests by the end of 2027. This project shows one way the systems behind that could work.
+<p align="center"><img src="docs/images/demo.gif" alt="Demo: a report goes to the wrong team, gets moved, and closes with the same reference number" width="100%"></p>
 
-## Try it
+> [!NOTE]
+> This is an independent portfolio project. It isn't affiliated with or endorsed by the City of Toronto. All requests are simulated, and so are Salesforce and ServiceNow. The 311 statistics are real public data.
 
-You need Docker and Python 3. Nothing else, and no accounts.
+## The problem
+
+Report a missed garbage bin in Toronto and the request might end up as **Cancelled**. Did a crew come? Was it a duplicate? Should you report it again? The public record doesn't say.
+
+<p align="center"><img src="docs/images/problem.svg" alt="The public record shows only the status Cancelled. CivicLoop shows what happened, a note from the team, and what to do next" width="100%"></p>
+
+That isn't rare. Toronto's 2025 file has 500,269 requests, and **51,669 of them were cancelled with no reason in the data**. It happens in every ward.
+
+<p align="center"><img src="docs/images/cancelled-by-ward.svg" alt="Map of Toronto's 25 wards. The share of requests cancelled runs from 8 to 13 percent" width="86%"></p>
+
+Vancouver publishes a closing reason, so it can be done. Toronto has said it's working on this too: a [June 2026 City report](https://www.toronto.ca/legdocs/mmis/2026/cc/bgrd/backgroundfile-288660.pdf) plans clearer outcomes for every request by the end of 2027. CivicLoop explores what the systems underneath would need to do to make that possible.
+
+## How it works
+
+<p align="center"><img src="docs/images/journey.svg" alt="Four steps: report in Salesforce, route in CivicLoop, work in ServiceNow, answer back to the resident" width="100%"></p>
+
+The happy path is easy. Most of the work went into the other four:
+
+| What happens | What CivicLoop does |
+|---|---|
+| **The crew can't do the job** | Won't close the request until the crew picks a reason. The resident gets that reason and a next step. |
+| **Two people report the same thing** | Links the reports, sends one crew, and answers both people. |
+| **It goes to the wrong team** | Opens a new work order for the right team. The reference number stays the same. |
+| **ServiceNow goes down** | Holds the message and retries with backoff. If six tries fail, it stops and flags an operator. |
+
+All of these are in the demo. The exact rules are in the [decision tables](docs/business/decision-tables.md).
+
+## Architecture
+
+<p align="center"><img src="web/assets/architecture.svg" alt="Architecture diagram: Salesforce, the CivicLoop API, PostgreSQL, the worker, ServiceNow, the web UI, Power BI and the simulators" width="100%"></p>
+
+The hard part of syncing two systems isn't sending a message. It's what happens when a reply gets lost, or the same message shows up twice, or updates arrive in the wrong order.
+
+CivicLoop handles that with an **inbox and outbox** in PostgreSQL. An incoming event, the change it causes and the messages that need to go out are all saved in [one DB transaction](src/civicloop/service.py), so they either all happen or none do. A separate [worker](src/civicloop/outbox.py) then delivers the outgoing messages, in order, and retries the ones that fail.
+
+Every message has an ID and every work-order update has a sequence number. That makes repeats and late arrivals safe to ignore.
+
+<p align="center"><img src="docs/images/outage.svg" alt="ServiceNow is down for three tries. The fourth works, and only one work order is created" width="100%"></p>
+
+### Does it hold up?
+
+The [failure test](tests/test_failure.py) pushes 2,000 requests through the real service while messages repeat, arrive out of order, and 30% of outgoing calls fail. Half of those fail *after* the other system has already saved the work, which is the nasty case. The same traffic also goes through a simple "apply it and retry" design for comparison.
+
+<p align="center"><img src="web/assets/results.svg" alt="Requests left in the wrong state out of 2,000. Simple design: 419, 438, 452. CivicLoop: 0, 0, 0" width="100%"></p>
+
+| | Target | Measured |
+|---|---|---|
+| Lost updates or duplicate work orders | 0 | 0 across 6,000 requests |
+| Updates delivered within 60 seconds | 95% at 20 reports/min | 100% at 120 reports/min |
+| Recovery after losing the database | Under 60 minutes | 21 seconds, from backup to running |
+
+These ran on a dev machine and on GitHub's runners, against the simulators. [Testing](docs/architecture/testing.md) covers the method and its limits.
+
+## The app
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/images/screen-demo.png" alt="Demo page: the message route and the three copies of a request"><br><b>Demo</b><br>Five situations, run live. One request seen by the resident, the team and the system.</td>
+    <td width="50%" valign="top"><img src="docs/images/screen-operations.png" alt="Operations page with one stopped message"><br><b>Operations</b><br>Stopped messages with the cause, plus replay, skip, search by trace ID, and a check that both systems agree.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/images/screen-real-data.png" alt="Real data page with a map of Toronto's wards"><br><b>Real data</b><br>How 500,269 real Toronto requests ended, by type and by ward.</td>
+    <td width="50%" valign="top"><img src="docs/images/screen-how-it-works.png" alt="How it works page with the architecture diagram"><br><b>How it works</b><br>The design, the guarantees and the limits, for people who won't read the docs.</td>
+  </tr>
+</table>
+
+There's also a [Power BI report](docs/operations/power-bi.md) on top of the same DB, for delivery performance, failures and incidents.
+
+## Tech stack
+
+| Layer | What's used |
+|---|---|
+| **Backend** | Python 3.13, FastAPI, Pydantic, psycopg 3 |
+| **Data** | PostgreSQL 16 with triggers, partial indexes and separate roles. Plain SQL migrations |
+| **Integrations** | Salesforce REST API, ServiceNow Table API, OAuth 2.0 client credentials |
+| **Frontend** | HTML, CSS and JavaScript modules. No framework and no build step |
+| **Infrastructure** | Docker Compose, Nginx, Azure (Bicep), Bash, PowerShell |
+| **Quality** | pytest, Playwright, ruff, mypy, GitHub Actions |
+| **Reporting** | Power BI project files over read-only SQL views |
+
+## Quick start
+
+You'll need Docker and Python 3. No accounts or API keys.
 
 ```bash
-git clone https://github.com/ah437/CivicLoop.git && cd CivicLoop
-python3 scripts/make_env.py          # writes .env with random secrets
+git clone https://github.com/ah437/CivicLoop.git
+cd CivicLoop
+python3 scripts/make_env.py      # writes .env with random secrets
 docker compose up --build
 ```
 
-Open <http://localhost:8080>. Tick a situation and send the report. For the operations page, sign in as `operator` with the `CONSOLE_PASSWORD` from `.env`. [Setup](docs/setup.md) covers running without Docker, Power BI, Azure and the real products.
+Open **http://localhost:8080**. To get into the operations page, sign in as `operator` with the `CONSOLE_PASSWORD` from your `.env`.
 
-## What it does
+CI runs these same steps on a clean machine for every push, so they should just work. If you'd rather skip Docker, or want to set up Azure or Power BI, see [Getting started](docs/getting-started.md).
 
-![Architecture: Salesforce to API to PostgreSQL to worker to ServiceNow, and back](web/assets/architecture.svg)
+<details>
+<summary><b>Project layout</b></summary>
 
-| When | What the service does |
-|---|---|
-| A crew finishes, or cannot | Closes the request only with a reason the resident can read |
-| Two people report one problem | Joins the reports, sends one crew, and answers both people |
-| The wrong team gets it | Moves it and keeps the same reference number |
-| A message arrives twice, late or out of order | Keeps it in the history and changes nothing |
-| A system is down | Waits, tries again, and after six tries asks a person |
-| Two systems disagree | Finds it by comparing records every 15 minutes |
+```
+src/civicloop/       the service: API, business rules, worker, integrations
+src/simulators/      stand-ins for Salesforce and ServiceNow that can fail on demand
+db/migrations/       tables, constraints, triggers, roles and reporting views
+web/                 the UI
+tests/               131 tests, including the failure test
+integrations/        config for real Salesforce and ServiceNow accounts
+powerbi/             the report and its data model, as text files
+infra/               Nginx and Azure
+scripts/             setup, backup, restore, load test and failure drills
+design/              logo, colours and the code that draws every diagram
+docs/                everything else
+```
+</details>
 
-## Does it work?
+## What's not done yet
 
-Measured on GitHub's machines and repeated on every change. [Test results](docs/technical/testing.md) has the detail and the limits.
+Worth knowing before you dig in:
 
-| Test | Result |
-|---|---|
-| 2,000 requests, messages repeated and shuffled, 30% of calls failing, three runs | 0 wrong, 0 extra work orders. A simple design got 419 to 452 wrong and made 365 to 403 extra orders |
-| 120 reports a minute for 4 minutes (target: 20) | All 2,712 updates sent within 60 seconds. 95% within 0.24 seconds |
-| Database deleted, then restored from a backup | Running again in 21 seconds with every request |
-| Automated tests | 130, covering 24 of 24 [requirements](docs/business/traceability.md) |
+- **Real Salesforce and ServiceNow.** The config is written, but it's only been tested against the simulators.
+- **Azure.** The Bicep compiles. It hasn't been deployed.
+- **Power BI.** The files pass Microsoft's schemas, but the report hasn't been opened in Power BI Desktop yet.
+- **User testing.** Nobody outside the project has tried the wording. The plan is [written up](docs/product/wording-test.md).
 
-**Not tested:** real Salesforce, real ServiceNow, a live Azure deployment, the report inside Power BI Desktop, and usability with real people. [Status](docs/status.md) says what each one needs.
+[Project status](docs/status.md) has the full list and the next step for each one. There's also a note on [how this was built](docs/how-this-was-built.md), including the AI assistance.
 
-## Where to look
+## Licence and data
 
-| If you care about | Start with |
-|---|---|
-| **Systems analysis** | [Architecture](docs/technical/architecture.md), [API](docs/technical/api.md), [database](docs/technical/database.md), [Salesforce](docs/technical/integration-salesforce.md) and [ServiceNow](docs/technical/integration-servicenow.md) integration, [runbook](docs/technical/runbook.md), [incidents and defects](docs/technical/incidents.md), [security](docs/technical/security.md) |
-| **Product** | [Strategy](docs/product/strategy.md), [stories](docs/product/user-stories.md), [roadmap](docs/product/roadmap.md), [wording test](docs/product/wording-test.md) |
-| **Business analysis** | [Problem and processes](docs/business/problem-and-processes.md), [requirements](docs/business/requirements.md), [decision tables](docs/business/decision-tables.md), [functional specification](docs/business/functional-specification.md), [fit-gap](docs/business/fit-gap.md), [acceptance tests](docs/business/acceptance-tests.md) |
-| **Reporting** | [Power BI report](docs/power-bi.md) |
-| **Code** | [`service.py`](src/civicloop/service.py) applies messages, [`rules.py`](src/civicloop/rules.py) decides, [`outbox.py`](src/civicloop/outbox.py) sends, [`test_failure.py`](tests/test_failure.py) tries to break it |
+The code is [MIT](LICENSE). City data contains information licensed under the [Open Government Licence – Toronto](https://open.toronto.ca/open-data-licence/) and the [Open Government Licence – Vancouver](https://opendata.vancouver.ca/pages/licence/).
 
-![Real figures: 51,669 of 500,269 Toronto requests cancelled, with no reason given, and the reasons Vancouver publishes](docs/images/real-outcomes.png)
-
-![The operations page with a stopped message, the reason, and buttons to send it again or skip it](web/assets/operations.png)
-
-## Built with
-
-Python, FastAPI, PostgreSQL, plain HTML and JavaScript, Docker, Nginx, Bicep, Power BI and GitHub Actions. [Decisions](docs/technical/decisions.md) explains each choice and what was left out. [How this was built](docs/how-this-was-built.md) explains the part an AI assistant played.
-
-Code: [MIT](LICENSE). City data: Open Government Licences of [Toronto](https://open.toronto.ca/open-data-licence/) and [Vancouver](https://opendata.vancouver.ca/pages/licence/).
+CivicLoop's name, logo and design are its own. The City's logo and 311 marks are [deliberately not used](docs/brand.md#why-theres-no-city-logo).
