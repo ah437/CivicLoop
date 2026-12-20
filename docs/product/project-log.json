@@ -52,7 +52,7 @@
    "detected_at": "2026-12-20T16:17:20Z",
    "resolved_at": "2026-12-20T16:20:55Z",
    "root_cause": "The old team kept working after the move, and nobody told its system again",
-   "record": "docs/technical/incidents.md#1-replaced-work-order-stayed-open"
+   "record": "docs/operations/incidents.md#1-replaced-work-order-stayed-open"
   },
   {
    "id": 2,
@@ -62,7 +62,7 @@
    "detected_at": "2026-12-20T16:53:59Z",
    "resolved_at": "2026-12-20T16:54:20Z",
    "root_cause": "Database volume deleted on purpose",
-   "record": "docs/technical/incidents.md#2-server-lost-restored-from-backup"
+   "record": "docs/operations/incidents.md#2-server-lost-restored-from-backup"
   },
   {
    "id": 3,
@@ -72,7 +72,7 @@
    "detected_at": "2026-12-20T16:55:37Z",
    "resolved_at": "2026-12-20T16:56:07Z",
    "root_cause": "Token refused twice in a row",
-   "record": "docs/technical/incidents.md#3-salesforce-refuses-sign-in"
+   "record": "docs/operations/incidents.md#3-salesforce-refuses-sign-in"
   },
   {
    "id": 4,
@@ -82,7 +82,7 @@
    "detected_at": "2026-12-20T16:56:09Z",
    "resolved_at": "2026-12-20T16:57:17Z",
    "root_cause": "503 from every call for 45 seconds",
-   "record": "docs/technical/incidents.md#4-servicenow-stops-answering"
+   "record": "docs/operations/incidents.md#4-servicenow-stops-answering"
   },
   {
    "id": 5,
@@ -92,7 +92,7 @@
    "detected_at": "2026-12-20T16:57:19Z",
    "resolved_at": "2026-12-20T16:57:49Z",
    "root_cause": "correlation_id no longer existed, so ServiceNow ignored it",
-   "record": "docs/technical/incidents.md#5-servicenow-renames-a-field"
+   "record": "docs/operations/incidents.md#5-servicenow-renames-a-field"
   }
  ]
 }

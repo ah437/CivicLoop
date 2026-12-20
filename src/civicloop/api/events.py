@@ -1,4 +1,4 @@
-"""Endpoints for the two outside systems. Contract: docs/technical/api.md."""
+"""Endpoints for the two outside systems. Contract: docs/architecture/api.md."""
 
 from datetime import datetime
 from typing import Annotated, Any, Literal

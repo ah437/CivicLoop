@@ -1,8 +1,10 @@
+[Docs](../README.md) / [Product](README.md) / **Roadmap**
+
 # Roadmap
 
-## Choosing what to build
+## What got picked, and why
 
-Scored with RICE: reach × impact × confidence ÷ effort. Reach counts requests in a year that involve **our user**, someone whose request closed or stalled without a clear answer.
+Scored with RICE: reach x impact x confidence / effort. Reach only counts requests that involve *our* user, meaning someone whose request closed or stalled without a clear answer.
 
 | Idea | Reach | Impact | Confidence | Effort (weeks) | Score | Decision |
 |---|---|---|---|---|---|---|
@@ -13,9 +15,9 @@ Scored with RICE: reach × impact × confidence ÷ effort. Reach counts requests
 | Expected date, and a warning when it passes | 38,863 | 2 | 50% | 5 | 7,773 | Next |
 | Another status tracker | 58,586 | 0.25 | 50% | 4 | 1,831 | Stopped |
 
-Real counts come from Toronto's 2025 file: 51,669 cancelled, 38,863 still open, and 58,586 cancelled or unknown. **\* Assumed** 8% and 10% of 500,269, because nobody publishes these. That is why confidence is 30%.
+The real numbers come from Toronto's 2025 file: 51,669 cancelled, 38,863 still open, 58,586 cancelled or unknown. **\* are guesses:** 8% and 10% of all requests, because nobody publishes those figures. That's why their confidence is only 30%.
 
-**The scores are not the decision.** The two starred rows would rank lower if the guesses are high. They were built anyway, because the City's own report names both problems, and because closing with a reason does not work if the request has been lost on the way.
+RICE didn't make the decision by itself. If those guesses are high, the two starred rows drop down the list. They got built anyway, because the City's own report names both problems, and because a good closing reason is no use if the request got lost on the way there.
 
 ## Releases
 
@@ -27,17 +29,21 @@ Real counts come from Toronto's 2025 file: 51,669 cancelled, 38,863 still open, 
 | **1.3 Cloud** | Someone other than the author can run it | Deployed, one drill done in Azure, restored from a backup by following the runbook |
 | **2.0 Expected dates** | Waiting is as clear as closing | Story 6. Only if round two shows that people want it |
 
-Order matters. 1.1 comes first because it is cheap and could change everything after it.
+1.1 comes first because it's cheap, and it could change everything after it.
 
-## Later, if there is a reason
+## Maybe later
 
 - **Delays with a date**, from [change request 01](../business/change-request-01.md).
-- **Separate two reports** that were joined by mistake. Build it the first time it happens in testing.
-- **Microsoft Entra sign-in**, before any real staff use it.
-- **French, and other languages.** Wording is in one file and one table, which helps. It needs a translator, not a tool.
+- **Splitting two reports** that were linked by mistake. Build it the first time it comes up in testing.
+- **Entra ID sign-in**, before any real staff use it.
+- **French and other languages.** All the wording is in one file and one table, so it's doable. It needs a translator, not a tool.
 
 ## Stopped
 
-- **Another tracker.** The City has one, and so does SolveTO.
-- **Predicting how long a request will take.** The public file has no closing date, so there is nothing to learn from.
-- **A chatbot.** It would have to make up the reason that nobody recorded.
+- **Another tracker.** The City has one. So does SolveTO.
+- **Predicting how long a request will take.** The public file has no closing date, so there's nothing to learn from.
+- **A chatbot.** It'd have to make up the reason nobody recorded.
+
+---
+
+Previous: [User stories](user-stories.md) &nbsp;|&nbsp; Next: [Wording test](wording-test.md)

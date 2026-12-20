@@ -92,3 +92,11 @@ def test_counting_keeps_no_address_or_date() -> None:
     out = io.StringIO()
     assert load.count("toronto", raw, out) == 2
     assert out.getvalue().splitlines() == ["division,request_type,status,closure_reason,requests", "Roads,Pothole,New,,2"]
+
+
+@pytest.mark.req("FR-16")
+def test_ward_map_adds_up_to_the_city_file() -> None:
+    data = json.loads(pathlib.Path("web/assets/wards.json").read_text(encoding="utf-8"))
+    assert len(data["wards"]) == 25
+    for key, total in (("requests", 500269), ("cancelled", 51669)):
+        assert sum(w[key] for w in data["wards"]) + data["no_ward"][key] == total

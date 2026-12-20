@@ -1,6 +1,10 @@
+[Docs](../README.md) / [Business analysis](README.md) / **Decision tables**
+
 # Decision tables
 
-The rules as tables, so they can be checked without reading code. [`rules.py`](../../src/civicloop/rules.py) follows them, and [`test_rules.py`](../../tests/test_rules.py) tests each row. These are proposals, not City policy.
+The business rules, written so you can check them without reading any code. [`rules.py`](../../src/civicloop/rules.py) implements them and [`test_rules.py`](../../tests/test_rules.py) tests every row.
+
+These are proposals, not City policy.
 
 ## BR-01: allowed status changes
 
@@ -56,7 +60,7 @@ The rules as tables, so they can be checked without reading code. [`rules.py`](.
 | No | Open | No | Keep, do not apply |
 | No | Open | Yes | Apply |
 
-A message that was **refused** does not count as seen. Once corrected, it can be sent again with the same number.
+A message that was **refused** doesn't count as seen, so once it's fixed it can be sent again with the same ID.
 
 ## BR-09: the resident changes their mind
 
@@ -78,4 +82,8 @@ A message that was **refused** does not count as seen. Once corrected, it can be
 | `OTHER_REASON` | The team closed this request without doing the work. | Read the note from the team. |
 | `WITHDRAWN` | You asked to cancel this request. | You do not need to do anything. |
 
-Vancouver's published reasons were the starting point. Its list has overlapping items and internal words, such as *Closed automatically and sent to service group*. This one has fewer items, and each has a next step.
+Vancouver's published reasons were the starting point. That list has some overlap and some internal jargon, like *Closed automatically and sent to service group*. This one is shorter, and every reason comes with a next step.
+
+---
+
+Previous: [Requirements](requirements.md) &nbsp;|&nbsp; Next: [Functional specification](functional-specification.md)

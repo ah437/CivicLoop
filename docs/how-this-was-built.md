@@ -1,21 +1,27 @@
+[Docs](README.md) / **How this was built**
+
 # How this was built
 
-Abid chose the problem, the audience and the priorities, and directed the work. Claude, an AI assistant made by Anthropic, wrote most of the code, tests and documents from that direction. The commit history shows this.
+Abid picked the problem, the audience and the priorities, and directed the work. Claude, an AI assistant from Anthropic, wrote most of the code, tests and docs from that direction. The commit history shows it.
 
-That is worth saying plainly, because a portfolio should not claim more than it shows. What it can show is the thinking: why this problem, why this design, what was left out, and what the tests did and did not prove.
+Better to say that up front than have someone wonder. What the project can still show is the thinking: why this problem, why this design, what got left out, and what the tests do and don't prove.
 
 ## Before presenting it
 
-Anyone presenting this project should be able to do these without help:
+Anyone presenting CivicLoop should be able to do these without help:
 
-1. Draw the architecture from memory, and explain why the inbox and outbox exist.
-2. Explain why a lost reply is harder than an outage, and show the line that handles it.
-3. Run `scripts/drill.py renamed`, find the stopped message, explain the cause and repair it.
-4. Change a business rule, such as the 14-day window, in the database, the document and the tests.
-5. Add a new outcome from start to finish.
-6. Write the SQL for "which messages took longer than 60 seconds yesterday, and why?"
-7. Explain one decision they disagree with, and what they would do instead.
+1. Draw the architecture from memory, and explain what the inbox and outbox are for.
+2. Explain why a lost reply is harder to handle than an outage, and point at the line that deals with it.
+3. Run `scripts/drill.py renamed`, find the parked message, explain the cause and fix it.
+4. Change a business rule, like the 14-day window, in the DB, the docs and the tests.
+5. Add a new outcome end to end.
+6. Write the SQL for "which messages took more than 60 seconds yesterday, and why?"
+7. Pick one decision they disagree with, and say what they'd do instead.
 
-## The best next steps are personal
+## What's left is the human part
 
-The parts that only a person can do are also the ones worth most in an interview: connecting the real products, deploying to Azure, opening the Power BI report, and watching six people try to understand the answers. [Status](status.md) lists them.
+Connecting the real products, deploying to Azure, opening the Power BI report, and watching six people try to make sense of the answers. [Project status](status.md) has the steps.
+
+---
+
+Previous: [Traceability](business/traceability.md) &nbsp;|&nbsp; Next: [Brand](brand.md)

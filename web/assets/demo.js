@@ -1,12 +1,23 @@
-// The demonstration. Runs live when the service is there, or plays a saved run when it is not.
-import { $, api, count, h, saved } from "./lib.js";
+// The demo. Runs live when the service is there, or plays a saved run when it is not.
+import { $, api, count, h, icon, saved } from "./lib.js";
 import { blankCopies, threeCopies } from "./copies.js";
+import { resetRoute, showRoute } from "./route.js";
 
-const copies = $("#copies"), message = $("#message"), button = $("#send"), choices = $("#choices");
+const copies = $("#copies"), message = $("#message"), button = $("#send"), form = $("#report");
 const seen = { updates: 0, steps: 0, messages: 0 };
 let playing = 0;
 
-function show(run) {
+const wait = (ms) => new Promise((done) => setTimeout(done, ms));
+const chosen = () => new FormData(form).get("scenario");
+const recording = async (scenario) => (await fetch(`assets/recordings/${scenario}.json`)).json();
+
+function clear() {
+  Object.assign(seen, { updates: 0, steps: 0, messages: 0 });
+  delete copies.dataset.reference;
+  resetRoute();
+}
+
+function show(run, { quiet = false } = {}) {
   if (!run.requests.length) return;
   const r = run.requests[run.requests.length - 1];   // the second reporter, when there are two
   const extra = run.scenario === "cancelled" && run.finished
@@ -16,11 +27,26 @@ function show(run) {
       ? h("p", { class: "public-file" }, "This is the first report. A second person is about to report the same problem.") : null;
   if (copies.dataset.reference !== r.reference) Object.assign(seen, { updates: 0, steps: 0, messages: 0 });
   copies.dataset.reference = r.reference;
-  copies.replaceChildren(...threeCopies(r, { extra, seen: { ...seen } }));
-  Object.assign(seen, { updates: r.resident.updates.length, steps: r.process.steps.length, messages: r.system.messages.length });
+  const shown = quiet ? undefined : { ...seen };
+  // With two reports, the route shows the messages of both.
+  const messages = run.requests.flatMap((x) => x.system.messages).sort((a, b) => a.at.localeCompare(b.at));
+  copies.replaceChildren(...threeCopies(r, { extra, seen: shown }));
+  showRoute(messages, quiet ? messages.length : seen.messages, run);
+  Object.assign(seen, { updates: r.resident.updates.length, steps: r.process.steps.length, messages: messages.length });
 }
 
-const wait = (ms) => new Promise((done) => setTimeout(done, ms));
+async function example() {
+  const scenario = chosen(), turn = ++playing;
+  button.disabled = false;
+  try {
+    const run = await recording(scenario);
+    if (turn !== playing) return;
+    clear();
+    show(run.frames.at(-1).run, { quiet: true });
+    message.textContent = saved() ? "This is how it ends. Send the report to watch it happen, step by step."
+      : "This is a saved example. Send the report to run it live, in about 10 seconds.";
+  } catch { copies.replaceChildren(...blankCopies()); }
+}
 
 async function live(scenario, turn) {
   const { run_id } = await api("public/v1/demo-runs", { method: "POST", body: { scenario } });
@@ -36,9 +62,9 @@ async function live(scenario, turn) {
   if (turn === playing) finished("The run is taking longer than expected. Send another report, or try again in a minute.");
 }
 
-async function recorded(scenario, turn) {
-  const run = await (await fetch(`assets/recordings/${scenario}.json`)).json();
-  message.textContent = `Saved run, recorded from the real service on ${run.recorded_on}. The live version needs the service running.`;
+async function replay(scenario, turn) {
+  const run = await recording(scenario);
+  message.textContent = `Saved run, recorded from the real service on ${run.recorded_on}.`;
   let before = 0;
   for (const frame of run.frames) {
     await wait(Math.min(frame.at - before, 2500));
@@ -55,24 +81,24 @@ function finished(text) {
   count("DEMO_FINISHED");
 }
 
-$("#report").addEventListener("submit", async (event) => {
+form.addEventListener("submit", async (event) => {
   event.preventDefault();
-  const scenario = new FormData(event.target).get("scenario"), turn = ++playing;
+  const scenario = chosen(), turn = ++playing;
   button.disabled = true;
   message.textContent = "Sending the report.";
+  clear();
   copies.replaceChildren(...blankCopies());
-  delete copies.dataset.reference;
   count("DEMO_STARTED");
   try {
-    if (saved()) await recorded(scenario, turn);
+    if (saved()) await replay(scenario, turn);
     else await live(scenario, turn);
   } catch (error) {
     if (error.status === 429) { message.textContent = error.message; button.disabled = false; return; }
-    await recorded(scenario, turn).catch(() => { message.textContent = error.message; button.disabled = false; });
+    await replay(scenario, turn).catch(() => { message.textContent = error.message; button.disabled = false; });
   }
 });
 
-choices.addEventListener("change", () => { button.disabled = false; });
+$("#choices").addEventListener("change", example);
 const tabs = document.querySelectorAll("[data-tab]");
 tabs.forEach((tab) => tab.addEventListener("click", () => {
   copies.dataset.show = tab.dataset.tab;
@@ -80,7 +106,9 @@ tabs.forEach((tab) => tab.addEventListener("click", () => {
   count(`VIEW_${tab.dataset.tab.toUpperCase()}`);
 }));
 
-copies.replaceChildren(...blankCopies());
+$("#send").prepend(icon("send"));
 const asked = new URLSearchParams(location.search).get("scenario");
-if (asked && $(`input[value="${CSS.escape(asked)}"]`)) $(`input[value="${CSS.escape(asked)}"]`).checked = true;
+const option = asked && $(`input[value="${CSS.escape(asked)}"]`);
+if (option) option.checked = true;
+example();
 count("VISIT");

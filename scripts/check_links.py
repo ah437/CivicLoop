@@ -16,7 +16,7 @@ def anchors(path: pathlib.Path) -> set[str]:
 bad = []
 for page in pages:
     text = re.sub(r"```.*?```", "", page.read_text(encoding="utf-8"), flags=re.S)
-    for link in re.findall(r"\]\(([^)\s]+)\)", text):
+    for link in re.findall(r"\]\(([^)\s]+)\)", text) + re.findall(r'(?:src|href)="([^"]+)"', text):
         if re.match(r"[a-z]+:", link):
             continue
         name, _, anchor = link.partition("#")

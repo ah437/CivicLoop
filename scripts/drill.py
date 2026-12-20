@@ -5,7 +5,7 @@
     python scripts/drill.py renamed        ServiceNow renames a field we depend on
 
 Run it against a local copy only. Reads the console password from .env. Follow along in
-docs/technical/runbook.md, and write down what you saw before you read the result.
+docs/operations/README.md, and write down what you saw before you read the result.
 """
 
 import os

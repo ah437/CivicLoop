@@ -188,7 +188,7 @@ resource serverDown 'Microsoft.Insights/metricAlerts@2018-03-01' = {
   location: 'global'
   tags: tags
   properties: {
-    description: 'The server has not answered Azure for 5 minutes. See docs/technical/runbook.md'
+    description: 'The server has not answered Azure for 5 minutes. See docs/operations/README.md'
     severity: 1
     enabled: true
     scopes: [server.id]

@@ -3,43 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CivicLoop 311: what happened to my request?</title>
+<title>CivicLoop: what happened to my 311 request?</title>
 <meta name="description" content="One simulated 311 request, followed from the resident to the crew and back.">
+<meta name="theme-color" content="#141c4a">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="notice" role="region" aria-label="About this site"><div class="wrap"><p>Independent student project. Not a City of Toronto service. Every request here is simulated.</p></div></div>
-<div class="wrap">
-<header class="top"><a class="brand" href="index.html">CivicLoop 311</a><nav aria-label="Pages"><a href="index.html" aria-current="page">Demo</a><a href="outcomes.html">Real outcomes</a><a href="how-it-works.html">How it works</a><a href="operations.html">Operations</a></nav></header>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/brand/logo.svg" alt="CivicLoop" width="152" height="34"></a>
+<nav aria-label="Pages"><a href="index.html" aria-current="page">Demo</a><a href="outcomes.html">Real data</a><a href="how-it-works.html">How it works</a><a href="operations.html">Operations</a></nav>
+</div></header>
 <main id="main">
+<div class="hero"><div class="wrap">
 <h1>What happened to my 311 request?</h1>
-<p class="lede">Tick a situation and send the report. You will see what the resident reads, what the rules decided, and what the software did, all from the same request.</p>
-<form id="report" class="report">
+<p class="lede">Pick a situation and follow one request from three sides: what the resident reads, what the rules decide, and what the software sends.</p>
+<p class="notice"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#circle-alert"></use></svg><span>Independent portfolio project. Not affiliated with or endorsed by the City of Toronto. Every request here is simulated.</span></p>
+</div></div>
+<div class="wrap">
+<form id="report" class="panel report">
 <fieldset id="choices">
 <legend>What happens to the report? Tick one.</legend>
 <div class="choices">
-<label><input type="radio" name="scenario" value="completed"><b>Work gets done</b><span>A missed garbage bin. A crew collects it.</span></label>
-<label><input type="radio" name="scenario" value="duplicate"><b>Two people report it</b><span>Water on the road, reported twice.</span></label>
-<label><input type="radio" name="scenario" value="wrong-division"><b>It goes to the wrong team</b><span>Water on the road, sent to the waste team.</span></label>
-<label><input type="radio" name="scenario" value="cancelled" checked><b>The crew finds nothing</b><span>A missed bin that nobody can find.</span></label>
-<label><input type="radio" name="scenario" value="system-down"><b>A system is down</b><span>The work-order system stops answering.</span></label>
+<label><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#circle-check"></use></svg><b>Work gets done</b><span>A missed garbage bin. A crew collects it.</span><input type="radio" name="scenario" value="completed"></label>
+<label><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#users"></use></svg><b>Two people report it</b><span>Water on the road, reported twice.</span><input type="radio" name="scenario" value="duplicate"></label>
+<label><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#split"></use></svg><b>It goes to the wrong team</b><span>Water on the road, sent to the waste team.</span><input type="radio" name="scenario" value="wrong-division"></label>
+<label><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#search-x"></use></svg><b>The crew finds nothing</b><span>A missed bin that nobody can find.</span><input type="radio" name="scenario" value="cancelled" checked></label>
+<label><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#unplug"></use></svg><b>A system is down</b><span>The work-order system stops answering.</span><input type="radio" name="scenario" value="system-down"></label>
 </div>
 </fieldset>
-<div class="actions"><button id="send">Send the report</button><p id="message" role="status">Takes about 10 seconds.</p></div>
+<div class="actions"><button id="send" class="primary">Send the report</button><p id="message" role="status"></p></div>
 </form>
+<section class="panel route" aria-label="Route of the messages">
+<div class="line">
+<div class="node crm" id="node-crm"><div class="disc"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#message-square-text"></use></svg></div><b>Salesforce</b><span>The resident's case</span></div>
+<div class="track" id="track-crm"></div>
+<div class="node ours"><div class="disc"><img src="assets/brand/mark.svg" alt="" width="38" height="38"></div><b>CivicLoop</b><span>Rules, history, delivery</span></div>
+<div class="track" id="track-work"></div>
+<div class="node work" id="node-work"><div class="disc"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#hard-hat"></use></svg></div><b>ServiceNow</b><span>The crew's work order</span></div>
+</div>
+<ul class="tally" id="tally"></ul>
+</section>
 <div class="tabs" role="tablist" aria-label="Copies">
 <button type="button" role="tab" data-tab="resident" aria-selected="true">Resident</button>
 <button type="button" role="tab" data-tab="process" aria-selected="false">Team</button>
 <button type="button" role="tab" data-tab="system" aria-selected="false">System</button>
 </div>
 <section id="copies" class="copies" data-show="resident" aria-label="Three copies of the request"></section>
-</main>
-<footer>
-<p>To report a real problem in Toronto, call 311 or use the City’s own website. City data on this site contains information licensed under the Open Government Licence – Toronto and the Open Government Licence – Vancouver.</p>
-</footer>
 </div>
+</main>
+<footer><div class="wrap">
+<img src="assets/brand/logo.svg" alt="" width="125" height="28">
+<div><p>Need to report something in Toronto? Call 311 or use the City’s website. CivicLoop can’t take real requests.</p>
+<p>City data contains information licensed under the Open Government Licence – Toronto and the Open Government Licence – Vancouver.</p></div>
+<ul><li><a href="https://github.com/ah437/CivicLoop">Code and docs on GitHub</a></li></ul>
+</div></footer>
 <script type="module" src="assets/demo.js"></script>
 </body>
 </html>

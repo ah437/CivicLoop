@@ -3,44 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How it works: CivicLoop 311</title>
-<meta name="description" content="Architecture, promises and limits of the project.">
+<title>How it works: CivicLoop</title>
+<meta name="description" content="Architecture, guarantees and limits of CivicLoop.">
+<meta name="theme-color" content="#141c4a">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="notice" role="region" aria-label="About this site"><div class="wrap"><p>Independent student project. Not a City of Toronto service. Every request here is simulated.</p></div></div>
-<div class="wrap">
-<header class="top"><a class="brand" href="index.html">CivicLoop 311</a><nav aria-label="Pages"><a href="index.html">Demo</a><a href="outcomes.html">Real outcomes</a><a href="how-it-works.html" aria-current="page">How it works</a><a href="operations.html">Operations</a></nav></header>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/brand/logo.svg" alt="CivicLoop" width="152" height="34"></a>
+<nav aria-label="Pages"><a href="index.html">Demo</a><a href="outcomes.html">Real data</a><a href="how-it-works.html" aria-current="page">How it works</a><a href="operations.html">Operations</a></nav>
+</div></header>
 <main id="main">
-<h1>How it works</h1>
-<p class="lede">CivicLoop sits between the system that takes the report and the system that sends the crew. It keeps one reference number and one history while they exchange messages.</p>
-<figure class="diagram"><img src="assets/architecture.svg" alt="A resident’s report goes from Salesforce to the CivicLoop API, into PostgreSQL, through a worker to ServiceNow, and the outcome comes back the same way. Power BI reads reporting views."></figure>
-<div class="prose">
-<h2>What the service promises</h2>
-<ul>
-<li>One reference number, even when the request moves to another team.</li>
-<li>No request closes without a reason the resident can read.</li>
-<li>A message that arrives twice, late or out of order does no harm.</li>
-<li>If a system is down, the message waits and is sent again. After six tries a person is asked to look.</li>
+<div class="hero"><div class="wrap">
+<h1>One request, two systems, one history</h1>
+<p class="lede">Salesforce takes the report. ServiceNow sends the crew. CivicLoop sits between them, so neither the request nor the reason gets lost.</p>
+<p class="notice"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#circle-alert"></use></svg><span>Independent portfolio project. Not affiliated with or endorsed by the City of Toronto. Every request here is simulated.</span></p>
+</div></div>
+<div class="wrap">
+<figure class="figure"><img src="assets/architecture.svg" alt="A report goes from Salesforce to the CivicLoop API and into PostgreSQL. The worker sends a work order to ServiceNow. Crew updates come back to the API, and the worker sends the status and reason to Salesforce. Power BI reads reporting views."></figure>
+<div class="section-head"><h2>What it guarantees</h2><p>The rules below are enforced in code, and the most important ones in the database too.</p></div>
+<ul class="facts four">
+<li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#badge-check"></use></svg><h3>One reference number</h3><p>It stays the same, even when the request moves to another team.</p></li>
+<li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#file-text"></use></svg><h3>No closing without a reason</h3><p>A crew that can’t do the job has to say why, in words a resident can read.</p></li>
+<li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#inbox"></use></svg><h3>Repeats do no harm</h3><p>A message that arrives twice, late or out of order is kept in the history and changes nothing.</p></li>
+<li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#refresh-cw"></use></svg><h3>Outages are waited out</h3><p>Failed messages are retried with longer and longer waits. After six tries, a person is asked to look.</p></li>
 </ul>
-<h2>What was tested</h2>
-<p>In the main test, 2,000 invented requests went through the service three times. Messages arrived twice and out of order, and 3 in 10 calls failed. No request ended in the wrong state and no work order was created twice. A simple design given the same messages got 419 to 452 requests wrong and created 365 to 403 extra work orders.</p>
-<h2>What is real and what is not</h2>
-<ul>
-<li>Real: the service, its database, its rules, the messages you see, and the city data on the outcomes page.</li>
-<li>Simulated: every request, and the Salesforce and ServiceNow systems. They are stand-ins that copy the calls the service makes.</li>
-<li>Proposed: the business rules. They are this project’s suggestion, not City policy.</li>
+<div class="section-head"><h2>Tested by breaking it</h2><p>2,000 invented requests went through three times. Messages arrived twice and out of order, and 3 in 10 calls failed, half of them after the work had been saved.</p></div>
+<figure class="figure"><img src="assets/results.svg" alt="Requests left in the wrong state out of 2,000. A simple design: 419, 438 and 452. CivicLoop: 0, 0 and 0."></figure>
+<div class="section-head"><h2>What’s real and what isn’t</h2></div>
+<ul class="facts">
+<li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#server"></use></svg><h3>Real</h3><p>The service, its database, its rules, the messages you see, and the city data on the Real data page.</p></li>
+<li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#box"></use></svg><h3>Simulated</h3><p>Every request, plus Salesforce and ServiceNow. The stand-ins copy the calls the service makes, and can fail on demand.</p></li>
+<li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#scale"></use></svg><h3>Proposed</h3><p>The business rules. They’re this project’s suggestion, not City policy.</p></li>
 </ul>
-<h2>Read more</h2>
-<p><a href="https://github.com/ah437/CivicLoop">Code, documents and test results on GitHub</a></p>
+<div class="section-head"><h2>Built with</h2><p>Python, FastAPI and PostgreSQL. Plain HTML, CSS and JavaScript. Docker, Nginx, Bicep, Power BI and GitHub Actions. <a href="https://github.com/ah437/CivicLoop">The code and docs are on GitHub.</a></p></div>
 </div>
 </main>
-<footer>
-<p>To report a real problem in Toronto, call 311 or use the City’s own website. City data on this site contains information licensed under the Open Government Licence – Toronto and the Open Government Licence – Vancouver.</p>
-</footer>
-</div>
+<footer><div class="wrap">
+<img src="assets/brand/logo.svg" alt="" width="125" height="28">
+<div><p>Need to report something in Toronto? Call 311 or use the City’s website. CivicLoop can’t take real requests.</p>
+<p>City data contains information licensed under the Open Government Licence – Toronto and the Open Government Licence – Vancouver.</p></div>
+<ul><li><a href="https://github.com/ah437/CivicLoop">Code and docs on GitHub</a></li></ul>
+</div></footer>
 
 </body>
 </html>

@@ -1,6 +1,8 @@
+[Docs](../README.md) / [Business analysis](README.md) / **Change request**
+
 # Change request 01: a reason for unsafe weather
 
-*A practice example that shows how a change would be judged. Nobody asked for it, and it is not built.*
+*A worked example of how a change would be assessed. Nobody asked for this one, and it isn't built.*
 
 | | |
 |---|---|
@@ -33,3 +35,7 @@ An outcome closes a request. But a missed collection still needs doing after a s
 **Risk:** the list grows until nobody reads it. Limit it to eight, and remove any reason used in fewer than 1 in 200 closings after a quarter.
 
 **Decision:** part 2 ready to build. Part 1 goes on the [roadmap](../product/roadmap.md) as "Delays with a date".
+
+---
+
+Previous: [Acceptance tests](acceptance-tests.md) &nbsp;|&nbsp; Next: [Traceability](traceability.md)

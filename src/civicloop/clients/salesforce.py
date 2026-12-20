@@ -1,6 +1,6 @@
 """Salesforce: the resident's case. Uses the REST API and six custom Case fields.
 
-See docs/technical/integration-salesforce.md for the field list.
+See docs/integrations/salesforce.md for the field list.
 """
 
 from typing import Any

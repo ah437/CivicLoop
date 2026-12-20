@@ -1,12 +1,13 @@
+[Docs](../README.md) / [Product](README.md) / **Wording test**
+
 # Wording test
 
-**Status: ready to run. No session has taken place.** The answers in the Power BI report are invented, marked `SAMPLE`, and must be deleted before the first real one is added.
+> [!IMPORTANT]
+> Ready to run, but no sessions have happened yet. The answers in the Power BI report are made up, flagged `SAMPLE`, and have to be deleted before the first real one goes in.
 
-## Question
+**The question:** after reading the answer once, can someone say what happened to the request and what to do next?
 
-After reading the answer once, can someone say what happened to the request and what to do next?
-
-## What is compared
+## What's being compared
 
 Nobody sees both versions of the same scenario.
 
@@ -17,9 +18,9 @@ Nobody sees both versions of the same scenario.
 | Two people report it | Cancelled, in many cases | **Already reported. We joined the two reports.** Someone reported this problem before you. You do not need to do anything. You will get the same answer as the first report. |
 | Wrong team | In Progress | **Moved to the right team.** Your request first went to a different team. The water team has it now. Your reference number stays the same. |
 
-## Version A, written for comparison
+### Version A, for comparison
 
-Version A is the kind of wording a system produces when nobody edits it. It was written to compare against, and the service has never used it.
+Version A is what a system tends to say when nobody edits it. It was written as a baseline, and CivicLoop has never used it.
 
 | Part | Version A | What is wrong with it |
 |---|---|---|
@@ -27,12 +28,12 @@ Version A is the kind of wording a system produces when nobody edits it. It was 
 | Linked | "Marked as duplicate of CL-2026-001001" | Sounds like being dismissed. It does not say whether work continues |
 | Moved | "Reassigned to Toronto Water" | Does not say whether the resident has to do anything |
 
-## Who and how
+## Who to test with
 
-- **6 people for each round**, who have reported something to a city or a landlord. Not classmates from the same course, and nobody who has seen the project.
-- **15 minutes each**, in person or on a call with a shared screen.
-- **Say first:** "I am testing the wording, not you. There are no wrong answers. You can stop at any time."
-- **Write down** a code such as P03, never a name. Ask before recording anything, and delete recordings after making notes. Follow your school's rules for research with people if this is for a course.
+- **Six people per round** who've reported something to a city or a landlord before. Not classmates from the same course, and nobody who's seen the project.
+- **15 minutes each**, in person or on a call with screen sharing.
+- **Open with:** "I'm testing the wording, not you. There are no wrong answers, and you can stop any time."
+- **Use a code like P03 in your notes, never a name.** Ask before recording, and delete recordings once the notes are done. If it's for a course, check your school's rules on research with people.
 
 ## Script
 
@@ -41,9 +42,9 @@ For each scenario, show the resident copy for 20 seconds, then hide it.
 1. "What happened to this request?"
 2. "What would you do next, if anything?"
 3. "How sure are you: very, somewhat, or not?"
-4. After the last one: "Was there a word you would change?"
+4. After the last one: "Was there a word you'd change?"
 
-Do not explain, and do not nod.
+Don't explain anything, and try not to nod.
 
 ## Scoring
 
@@ -59,13 +60,17 @@ INSERT INTO product.test_answer (round, participant, scenario, wording_version, 
 VALUES (1, 'P01', 'cancelled', 'B', 'CORRECT', 18, 'REAL');
 ```
 
-## What each result means
+## What to do with the results
 
-| Result in a scenario | Do |
+| Result for a scenario | Next step |
 |---|---|
-| 5 or 6 correct, and nobody confidently wrong | Keep it |
-| 3 or 4 correct | Change one thing, and test it in round two |
-| 2 or fewer, or 2 confidently wrong | Write it again from the beginning |
-| People also understand *Cancelled* on its own | The problem may be smaller than it looks. Say so, and [think again](strategy.md#position) |
+| 5 or 6 correct, nobody confidently wrong | Keep it |
+| 3 or 4 correct | Change one thing, test again in round two |
+| 2 or fewer, or 2 confidently wrong | Start over |
+| People also understand plain *Cancelled* | The problem might be smaller than it looks. Say so, and [rethink](README.md#where-it-fits) |
 
-Six people find the big problems. They do not prove a percentage.
+Six people will find the big problems. They won't prove a percentage.
+
+---
+
+Previous: [Roadmap](roadmap.md) &nbsp;|&nbsp; Next: [Business analysis](../business/README.md)
