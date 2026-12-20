@@ -2,6 +2,7 @@
 
 import functools
 import http.server
+import os
 import subprocess
 import sys
 import threading
@@ -15,7 +16,12 @@ pytestmark = pytest.mark.browser
 @pytest.fixture(scope="module")
 def browser():  # type: ignore[no-untyped-def]
     with playwright.sync_playwright() as p:
-        b = p.chromium.launch()
+        try:
+            b = p.chromium.launch()
+        except playwright.Error:
+            if os.environ.get("CI"):
+                raise
+            pytest.skip("no browser; run: playwright install chromium")
         yield b
         b.close()
 
