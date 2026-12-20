@@ -20,7 +20,7 @@ Anyone presenting CivicLoop should be able to do these without help:
 
 ## What's left is the human part
 
-Connecting the real products, deploying to Azure, opening the Power BI report, and watching six people try to make sense of the answers. [Project status](status.md) has the steps.
+Connecting the real products, deploying to Azure, and watching six people try to make sense of the answers. [Project status](status.md) has the steps.
 
 ---
 

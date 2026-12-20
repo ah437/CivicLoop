@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Power BI: the report now opens in Power BI Desktop, its numbers are checked, and the docs have real screenshots
 - Online wording test that scores itself and stores no personal details
 - Wording review: four messages fixed (version C)
 - The public demo stays on the simulators when a real Salesforce org or ServiceNow instance is connected
