@@ -32,6 +32,15 @@ def test_no_token_wrong_key_expired_and_wrong_audience_are_refused(api) -> None:
 
 
 @pytest.mark.req("NFR-05")
+def test_signing_key_can_change_without_signing_everyone_out() -> None:
+    old, new = "o" * 40, "n" * 40
+    before = security.make_token(old, "x", "api", 5)
+    assert security.read_token((new, old), before, "api")
+    assert security.read_token((new, None), before, "api") is None
+    assert security.read_token((new, None), security.make_token(new, "x", "api", 5), "api")
+
+
+@pytest.mark.req("NFR-05")
 def test_each_application_can_only_do_its_own_job(api) -> None:
     for headers, method, path in ((api.crm, "POST", "/v1/events/work-orders"), (api.work, "GET", "/v1/requests/CL-2026-001001"),
                                   (api.reader, "POST", "/v1/events/work-orders"), (api.work, "GET", "/v1/metrics/daily")):

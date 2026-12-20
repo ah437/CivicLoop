@@ -41,7 +41,7 @@ def client_with(scope: str) -> Callable[..., str]:
 
     def check(s: Config, authorization: Annotated[str, Header()] = "") -> str:
         kind, _, token = authorization.partition(" ")
-        claims = security.read_token(s.signing_key, token, "api") if kind.lower() == "bearer" else None
+        claims = security.read_token((s.signing_key, s.previous_signing_key), token, "api") if kind.lower() == "bearer" else None
         if not claims:
             raise Problem(401, "token_invalid", "Sign in first", "Send a valid bearer token from /oauth/token")
         if scope not in claims.get("scope", "").split():
@@ -56,7 +56,7 @@ def operator(role: str = "viewer") -> Callable[..., dict[str, Any]]:
     so switching someone off takes effect at once."""
 
     def check(request: Request, s: Config, conn: Conn) -> dict[str, Any]:
-        claims = security.read_token(s.signing_key, request.cookies.get(COOKIE, ""), "console")
+        claims = security.read_token((s.signing_key, s.previous_signing_key), request.cookies.get(COOKIE, ""), "console")
         row: dict[str, Any] | None = conn.execute(  # type: ignore[assignment]
             "SELECT username, role FROM sec.operator WHERE username = %s AND active",
             (claims["sub"],)).fetchone() if claims else None
