@@ -8,6 +8,7 @@ write_files:
     content: |
       15 7 * * * azureuser cd /opt/civicloop && ./scripts/backup.sh >> /var/log/civicloop-backup.log 2>&1
       */5 * * * * azureuser cd /opt/civicloop && ./scripts/watch.sh >> /var/log/civicloop-watch.log 2>&1
+swap: { filename: /swapfile, size: 2147483648 }   # 1 GB of memory is enough to run, not to build
 runcmd:
   - usermod -aG docker azureuser
   - install -d -o azureuser -g azureuser /opt/civicloop /var/www/certbot
