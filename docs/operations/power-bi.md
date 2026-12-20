@@ -4,9 +4,6 @@
 
 A four-page report on top of the same DB, for whoever runs the service or decides what to change next.
 
-> [!IMPORTANT]
-> The report was built as text files (PBIP) and checked against Microsoft's schemas, but it hasn't been opened in Power BI Desktop yet, since that only runs on Windows.
-
 | Page | Question it answers | Who it's for |
 |---|---|---|
 | **Operations** | Are messages getting through, and what needs a person? | The operator, weekly |
@@ -14,10 +11,17 @@ A four-page report on top of the same DB, for whoever runs the service or decide
 | **Process** | What changes when the rules change? | Business analysis |
 | **One request** | What happened, step by step? | Drill-through from a parked message |
 
-<img src="../images/power-bi-preview-operations.png" alt="Preview of the Operations page" width="100%">
-<img src="../images/power-bi-preview-process.png" alt="Preview of the Process page" width="100%">
+<img src="../images/power-bi-operations.png" alt="Operations page in Power BI Desktop: 99.0% sent on time, 6 stopped, 87 recovered" width="100%">
+<img src="../images/power-bi-process.png" alt="Process page: 1,634 of 2,000 cases kept one reference under the current rules, and all 2,000 under the proposed ones" width="100%">
 
-*Not Power BI screenshots. A script drew these from the report's own layout and sample data, to check that everything fits.*
+<details>
+<summary>The other two pages</summary>
+
+<img src="../images/power-bi-product.png" alt="Product page, with invented SAMPLE answers" width="100%">
+<img src="../images/power-bi-request.png" alt="One request, opened by drilling through from a stopped message" width="100%">
+</details>
+
+*Screenshots from Power BI Desktop, 20 December 2026, using the sample files.*
 
 ## Opening it
 
@@ -25,8 +29,8 @@ You'll need Windows and [Power BI Desktop](https://www.microsoft.com/power-platf
 
 1. Download the repo and open `powerbi/CivicLoop.pbip`.
 2. When it asks how to connect to the sample files, pick **Anonymous**. If it asks about privacy levels, pick **Public**. The files are simulated and already public.
-3. Hit **Refresh**.
-4. Check the numbers below. They were worked out from the same files outside Power BI, so if something doesn't match, the report has a bug.
+3. Click **Refresh now** in the yellow bar. The report opens empty until you do.
+4. Check the numbers below. They were worked out from the same files outside Power BI, so if something doesn't match, the report has a bug. All of them matched on 20 December 2026.
 
 | Measure, with no filters | Expected |
 |---|---|
@@ -40,7 +44,6 @@ You'll need Windows and [Power BI Desktop](https://www.microsoft.com/power-platf
 | Told the reason (Process page) | Current 1,421, Proposed 2,000 |
 
 5. Right-click a parked message on the first page, then **Drill through**, **One request**. The steps should belong to that request only.
-6. Take real screenshots and replace the previews above.
 
 If a visual errors out, fix it in Power BI Desktop and save. It writes back to the same text files, so the fix shows up as a normal Git diff.
 
@@ -93,7 +96,18 @@ Measures are defined in [`Figures.tmdl`](../../powerbi/CivicLoop.SemanticModel/d
 | Report files against Microsoft's published schemas | 41 files, 0 problems |
 | Data model loaded with Microsoft's Tabular library | 14 tables, 11 relationships, 19 measures, no errors |
 | Every field exists, samples have every column, visuals fit and don't overlap | [`check_powerbi.py`](../../scripts/check_powerbi.py), in CI |
-| DAX returns the right numbers | **Not checked.** That needs Power BI, hence the table above |
+| Opens and refreshes in Power BI Desktop | Yes, after one fix. See below |
+| DAX returns the right numbers | All 8 rows in the table above match. So do the four cards when filtered to ServiceNow: 99.8%, 0, 63 and 7.7 seconds |
+| Drill-through | One request, 7 steps and 5 messages, same as the files |
+| `Database` mode | **Not checked yet** against a live DB |
+
+### What opening it for real turned up
+
+| Problem | Why the other checks missed it |
+|---|---|
+| The report wouldn't open. Power BI Desktop refuses a table called `Measures` | Microsoft's schemas and its Tabular library both accept the name. The table is now `Figures`, and CI rejects the old name |
+| The drill-through page showed 1 message when there were 5 | Power BI passes the clicked row's filters along unless told not to |
+| Pale titles, cut-off text, an empty row and a pointless total | You have to look at it |
 
 ---
 

@@ -133,7 +133,11 @@ These ran on a dev machine and on GitHub's runners, against the simulators. [Tes
   </tr>
 </table>
 
-There's also a [Power BI report](docs/operations/power-bi.md) on top of the same DB, for delivery performance, failures and incidents.
+### Power BI report
+
+Four pages on top of the same DB: delivery performance, what people understood, how the rules compare, and a drill-through to any single request. [More on the report](docs/operations/power-bi.md).
+
+<p align="center"><a href="docs/operations/power-bi.md"><img src="docs/images/power-bi-operations.png" alt="Power BI report: 99.0% of messages sent on time, 6 stopped, 87 recovered without help" width="100%"></a></p>
 
 ## Tech stack
 
@@ -180,16 +184,19 @@ docs/                everything else
 ```
 </details>
 
-## What's not done yet
+## Project status
 
-Worth knowing before you dig in:
+| Part | Status |
+|---|---|
+| **Service, API, worker and UI** | Working. 147 tests on every push, including one with 30% of calls failing |
+| **Docker, backup and restore** | Working. CI does it from a clean machine every time |
+| **Power BI report** | Working. Opened and checked in Power BI Desktop against the raw data |
+| **Salesforce** | Client, Apex and metadata are written. Next: connect a real org |
+| **ServiceNow** | Client is written, and both scripts are tested in Node. Next: connect a real instance |
+| **Azure** | The Bicep compiles. Next: deploy it |
+| **User testing** | The [online test](docs/product/wording-test.md) is built. Next: real people |
 
-- **Real Salesforce and ServiceNow.** The config is written, but it's only been tested against the simulators.
-- **Azure.** The Bicep compiles. It hasn't been deployed.
-- **Power BI.** The files pass Microsoft's schemas, but the report hasn't been opened in Power BI Desktop yet.
-- **User testing.** Nobody outside the project has tried the wording. The plan is [written up](docs/product/wording-test.md).
-
-[Project status](docs/status.md) has the full list and the next step for each one. There's also a note on [how this was built](docs/how-this-was-built.md), including the AI assistance.
+[Full status](docs/status.md), including what's simulated. There's also a note on [how this was built](docs/how-this-was-built.md), including the AI assistance.
 
 ## About this project
 

@@ -12,6 +12,7 @@ What works, what's been proven, and what still needs an account, a machine or a 
 | Starting from a fresh clone with Docker | CI does it on a clean machine, every push |
 | Backup and restore | Same |
 | The website, both live and offline | Tested in a real browser |
+| The Power BI report | Opened in Power BI Desktop. Every expected number matched, filters and drill-through work. [Details](operations/power-bi.md#whats-been-checked) |
 | The Toronto and Vancouver numbers | The loader checks hashes and totals. A fresh download from the City on 20 December 2026 gave identical Toronto counts |
 
 ## Written, but not proven
@@ -22,7 +23,6 @@ What works, what's been proven, and what still needs an account, a machine or a 
 | ServiceNow | Client works against the simulator. Both scripts run in Node on stand-ins for ServiceNow's objects, and the API accepts what they send | A free developer instance and about a day. [Steps](integrations/servicenow.md#connect-a-real-instance) |
 | Azure | Bicep compiles, scripts pass ShellCheck. The DB setup works with a limited admin like Azure's | A subscription and a few hours. It might cost money. [Steps](getting-started.md#azure) |
 | Access-review script | Passes PowerShell's analyzer | A deployed resource group |
-| Power BI report | Files match Microsoft's schemas, and the model loads in Microsoft's own library | Windows and an hour. [Steps](operations/power-bi.md#opening-it) |
 | Public demo site | The offline copy works in a browser test | One GitHub setting. [Steps](getting-started.md#the-demo-on-github-pages) |
 
 ## Not started
