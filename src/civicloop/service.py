@@ -251,6 +251,9 @@ def work_event(conn: psycopg.Connection, m: dict) -> Receipt:
     if applied:
         conn.execute("""UPDATE core.work_order SET last_sequence = %s, external_id = coalesce(external_id, %s)
             WHERE id = %s""", (m["sequence"], m.get("order_id"), order["id"]))
+    if order["status"] == "REPLACED" and m["event"] in (WorkEvent.ACCEPTED, WorkEvent.STARTED):
+        # The old team reopened its order, so it may still send a crew. Tell it again.
+        _cancel_remote_order(conn, request, order, "This work order was replaced. Another team has the request")
     match d.action:
         case Action.MOVE:
             if request["status"] != d.to_status:

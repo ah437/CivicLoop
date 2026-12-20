@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CivicLoop 311: what happened to my request?</title>
+<meta name="description" content="One simulated 311 request, followed from the resident to the crew and back.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice"><div class="wrap"><p>Independent student project. Not a City of Toronto service. Every request here is simulated.</p></div></div>
+<div class="wrap">
+<header class="top"><a class="brand" href="index.html">CivicLoop 311</a><nav aria-label="Pages"><a href="index.html" aria-current="page">Demo</a><a href="outcomes.html">Real outcomes</a><a href="how-it-works.html">How it works</a><a href="operations.html">Operations</a></nav></header>
+<main id="main">
+<h1>What happened to my 311 request?</h1>
+<p class="lede">Tick a situation and send the report. You will see what the resident reads, what the rules decided, and what the software did, all from the same request.</p>
+<form id="report" class="report">
+<fieldset id="choices">
+<legend>What happens to the report? Tick one.</legend>
+<div class="choices">
+<label><input type="radio" name="scenario" value="completed"><b>Work gets done</b><span>A missed garbage bin. A crew collects it.</span></label>
+<label><input type="radio" name="scenario" value="duplicate"><b>Two people report it</b><span>Water on the road, reported twice.</span></label>
+<label><input type="radio" name="scenario" value="wrong-division"><b>It goes to the wrong team</b><span>Water on the road, sent to the waste team.</span></label>
+<label><input type="radio" name="scenario" value="cancelled" checked><b>The crew finds nothing</b><span>A missed bin that nobody can find.</span></label>
+<label><input type="radio" name="scenario" value="system-down"><b>A system is down</b><span>The work-order system stops answering.</span></label>
+</div>
+</fieldset>
+<div class="actions"><button id="send">Send the report</button><p id="message" role="status">Takes about 10 seconds.</p></div>
+</form>
+<div class="tabs" role="tablist" aria-label="Copies">
+<button type="button" role="tab" data-tab="resident" aria-selected="true">Resident</button>
+<button type="button" role="tab" data-tab="process" aria-selected="false">Team</button>
+<button type="button" role="tab" data-tab="system" aria-selected="false">System</button>
+</div>
+<section id="copies" class="copies" data-show="resident" aria-label="Three copies of the request"></section>
+</main>
+<footer>
+<p>To report a real problem in Toronto, call 311 or use the City’s own website. City data on this site contains information licensed under the Open Government Licence – Toronto and the Open Government Licence – Vancouver.</p>
+</footer>
+</div>
+<script type="module" src="assets/demo.js"></script>
+</body>
+</html>

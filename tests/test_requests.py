@@ -98,6 +98,16 @@ def test_moving_keeps_the_reference_and_replaces_the_work_order(api, play) -> No
     assert play.request(ref)["status"] == "ASSIGNED"
 
 
+@pytest.mark.req("FR-06", "FR-07")
+def test_old_team_is_told_again_when_it_keeps_working(api, play) -> None:
+    """Defect 1, found by reconciliation: the replaced order stayed open in ServiceNow."""
+    ref, _ = play.case()
+    play.order(f"{ref}-1", "wrong_division", 1, target_division="WATER", reason="Water, not waste")
+    assert outbox(api, ref).count(("WORK", "cancel_order")) == 1
+    assert play.order(f"{ref}-1", "started", 2).json()["result"] == "IGNORED"
+    assert outbox(api, ref).count(("WORK", "cancel_order")) == 2
+
+
 @pytest.mark.req("FR-09")
 def test_third_move_waits_for_a_supervisor(api, play, operator) -> None:
     ref, _ = play.case()

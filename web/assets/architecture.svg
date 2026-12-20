@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 540" font-family="Overpass, 'Segoe UI', Arial, sans-serif" fill="#1d2758">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10z"/></marker></defs>
+<rect width="1120" height="540" fill="#fff"/>
+<g stroke="#1d2758" stroke-width="1.6">
+<rect x="320" y="40" width="490" height="370" fill="none" stroke-dasharray="7 5"/>
+<rect x="20" y="140" width="210" height="130" fill="#fff"/><rect x="900" y="140" width="200" height="130" fill="#fff2ad"/>
+<rect x="340" y="140" width="210" height="130" fill="#eef1f8"/><rect x="580" y="140" width="210" height="130" fill="#eef1f8"/>
+<rect x="340" y="320" width="450" height="70" fill="#fbdbe2"/>
+<rect x="20" y="450" width="210" height="70" fill="#fff"/><rect x="340" y="450" width="450" height="70" fill="#fff"/>
+</g>
+<g stroke="#1d2758" stroke-width="2" fill="none">
+<g marker-end="url(#a)"><path d="M230 205h106"/><path d="M445 270v46"/><path d="M685 320v-46"/><path d="M790 205h106"/><path d="M565 390v56"/>
+<path d="M230 485h55v-240h51" stroke-dasharray="4 4"/><path d="M1000 140V68H445v68"/></g>
+<path d="M685 140v-38H125" stroke="#fff" stroke-width="9"/><path d="M685 140v-38H125v34" marker-end="url(#a)"/>
+</g>
+<g font-size="21" font-weight="700">
+<text x="38" y="172">Salesforce</text><text x="918" y="172">ServiceNow</text><text x="358" y="172">API</text><text x="598" y="172">Worker</text>
+<text x="358" y="350">PostgreSQL</text><text x="38" y="480">Website</text><text x="358" y="480">Power BI</text><text x="320" y="30">CivicLoop</text>
+</g>
+<g font-size="15">
+<text x="38" y="198">The resident’s case</text><text x="38" y="220">Simulated here</text>
+<text x="918" y="198">The crew’s order</text><text x="918" y="220">Simulated here</text>
+<text x="358" y="198">Checks who is calling</text><text x="358" y="220">Applies the rules</text><text x="358" y="242">Refuses bad updates</text>
+<text x="598" y="198">Sends in order</text><text x="598" y="220">Tries again if it fails</text><text x="598" y="242">Then asks a person</text>
+<text x="358" y="374">Requests, history and messages, saved together</text>
+<text x="38" y="504">Demo and operations</text><text x="358" y="504">Reads reporting views and nothing else</text>
+</g>
+<g font-size="14.500" font-weight="600"><text x="240" y="195">1 report</text><text x="822" y="195">2 order</text><text x="860" y="60">3 updates</text><text x="140" y="94">4 status and reason</text></g>
+</svg>

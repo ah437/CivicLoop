@@ -53,7 +53,7 @@ def three_views(conn: psycopg.Connection, r: dict[str, Any]) -> dict[str, Any]:
             "division": r["division_name"], "linked_to": r["linked_to"], "handovers": max(r["moves"], 0),
             "needs_review": r["needs_review"], "outcome": r["outcome_label"],
             "steps": [{"at": e["recorded_at"], "source": e["source"], "step": STEP_NAMES.get(e["kind"], e["kind"]),
-                       "status": e["to_label"], "division": e["division_name"], "rule": RULES.get(e["kind"]),
+                       "status": e["to_label"], "division": e["division_name"], "rule": RULES.get(e["kind"]) if e["applied"] else "BR-08",
                        "applied": e["applied"], "detail": e["detail"]} for e in events]},
         "system": {"messages": system_messages(conn, r["id"])},
     }
