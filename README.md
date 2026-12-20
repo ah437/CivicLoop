@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="#what-is-toronto-311"><b>Toronto 311</b></a> &nbsp;|&nbsp;
   <a href="#the-problem"><b>Problem</b></a> &nbsp;|&nbsp;
   <a href="#how-it-works"><b>How it works</b></a> &nbsp;|&nbsp;
   <a href="#architecture"><b>Architecture</b></a> &nbsp;|&nbsp;
@@ -21,16 +22,37 @@
   <a href="docs/README.md"><b>Docs</b></a>
 </p>
 
+> [!IMPORTANT]
+> **CivicLoop is an independent portfolio project inspired by the City of Toronto's 311 service.** It isn't an official City product, it isn't connected to any City system, and the City hasn't endorsed it. To report a real problem, use [311 Toronto](https://www.toronto.ca/home/311-toronto-at-your-service/).
+
 ## What is CivicLoop?
 
-CivicLoop is an integration service that keeps one 311 request in sync between two systems: Salesforce, where the report comes in, and ServiceNow, where the crew gets its work order. When the job closes, CivicLoop makes sure there's a reason attached, and turns it into something a resident can actually read.
+When a resident reports a problem to their city, the report often has to pass through more than one system before anyone fixes it. CivicLoop keeps that request in sync from start to finish, and makes sure the resident finds out how it ended.
 
-You can watch it happen. Pick a situation, send the report, and follow the same request from three sides: what the resident sees, what the business rules decided, and every message the software sent.
+It's an integration service between two systems: Salesforce, where the report comes in, and ServiceNow, where the crew gets its work order. Both are simulated here, and so is every request. The 311 statistics are real public data.
 
-<p align="center"><img src="docs/images/demo.gif" alt="Demo: a report goes to the wrong team, gets moved, and closes with the same reference number" width="100%"></p>
+## What is Toronto 311?
 
-> [!NOTE]
-> This is an independent portfolio project. It isn't affiliated with or endorsed by the City of Toronto. All requests are simulated, and so are Salesforce and ServiceNow. The 311 statistics are real public data.
+311 is the City of Toronto's front door for anything that isn't an emergency. Instead of working out which department looks after potholes, you contact 311 and they pass it on. It runs 24/7, in more than 180 languages. Emergencies still go to 911.
+
+People use it to ask questions ("when does my library open?") and to open **service requests**, which is when the City needs to go and do something. These teams received the most in the City's 2025 open data:
+
+| City team | Requests in 2025 | What people ask for |
+|---|---:|---|
+| **Solid Waste Management** | 170,443 | Missed garbage pickup, broken bins, furniture left at the curb |
+| **Transportation** | 130,056 | Potholes, snow on sidewalks, broken traffic signals |
+| **Licensing and Standards** | 117,630 | Noise, property standards, injured wildlife |
+| **Toronto Water** | 36,839 | Blocked sewer lines, turning water off or on |
+| **Environment, Climate and Forestry** | 36,174 | Tree pruning, cleanup after a tree comes down |
+
+**How a request works**
+
+1. You report the problem by phone, on the website, in the 311 app, or at a counter in person.
+2. You get a reference number.
+3. 311 sends the request to the team responsible, and they deal with it.
+4. You check the status online or by phone with that number, or opt in to email or text updates.
+
+<sub>Sources: [311 FAQ](https://www.toronto.ca/home/311-toronto-at-your-service/311-frequently-asked-questions/), [311 communications report, June 2026](https://www.toronto.ca/legdocs/mmis/2026/cc/bgrd/backgroundfile-288660.pdf) and [City of Toronto open data](docs/business/README.md#the-problem), counted by this project.</sub>
 
 ## The problem
 
@@ -38,11 +60,27 @@ Report a missed garbage bin in Toronto and the request might end up as **Cancell
 
 <p align="center"><img src="docs/images/problem.svg" alt="The public record shows only the status Cancelled. CivicLoop shows what happened, a note from the team, and what to do next" width="100%"></p>
 
-That isn't rare. Toronto's 2025 file has 500,269 requests, and **51,669 of them were cancelled with no reason in the data**. It happens in every ward.
+That isn't rare. Toronto's 2025 file has 500,269 requests, and **51,669 of them were cancelled, with no reason in the data**. It happens in every ward.
 
 <p align="center"><img src="docs/images/cancelled-by-ward.svg" alt="Map of Toronto's 25 wards. The share of requests cancelled runs from 8 to 13 percent" width="86%"></p>
 
 Vancouver publishes a closing reason, so it can be done. Toronto has said it's working on this too: a [June 2026 City report](https://www.toronto.ca/legdocs/mmis/2026/cc/bgrd/backgroundfile-288660.pdf) plans clearer outcomes for every request by the end of 2027. CivicLoop explores what the systems underneath would need to do to make that possible.
+
+## How CivicLoop builds on 311
+
+CivicLoop takes the 311 idea, one place to report and one number to track, and works on the part residents don't see: what happens between the report and the answer.
+
+| Area | What it does |
+|---|---|
+| **Digital workflow** | A request can't be closed without an outcome. The resident gets a plain explanation and a next step, not just a status. |
+| **Request management** | One reference number for the whole life of the request, even if it changes teams. Repeat reports of the same problem are linked. |
+| **Systems integration** | Intake and field work stay in sync, even when messages are lost, repeated or late. |
+| **Automation** | Routing, retries and duplicate checks run on their own. A person steps in only when the rules can't decide or a message keeps failing. |
+| **Operational visibility** | Staff can see what's stuck and why, fix it, and trace any request through both systems. |
+
+Here's one request that went to the wrong team first. You see it from three sides: what the resident sees, what the business rules decided, and every message the software sent.
+
+<p align="center"><img src="docs/images/demo.gif" alt="Demo: a report goes to the wrong team, gets moved, and closes with the same reference number" width="100%"></p>
 
 ## How it works
 
