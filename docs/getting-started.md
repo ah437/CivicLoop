@@ -61,7 +61,7 @@ To record fresh runs, start the app and run `python scripts/record_demos.py http
 From your machine, with the Azure CLI and an SSH key:
 
 ```bash
-az group create -n civicloop -l canadacentral
+az group create -n civicloop -l northcentralus     # student subscriptions allow only a few regions; see below
 export ADMIN_ADDRESS="$(curl -s https://api.ipify.org)/32" SSH_PUBLIC_KEY="$(cat ~/.ssh/id_ed25519.pub)"
 export ALERT_EMAIL=you@example.com DATABASE_PASSWORD="$(python3 -c 'import secrets; print(secrets.token_hex(20))')"
 
