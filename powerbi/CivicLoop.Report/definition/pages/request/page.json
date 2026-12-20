@@ -29,6 +29,7 @@
   "pageBinding": {
     "name": "one_request",
     "type": "Drillthrough",
+    "acceptsFilterContext": "None",
     "parameters": [
       {
         "name": "reference_parameter",
