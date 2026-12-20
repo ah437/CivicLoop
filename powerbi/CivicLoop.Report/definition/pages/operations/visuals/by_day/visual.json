@@ -38,13 +38,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Figures"
                     }
                   },
                   "Property": "Messages"
                 }
               },
-              "queryRef": "Measures.Messages",
+              "queryRef": "Figures.Messages",
               "nativeQueryRef": "Messages"
             }
           ]

@@ -56,13 +56,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Figures"
                     }
                   },
                   "Property": "Cases"
                 }
               },
-              "queryRef": "Measures.Cases",
+              "queryRef": "Figures.Cases",
               "nativeQueryRef": "Cases"
             },
             {
@@ -70,13 +70,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Figures"
                     }
                   },
                   "Property": "Kept one reference"
                 }
               },
-              "queryRef": "Measures.Kept one reference",
+              "queryRef": "Figures.Kept one reference",
               "nativeQueryRef": "Kept one reference"
             },
             {
@@ -84,13 +84,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Figures"
                     }
                   },
                   "Property": "Told the reason"
                 }
               },
-              "queryRef": "Measures.Told the reason",
+              "queryRef": "Figures.Told the reason",
               "nativeQueryRef": "Told the reason"
             }
           ]
@@ -163,6 +163,21 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "subTotals": [
+        {
+          "properties": {
+            "columnSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
   }
 }

@@ -15,12 +15,15 @@ root = pathlib.Path(__file__).parents[1] / "powerbi"
 problems: list[str] = []
 fields: dict[str, set[str]] = {}
 measures: set[str] = set()
+RESERVED = {"measures"}     # Microsoft's schemas and library accept it, but Power BI Desktop will not open the file
 
 for path in (root / "CivicLoop.SemanticModel/definition/tables").glob("*.tmdl"):
     text = path.read_text(encoding="utf-8")
     table = path.stem
+    if table.lower() in RESERVED:
+        problems.append(f"Power BI Desktop refuses to open a model with a table called {table}")
     fields[table] = {m.strip("'") for m in re.findall(r"^\tcolumn (.+)$", text, re.M)}
-    if table == "Measures":
+    if table == "Figures":
         measures = set(re.findall(r"^\tmeasure '(.+?)' =", text, re.M))
         fields[table] |= measures
     for view, pairs in re.findall(r'Load\("(\w+)", \{(.+)\}\)', text):
@@ -31,7 +34,7 @@ for path in (root / "CivicLoop.SemanticModel/definition/tables").glob("*.tmdl"):
         if {name for _, name in wanted} != fields[table]:
             problems.append(f"{table}: the loaded columns and the model columns differ")
 
-dax = (root / "CivicLoop.SemanticModel/definition/tables/Measures.tmdl").read_text(encoding="utf-8")
+dax = (root / "CivicLoop.SemanticModel/definition/tables/Figures.tmdl").read_text(encoding="utf-8")
 for expression in re.findall(r"^\tmeasure '.+?' = (.+)$", dax, re.M):
     for quoted, plain, name in re.findall(r"(?:'([^']+)'|(\w+))?\[([^\]]+)\]", expression):
         table = quoted or plain

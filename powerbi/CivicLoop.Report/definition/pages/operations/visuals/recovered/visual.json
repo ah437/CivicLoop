@@ -20,13 +20,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Figures"
                     }
                   },
                   "Property": "Recovered messages"
                 }
               },
-              "queryRef": "Measures.Recovered messages",
+              "queryRef": "Figures.Recovered messages",
               "nativeQueryRef": "Recovered messages"
             }
           ]

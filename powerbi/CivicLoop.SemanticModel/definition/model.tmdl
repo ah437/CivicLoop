@@ -14,7 +14,7 @@ ref expression Server
 ref expression Database
 ref expression Load
 
-ref table Measures
+ref table Figures
 ref table 'Calendar'
 ref table 'System'
 ref table Scenario

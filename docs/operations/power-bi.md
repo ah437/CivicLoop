@@ -75,7 +75,7 @@ Filters follow the arrows. `Request` deliberately isn't linked to `Calendar`. Th
 
 The sample data comes from one real six-minute run with faults switched on. The export spreads it over 14 days so the charts have a shape. Everything else is as measured. To regenerate it, run `scripts/export_powerbi_sample.py`.
 
-Measures are defined in [`Measures.tmdl`](../../powerbi/CivicLoop.SemanticModel/definition/tables/Measures.tmdl), each with a description that also shows up inside Power BI.
+Measures are defined in [`Figures.tmdl`](../../powerbi/CivicLoop.SemanticModel/definition/tables/Figures.tmdl), each with a description that also shows up inside Power BI.
 
 ## Reading it
 

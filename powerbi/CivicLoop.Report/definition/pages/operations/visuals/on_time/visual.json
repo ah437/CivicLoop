@@ -20,13 +20,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Measures"
+                      "Entity": "Figures"
                     }
                   },
                   "Property": "On time share"
                 }
               },
-              "queryRef": "Measures.On time share",
+              "queryRef": "Figures.On time share",
               "nativeQueryRef": "On time share"
             }
           ]
