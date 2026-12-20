@@ -7,7 +7,7 @@ import pytest
 
 from civicloop import outbox as sender
 from civicloop import reconcile
-from civicloop.clients import DeliveryError, SalesforceClient, ServiceNowClient
+from civicloop.clients import CallResult, DeliveryError, SalesforceClient, ServiceNowClient
 from civicloop.db import make_pool
 from civicloop.worker import check_health, make_clients
 
@@ -54,14 +54,15 @@ def test_every_scenario_finishes_and_all_systems_agree(api, worker, eventually, 
 def one(api):  # type: ignore[no-untyped-def]
     """A sender the test moves by hand, one message at a time."""
     pool = make_pool(api.world.settings.database_url)
-    crm, work = make_clients(api.world.settings)
+    clients = make_clients(api.world.settings)
+    crm, work = clients["CRM"], clients["WORK"]
 
     def step(times: int = 1) -> None:
         for _ in range(times):
             api.db.execute("UPDATE msg.outbox SET next_attempt_at = now() WHERE state = 'PENDING'")
-            sender.send_next(pool, {"CRM": crm, "WORK": work}, api.world.settings)
+            sender.send_next(pool, clients, api.world.settings)
 
-    api.step, api.pool, api.crm_client, api.work_client = step, pool, crm, work
+    api.step, api.pool, api.clients = step, pool, clients
     # Use a real simulated case, so the CRM side accepts our updates.
     yield api
     crm.close()
@@ -95,7 +96,7 @@ def test_lost_reply_does_not_create_a_second_order(one, eventually) -> None:
 @pytest.mark.parametrize(("fault", "kind"), [("down", "UNAVAILABLE"), ("busy", "BUSY")])
 def test_temporary_failures_are_tried_again(one, eventually, fault: str, kind: str) -> None:
     open_case(one, eventually, "Busy Rd")
-    one.work_client._access_token()
+    one.clients["WORK"]._access_token()
     one.world.records.faults.add("WORK", fault, calls=1)
     one.step()
     assert (last_attempt(one)["result"], last_attempt(one)["error_kind"]) == ("RETRY", kind)
@@ -106,7 +107,7 @@ def test_temporary_failures_are_tried_again(one, eventually, fault: str, kind: s
 @pytest.mark.req("NFR-02")
 def test_expired_token_is_renewed_without_a_failed_attempt(one, eventually) -> None:
     open_case(one, eventually, "Token Rd")
-    one.work_client._access_token()
+    one.clients["WORK"]._access_token()
     one.world.records.faults.add("WORK", "reject_token", calls=1)
     one.step()
     assert last_attempt(one)["result"] == "SENT"
@@ -170,24 +171,24 @@ def test_parked_message_holds_later_ones_until_skipped(one, eventually, operator
 @pytest.mark.req("FR-13")
 def test_reconciliation_tells_faults_from_messages_in_flight(one, eventually) -> None:
     open_case(one, eventually, "Match Rd")
-    missing = reconcile.run(one.pool, one.crm_client, one.work_client)
+    missing = reconcile.run(one.pool, one.clients)
     assert missing["WORK"]["in_flight"] == 1 and missing["WORK"]["differences"] == []
     one.step(3)
     one.db.execute("UPDATE msg.outbox SET sent_at = sent_at - interval '10 minutes'")
-    good = reconcile.run(one.pool, one.crm_client, one.work_client)
+    good = reconcile.run(one.pool, one.clients)
     assert [good[s]["matched"] for s in ("CRM", "WORK")] == [1, 1]
     [order] = one.world.records.store.all("order")
     one.world.records.store.put("order", order["sys_id"], order | {"state": "3"})
     [case] = one.world.records.store.all("case")
     one.world.records.store.put("case", case["Id"], case | {"Status": "Closed"})
-    bad = reconcile.run(one.pool, one.crm_client, one.work_client)
+    bad = reconcile.run(one.pool, one.clients)
     assert [bad[s]["differences"][0]["problem"] for s in ("CRM", "WORK")] == ["fields differ", "fields differ"]
 
 
 @pytest.mark.req("NFR-07")
 def test_health_checks_are_saved(one) -> None:
     one.world.records.faults.add("CRM", "down", seconds=5)
-    check_health(one.pool, one.crm_client, one.work_client)
+    check_health(one.pool, one.clients)
     rows = {r["component"]: r["healthy"] for r in one.db.execute("SELECT * FROM ops.health_check")}
     assert rows == {"Database": True, "Salesforce": False, "ServiceNow": True}
 
@@ -213,3 +214,41 @@ def test_network_errors_can_be_retried(api, error: Exception, kind: str) -> None
         with pytest.raises(DeliveryError) as e:
             client.snapshot()
         assert (e.value.kind, e.value.retry) == (kind, True)
+
+
+@pytest.mark.req("NFR-02")
+@pytest.mark.parametrize(("status", "code"), [(400, "UNABLE_TO_LOCK_ROW"), (403, "REQUEST_LIMIT_EXCEEDED")])
+def test_salesforce_errors_that_pass_are_tried_again(api, status: int, code: str) -> None:
+    """Salesforce answers 400 and 403 for two problems that go away. Stopping on them would need a person for nothing."""
+    def answer(r: httpx.Request) -> httpx.Response:
+        if r.url.path.endswith("/token"):
+            return httpx.Response(200, json={"access_token": "t"})
+        return httpx.Response(status, json=[{"errorCode": code, "message": "busy"}])
+
+    client = SalesforceClient(api.world.settings.crm, 1, transport=httpx.MockTransport(answer))
+    with pytest.raises(DeliveryError) as e:
+        client.ping()
+    assert (e.value.kind, e.value.retry) == ("BUSY", True)
+
+
+@pytest.mark.req("NFR-05")
+def test_demo_stays_on_the_simulators_when_a_real_product_is_connected(one, eventually) -> None:
+    """The demo's updates must never reach the real org, and a real case must never go to the simulator."""
+    reached: list[str] = []
+
+    class Spy:
+        def __init__(self, name: str):
+            self.name = name
+
+        def deliver(self, operation: str, p: dict) -> CallResult:
+            reached.append(f"{self.name}:{p['reference']}")
+            return CallResult(200, "x")
+
+    targets = {name: Spy(name) for name in ("CRM", "DEMO_CRM", "WORK", "DEMO_WORK")}
+    real = open_case(one, eventually, "1 Real Case Road")
+    httpx.post(f"{one.world.sim}/control/scenarios", json={"scenario": "completed", "run_id": str(uuid.uuid4())}).raise_for_status()
+    demo = eventually(lambda: one.db.execute("SELECT reference FROM core.request WHERE demo_run IS NOT NULL").fetchone())["reference"]
+    while sender.send_next(one.pool, targets, one.world.settings):
+        pass
+    assert {r for r in reached if real in r} == {f"CRM:{real}", f"WORK:{real}"}
+    assert {r for r in reached if demo in r} == {f"DEMO_CRM:{demo}", f"DEMO_WORK:{demo}"}

@@ -17,12 +17,18 @@ x-app: &app
 x-app-env: &app-env
   DATABASE_URL: postgresql://civicloop_app:${APP_DB_PASSWORD}@${DB_HOST:-db}:5432/civicloop?sslmode=${DB_SSLMODE:-prefer}
   SIGNING_KEY: ${SIGNING_KEY}
+  PREVIOUS_SIGNING_KEY: ${PREVIOUS_SIGNING_KEY:-}
   CRM_BASE_URL: ${CRM_BASE_URL:-http://simulators:8000/salesforce}
-  CRM_CLIENT_ID: ${CRM_CLIENT_ID}
-  CRM_CLIENT_SECRET: ${CRM_CLIENT_SECRET}
+  CRM_CLIENT_ID: ${CRM_CLIENT_ID:-civicloop}
+  CRM_CLIENT_SECRET: ${CRM_CLIENT_SECRET:-${SIM_CRM_CLIENT_SECRET}}
   WORK_BASE_URL: ${WORK_BASE_URL:-http://simulators:8000/servicenow}
-  WORK_CLIENT_ID: ${WORK_CLIENT_ID}
-  WORK_CLIENT_SECRET: ${WORK_CLIENT_SECRET}
+  WORK_CLIENT_ID: ${WORK_CLIENT_ID:-civicloop}
+  WORK_CLIENT_SECRET: ${WORK_CLIENT_SECRET:-${SIM_WORK_CLIENT_SECRET}}
+  # The public demo always uses the simulators, even when the lines above point at real products.
+  DEMO_CRM_BASE_URL: http://simulators:8000/salesforce
+  DEMO_CRM_CLIENT_SECRET: ${SIM_CRM_CLIENT_SECRET}
+  DEMO_WORK_BASE_URL: http://simulators:8000/servicenow
+  DEMO_WORK_CLIENT_SECRET: ${SIM_WORK_CLIENT_SECRET}
   SIMULATOR_URL: http://simulators:8000
   DEMO_MODE: ${DEMO_MODE:-true}
   SECURE_COOKIES: ${SECURE_COOKIES:-true}
@@ -74,10 +80,9 @@ services:
     environment:
       CIVICLOOP_URL: http://api:8000
       SIMULATOR_DB: /data/simulators.db
-      CRM_CLIENT_ID: ${CRM_CLIENT_ID}
-      CRM_CLIENT_SECRET: ${CRM_CLIENT_SECRET}
-      WORK_CLIENT_ID: ${WORK_CLIENT_ID}
-      WORK_CLIENT_SECRET: ${WORK_CLIENT_SECRET}
+      CRM_CLIENT_SECRET: ${SIM_CRM_CLIENT_SECRET}
+      WORK_CLIENT_SECRET: ${SIM_WORK_CLIENT_SECRET}
+      SIM_AUTOPLAY: ${SIM_AUTOPLAY:-false}
       SIM_CRM_EVENT_SECRET: ${SIM_CRM_EVENT_SECRET}
       SIM_WORK_EVENT_SECRET: ${SIM_WORK_EVENT_SECRET}
     volumes: [simulators:/data]

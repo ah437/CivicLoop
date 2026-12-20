@@ -42,6 +42,16 @@ class OAuthClient:
     def close(self) -> None:
         self._http.close()
 
+    def deliver(self, operation: str, p: dict[str, Any]) -> CallResult:
+        raise NotImplementedError
+
+    def snapshot(self) -> dict[str, dict[str, Any]]:
+        raise NotImplementedError
+
+    def ping(self) -> None:
+        """One cheap signed call, for the health check."""
+        raise NotImplementedError
+
     def _access_token(self) -> str:
         with self._lock:
             if self._token and time.monotonic() < self._renew_at:
@@ -85,8 +95,7 @@ class OAuthClient:
             raise self._error(r)
         return r
 
-    @staticmethod
-    def _error(r: httpx.Response) -> DeliveryError:
+    def _error(self, r: httpx.Response) -> DeliveryError:
         text = r.text[:300]
         if r.status_code == 429:
             wait = r.headers.get("Retry-After", "")

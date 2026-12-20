@@ -106,7 +106,7 @@ def main(argv: list[str] | None = None) -> None:
             worker.run(pool, s, threads=int(os.environ.get("WORKER_THREADS", "3")),
                        reconcile_seconds=float(os.environ.get("RECONCILE_SECONDS", "900")))
         else:
-            faults = sum(len(x["differences"]) for x in reconcile.run(pool, *worker.make_clients(s)).values())
+            faults = sum(len(x["differences"]) for x in reconcile.run(pool, worker.make_clients(s)).values())
             pool.close()
             sys.exit(1 if faults else 0)
         return pool.close()

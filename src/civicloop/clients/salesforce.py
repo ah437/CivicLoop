@@ -34,6 +34,17 @@ class SalesforceClient(OAuthClient):
         })
         return CallResult(r.status_code, p["crm_case_id"])
 
+    def _error(self, r: httpx.Response) -> DeliveryError:
+        # Salesforce uses 400 and 403 for two problems that go away by themselves.
+        for code, kind in (("UNABLE_TO_LOCK_ROW", "BUSY"), ("REQUEST_LIMIT_EXCEEDED", "BUSY")):
+            if code in r.text:
+                return DeliveryError(kind, f"Salesforce is busy ({code})", retry=True, http_status=r.status_code,
+                                     retry_after=900 if code == "REQUEST_LIMIT_EXCEEDED" else None)
+        return super()._error(r)
+
+    def ping(self) -> None:
+        self.call("GET", f"{self._data}/limits")
+
     def snapshot(self) -> dict[str, dict[str, Any]]:
         """Every case we have touched, by reference. Follows pages until done."""
         found: dict[str, dict[str, Any]] = {}

@@ -72,6 +72,9 @@ class ServiceNowClient(OAuthClient):
                       json={"state": CANCELLED_BY_CIVICLOOP, "work_notes": p["reason"]})
         return CallResult(r.status_code, row["sys_id"])
 
+    def ping(self) -> None:
+        self.call("GET", self._path, params={"sysparm_limit": "1", "sysparm_fields": "sys_id"})
+
     def snapshot(self) -> dict[str, dict[str, Any]]:
         """Every work order we created, by correlation key."""
         found: dict[str, dict[str, Any]] = {}

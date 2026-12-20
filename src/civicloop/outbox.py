@@ -2,6 +2,7 @@
 
 import random
 import time
+from collections.abc import Mapping
 from typing import Any, Protocol
 
 from psycopg_pool import ConnectionPool
@@ -22,7 +23,8 @@ class Target(Protocol):
 # The oldest unsent message of each stream goes first. A parked message holds its
 # stream, because sending a newer state and then replaying an old one would undo it.
 _CLAIM = """
-SELECT o.* FROM msg.outbox o
+SELECT o.*, (SELECT r.demo_run IS NOT NULL FROM core.request r WHERE r.id = o.request_id) AS is_demo
+FROM msg.outbox o
 WHERE o.state = 'PENDING' AND o.next_attempt_at <= now()
   AND NOT EXISTS (SELECT 1 FROM msg.outbox e WHERE e.stream_key = o.stream_key AND e.id < o.id
                     AND e.state IN ('PENDING', 'PARKED'))
@@ -31,11 +33,13 @@ LIMIT 1 FOR UPDATE OF o SKIP LOCKED
 """
 
 
-def send_next(pool: ConnectionPool, targets: dict[str, Target], s: Settings) -> bool:
+def send_next(pool: ConnectionPool, targets: Mapping[str, Target], s: Settings) -> bool:
     """Send one message. Returns False when nothing is due.
 
     The row stays locked while the call runs. If this process dies, the lock goes
     and another worker sends the message again; every operation is safe to repeat.
+    Demonstration runs go to the DEMO_ target when there is one, so connecting a real
+    product never sends it invented visitors' requests.
     """
     with transaction(pool) as conn:
         conn.execute("SET LOCAL idle_in_transaction_session_timeout = '120s'")
@@ -48,7 +52,7 @@ def send_next(pool: ConnectionPool, targets: dict[str, Target], s: Settings) -> 
         error: DeliveryError | None = None
         result: CallResult | None = None
         try:
-            result = targets[row["target"]].deliver(row["operation"], row["payload"])
+            result = _target(targets, row).deliver(row["operation"], row["payload"])
         except DeliveryError as e:
             error = e
         except Exception as e:  # noqa: BLE001 - a bug must park one message, not stop the worker
@@ -81,6 +85,11 @@ def send_next(pool: ConnectionPool, targets: dict[str, Target], s: Settings) -> 
             "reference": row["payload"].get("reference")})
         log.trace_id.reset(token)
         return True
+
+
+def _target(targets: Mapping[str, Target], row: dict[str, Any]) -> Target:
+    demo = targets.get(f"DEMO_{row['target']}") if row["is_demo"] else None
+    return demo or targets[row["target"]]
 
 
 def replay(conn: Any, outbox_id: int, actor: str) -> bool:
