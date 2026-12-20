@@ -11,16 +11,22 @@ import time
 from psycopg_pool import ConnectionPool
 
 from . import log, outbox, reconcile
-from .clients import DeliveryError, SalesforceClient, ServiceNowClient
+from .clients import DeliveryError, OAuthClient, SalesforceClient, ServiceNowClient
 from .config import Settings
 from .db import transaction
 
 logger = log.get("civicloop.worker")
 
 
-def make_clients(s: Settings) -> tuple[SalesforceClient, ServiceNowClient]:
-    return (SalesforceClient(s.crm, s.http_timeout, s.salesforce_api_version),
-            ServiceNowClient(s.work, s.http_timeout, s.servicenow_table))
+def make_clients(s: Settings) -> dict[str, OAuthClient]:
+    """One client for each system, plus DEMO_ clients when the demo has its own simulators."""
+    clients: dict[str, OAuthClient] = {"CRM": SalesforceClient(s.crm, s.http_timeout, s.salesforce_api_version),
+                                       "WORK": ServiceNowClient(s.work, s.http_timeout, s.servicenow_table)}
+    if s.demo_crm:
+        clients["DEMO_CRM"] = SalesforceClient(s.demo_crm, s.http_timeout, s.salesforce_api_version)
+    if s.demo_work:
+        clients["DEMO_WORK"] = ServiceNowClient(s.demo_work, s.http_timeout, s.servicenow_table)
+    return clients
 
 
 def heartbeat(pool: ConnectionPool, worker_id: str) -> None:
@@ -30,11 +36,11 @@ def heartbeat(pool: ConnectionPool, worker_id: str) -> None:
     (pathlib.Path(tempfile.gettempdir()) / "worker-alive").touch()   # read by the container's health check
 
 
-def check_health(pool: ConnectionPool, crm: SalesforceClient, work: ServiceNowClient) -> None:
+def check_health(pool: ConnectionPool, clients: dict[str, OAuthClient]) -> None:
     """One cheap signed call to each system, stored so the dashboard can show uptime."""
     probes = {"Database": lambda: None,
-              "Salesforce": lambda: crm.call("GET", "/services/data"),
-              "ServiceNow": lambda: work.call("GET", work._path, params={"sysparm_limit": "1", "sysparm_fields": "sys_id"})}
+              "Salesforce": clients["CRM"].ping,
+              "ServiceNow": clients["WORK"].ping}
     for component, probe in probes.items():
         start, detail, ok = time.perf_counter(), None, True
         try:
@@ -58,14 +64,13 @@ def run(pool: ConnectionPool, s: Settings, stop: threading.Event | None = None, 
     if threading.current_thread() is threading.main_thread():
         for sig in (signal.SIGTERM, signal.SIGINT):
             signal.signal(sig, lambda *_: stop.set())
-    crm, work = make_clients(s)
-    targets: dict[str, outbox.Target] = {"CRM": crm, "WORK": work}
+    clients = make_clients(s)
     worker_id = f"{socket.gethostname()}-{os.getpid()}"
 
     def send_loop() -> None:
         while not stop.is_set():
             try:
-                if not outbox.send_next(pool, targets, s):
+                if not outbox.send_next(pool, clients, s):
                     stop.wait(0.25)
             except Exception:  # noqa: BLE001 - the database may be restarting; keep trying
                 logger.exception("send loop failed")
@@ -81,13 +86,13 @@ def run(pool: ConnectionPool, s: Settings, stop: threading.Event | None = None, 
 
     def reconcile_job() -> None:
         try:
-            reconcile.run(pool, crm, work)
+            reconcile.run(pool, clients)
         except DeliveryError as e:
             logger.warning("could not compare systems", extra={"detail": str(e)})
 
     jobs = [threading.Thread(target=send_loop, name=f"send-{i}") for i in range(threads)]
     jobs += [threading.Thread(target=every, args=(10, "heartbeat", lambda: heartbeat(pool, worker_id))),
-             threading.Thread(target=every, args=(health_seconds, "health", lambda: check_health(pool, crm, work))),
+             threading.Thread(target=every, args=(health_seconds, "health", lambda: check_health(pool, clients))),
              threading.Thread(target=every, args=(reconcile_seconds, "reconcile", reconcile_job))]
     logger.info("worker started", extra={"worker_id": worker_id, "threads": threads})
     for t in jobs:
@@ -96,6 +101,6 @@ def run(pool: ConnectionPool, s: Settings, stop: threading.Event | None = None, 
         pass
     for t in jobs:
         t.join(timeout=s.http_timeout + 5)
-    crm.close()
-    work.close()
+    for client in clients.values():
+        client.close()
     logger.info("worker stopped", extra={"worker_id": worker_id})

@@ -48,9 +48,10 @@ class Fail(Exception):
 class World:
     """Everything both systems share: records, faults, tokens and the outgoing events."""
 
-    def __init__(self, store: Store, notifier: Notifier, secrets_: dict[str, tuple[str, str]], step: float, table: str):
+    def __init__(self, store: Store, notifier: Notifier, secrets_: dict[str, tuple[str, str]], step: float, table: str, autoplay: bool = False):
         self.store, self.notifier, self.credentials = store, notifier, secrets_
         self.faults, self.tokens, self.step, self.table = Faults(), {}, step, table  # type: ignore[var-annotated]
+        self.autoplay = autoplay
 
     def issue(self, system: str, client_id: str, secret: str) -> dict[str, Any]:
         good_id, good_secret = self.credentials[system]
@@ -106,6 +107,9 @@ class World:
 
     def play_order(self, order: dict[str, Any]) -> None:
         plan = self.store.get("plan", order["u_location"])
+        if not plan and self.autoplay:
+            # A case from a real Salesforce org. One address has a crew that finds nothing; the rest get done.
+            plan = {"scenario": "cancelled" if order["u_location"].startswith(STORIES["cancelled"].place) else "completed"}
         if not plan:
             return
         story = STORIES[plan["scenario"]]
@@ -136,6 +140,11 @@ def salesforce(w: World) -> APIRouter:
         if w.faults.hit("CRM", "down"):
             raise Fail(503, {"error": "Service unavailable"})
         return [{"label": "Simulated", "version": "62.0", "url": "/services/data/v62.0"}]
+
+    @r.get("/services/data/{version}/limits")
+    def limits(authorization: Annotated[str, Header()] = "") -> dict:
+        w.gate("CRM", authorization)
+        return {"DailyApiRequests": {"Max": 15000, "Remaining": 14999}}
 
     @r.patch("/services/data/{version}/sobjects/Case/{case_id}", status_code=204)
     async def update(case_id: str, request: Request, authorization: Annotated[str, Header()] = "") -> Response:
@@ -313,7 +322,7 @@ def create_app(*, store_path: str | None = None, transport: httpx.BaseTransport 
     w = World(store, notifier, {"CRM": (env.get("CRM_CLIENT_ID", "civicloop"), env["CRM_CLIENT_SECRET"]),
                                 "WORK": (env.get("WORK_CLIENT_ID", "civicloop"), env["WORK_CLIENT_SECRET"])},
               step if step is not None else float(env.get("SCENARIO_STEP_SECONDS", "1.2")),
-              env.get("SERVICENOW_TABLE", "u_civicloop_work_order"))
+              env.get("SERVICENOW_TABLE", "u_civicloop_work_order"), env.get("SIM_AUTOPLAY", "").lower() == "true")
 
     @asynccontextmanager
     async def lifespan(_: FastAPI) -> AsyncIterator[None]:

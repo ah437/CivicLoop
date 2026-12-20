@@ -18,15 +18,15 @@ from psycopg.conninfo import conninfo_to_dict
 root = pathlib.Path(__file__).parents[1]
 env = dict(os.environ)
 for line in (root / ".env").read_text(encoding="utf-8").splitlines():
-    if line and not line.startswith("#"):
-        name, _, value = line.partition("=")
+    name, _, value = line.partition("=")
+    if value and not line.startswith("#"):
         env.setdefault(name, value)
 admin = env.get("ADMIN_DATABASE_URL") or sys.exit("Set ADMIN_DATABASE_URL first")
 where = conninfo_to_dict(admin)
 env["DATABASE_URL"] = (f"postgresql://civicloop_app:{env['APP_DB_PASSWORD']}@{where.get('host', 'localhost')}:"
                        f"{where.get('port', 5432)}/{where.get('dbname', 'civicloop')}")
 port, sim = env.get("API_PORT", "8000"), env.get("SIMULATOR_PORT", "8100")
-env |= {"CRM_BASE_URL": f"http://localhost:{sim}/salesforce", "WORK_BASE_URL": f"http://localhost:{sim}/servicenow",
+env |= {"CRM_CLIENT_SECRET": env["SIM_CRM_CLIENT_SECRET"], "WORK_CLIENT_SECRET": env["SIM_WORK_CLIENT_SECRET"], "CRM_BASE_URL": f"http://localhost:{sim}/salesforce", "WORK_BASE_URL": f"http://localhost:{sim}/servicenow",
         "SIMULATOR_URL": f"http://localhost:{sim}", "CIVICLOOP_URL": f"http://localhost:{port}", "WEB_DIR": str(root / "web")}
 py = sys.executable
 for step in (["setup"], ["load-open-data"], ["process-test"], ["sample-data"]):

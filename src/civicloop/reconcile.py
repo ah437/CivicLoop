@@ -10,7 +10,7 @@ from psycopg.types.json import Jsonb
 from psycopg_pool import ConnectionPool
 
 from . import log
-from .clients import SalesforceClient, ServiceNowClient
+from .clients import OAuthClient
 from .db import transaction
 
 logger = log.get("civicloop.reconcile")
@@ -32,10 +32,11 @@ def compare(ours: dict[str, dict], theirs: dict[str, dict], waiting: set[str]) -
             "differences": differences}
 
 
-def run(pool: ConnectionPool, crm: SalesforceClient, work: ServiceNowClient) -> dict[str, dict]:
+def run(pool: ConnectionPool, clients: dict[str, OAuthClient]) -> dict[str, dict]:
     # Read the outside systems first: a change made after that shows up as in flight or
     # recent, not as a fault.
-    crm_side, work_side = crm.snapshot(), work.snapshot()
+    crm_side, work_side = ({key: row for name, client in clients.items() if name.endswith(system)
+                            for key, row in client.snapshot().items()} for system in ("CRM", "WORK"))
     results = {}
     with transaction(pool) as conn:
         waiting = {r["stream_key"] for r in conn.execute(  # type: ignore[call-overload]
