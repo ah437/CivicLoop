@@ -1,0 +1,38 @@
+/// Product decisions and the evidence for each
+table Decision
+	lineageTag: 8691e928-e3b7-551c-ab27-3e727efaa046
+
+	column ID
+		dataType: string
+		lineageTag: f45c0cc7-c7cd-5a5b-b07e-69c720f57c59
+		summarizeBy: none
+		sourceColumn: ID
+
+	column Date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 70a1e0b6-8112-574c-a8be-f2830c62e8d9
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Decision
+		dataType: string
+		lineageTag: 2f97e663-65f2-5e66-a0ee-01dfe35e79b7
+		summarizeBy: none
+		sourceColumn: Decision
+
+	column Title
+		dataType: string
+		lineageTag: f466dd03-b7f6-53f0-aaa2-c4902021c5f3
+		summarizeBy: none
+		sourceColumn: Title
+
+	column Evidence
+		dataType: string
+		lineageTag: c9b6171d-2d11-53bc-affa-225006704570
+		summarizeBy: none
+		sourceColumn: Evidence
+
+	partition Decision = m
+		mode: import
+		source = Load("dim_decision", {{"id", type text, "ID"}, {"date", type date, "Date"}, {"decision", type text, "Decision"}, {"title", type text, "Title"}, {"evidence", type text, "Evidence"}})

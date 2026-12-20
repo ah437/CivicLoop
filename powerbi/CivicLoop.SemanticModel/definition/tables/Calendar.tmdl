@@ -1,0 +1,37 @@
+/// One row for each day
+table 'Calendar'
+	lineageTag: 331aed31-5036-525f-8c7a-ff8b8e133d3d
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: 1ed8ebeb-417d-57d1-ac44-95f2983fbe48
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Month
+		dataType: string
+		lineageTag: 91b46df9-a7df-50c7-b6b7-6ebcc47fa2e1
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month key'
+
+	column 'Month key'
+		dataType: string
+		isHidden
+		lineageTag: 4a67a6fa-e2e2-528c-87c5-7a4a90c8665a
+		summarizeBy: none
+		sourceColumn: Month key
+
+	column 'Week start'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: dd1ec290-3d53-5daa-a48f-76d5746959f8
+		summarizeBy: none
+		sourceColumn: Week start
+
+	partition 'Calendar' = m
+		mode: import
+		source = Load("dim_date", {{"date", type date, "Date"}, {"month", type text, "Month"}, {"month_key", type text, "Month key"}, {"week_start", type date, "Week start"}})

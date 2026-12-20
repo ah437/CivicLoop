@@ -1,0 +1,43 @@
+relationship 80e4f73a-75cd-54d9-aa60-0fb3a9bb3f7e
+	fromColumn: Message.Date
+	toColumn: 'Calendar'.Date
+
+relationship 1c38c00b-a43c-596d-a04e-04ca67951eb7
+	fromColumn: Attempt.Date
+	toColumn: 'Calendar'.Date
+
+relationship 3b7322ec-29e2-572d-b739-783b5268d419
+	fromColumn: Health.Date
+	toColumn: 'Calendar'.Date
+
+relationship ee83d92a-e1c8-5138-af36-45fe1164772d
+	fromColumn: Incident.Date
+	toColumn: 'Calendar'.Date
+
+relationship 5fb03859-2b80-5126-9c78-93246b0f339b
+	fromColumn: 'Page count'.Date
+	toColumn: 'Calendar'.Date
+
+relationship be3cd15d-49a0-5cda-98d5-94a5e8ef5f75
+	fromColumn: Message.'System key'
+	toColumn: 'System'.'System key'
+
+relationship ac9ac3af-5544-53e1-af1f-6d3dca8bd069
+	fromColumn: Attempt.'System key'
+	toColumn: 'System'.'System key'
+
+relationship 515e8369-6dca-56d4-a0fa-b9a107ed045c
+	fromColumn: Message.'Scenario key'
+	toColumn: Scenario.'Scenario key'
+
+relationship 2071c8fc-c793-57ba-9902-8119bf507784
+	fromColumn: 'Test answer'.'Scenario key'
+	toColumn: Scenario.'Scenario key'
+
+relationship ec475c52-dc51-5ce6-ac25-16c51268700b
+	fromColumn: Message.Reference
+	toColumn: Request.Reference
+
+relationship e059e8c7-e792-5fc6-9d20-4fcde0119514
+	fromColumn: Step.Reference
+	toColumn: Request.Reference

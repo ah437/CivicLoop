@@ -1,0 +1,1756 @@
+division,request_type,status,closure_reason,requests
+311,Accessibility / Disability - Complaint - 311 Toronto,Cancelled,,20
+311,Accessibility / Disability - Complaint - 311 Toronto,Completed,,3
+311,Accessibility / Disability - Complaint - 311 Toronto,New,,33
+311,Comment - 311 Toronto,Cancelled,,8
+311,Comment - 311 Toronto,Completed,,94
+311,Comment - 311 Toronto,In Progress,,42
+311,Lead Water Testing Kit Registration,Completed,,989
+311,Publication Request - Solid Waste,Completed,,5394
+311,Staff Service - Complaint - 311 Toronto,Cancelled,,30
+311,Staff Service - Complaint - 311 Toronto,Completed,,709
+311,Staff Service - Complaint - 311 Toronto,In Progress,,12
+311,Staff Service - Complaint - 311 Toronto,New,,1
+311,Staff Service - Compliment - 311 Toronto,Cancelled,,24
+311,Staff Service - Compliment - 311 Toronto,Completed,,314
+311,Staff Service - Compliment - 311 Toronto,In Progress,,17
+"Environment, Climate & Forestry",Bees/Wasp,Cancelled,,14
+"Environment, Climate & Forestry",Bees/Wasp,Completed,,512
+"Environment, Climate & Forestry",Bees/Wasp,In Progress,,14
+"Environment, Climate & Forestry",Bees/Wasp,New,,13
+"Environment, Climate & Forestry",Commercial Tree - Emergency Clean-up,Cancelled,,42
+"Environment, Climate & Forestry",Commercial Tree - Emergency Clean-up,Completed,,318
+"Environment, Climate & Forestry",Commercial Tree - Emergency Clean-up,In Progress,,155
+"Environment, Climate & Forestry",Commercial Tree - Emergency Clean-up,New,,39
+"Environment, Climate & Forestry",Commercial Tree Maint Req,Cancelled,,53
+"Environment, Climate & Forestry",Commercial Tree Maint Req,Completed,,23
+"Environment, Climate & Forestry",Commercial Tree Maint Req,In Progress,,5
+"Environment, Climate & Forestry",Commercial Tree Maint Req,New,,36
+"Environment, Climate & Forestry",Commercial Tree Planting,Cancelled,,1
+"Environment, Climate & Forestry",Commercial Tree Planting,Completed,,51
+"Environment, Climate & Forestry",Commercial Tree Planting,In Progress,,17
+"Environment, Climate & Forestry",Commercial Tree Pruning,Cancelled,,51
+"Environment, Climate & Forestry",Commercial Tree Pruning,Completed,,219
+"Environment, Climate & Forestry",Commercial Tree Pruning,In Progress,,112
+"Environment, Climate & Forestry",Commercial Tree Pruning,New,,311
+"Environment, Climate & Forestry",Commercial Tree Pruning,Unknown,,1
+"Environment, Climate & Forestry",Commercial Tree Removal,Cancelled,,21
+"Environment, Climate & Forestry",Commercial Tree Removal,Completed,,81
+"Environment, Climate & Forestry",Commercial Tree Removal,In Progress,,46
+"Environment, Climate & Forestry",Commercial Tree Removal,New,,149
+"Environment, Climate & Forestry",Dangerous Private Tree Investigation,Cancelled,,34
+"Environment, Climate & Forestry",Dangerous Private Tree Investigation,Completed,,1778
+"Environment, Climate & Forestry",Dangerous Private Tree Investigation,In Progress,,33
+"Environment, Climate & Forestry",Dangerous Private Tree Investigation,New,,1
+"Environment, Climate & Forestry",Dangerous Private Tree Investigation,Unknown,,1
+"Environment, Climate & Forestry",General Pruning,Cancelled,,917
+"Environment, Climate & Forestry",General Pruning,Completed,,2808
+"Environment, Climate & Forestry",General Pruning,In Progress,,2382
+"Environment, Climate & Forestry",General Pruning,New,,6761
+"Environment, Climate & Forestry",General Pruning,Unknown,,5
+"Environment, Climate & Forestry",General Tree Maintenance,Cancelled,,226
+"Environment, Climate & Forestry",General Tree Maintenance,Completed,,534
+"Environment, Climate & Forestry",General Tree Maintenance,In Progress,,341
+"Environment, Climate & Forestry",General Tree Maintenance,New,,1252
+"Environment, Climate & Forestry",Integrated Pest Management Inspection,Cancelled,,3
+"Environment, Climate & Forestry",Integrated Pest Management Inspection,Completed,,338
+"Environment, Climate & Forestry",Integrated Pest Management Inspection,In Progress,,45
+"Environment, Climate & Forestry",Integrated Pest Management Inspection,New,,5
+"Environment, Climate & Forestry",Mulching,Completed,,1
+"Environment, Climate & Forestry",Mulching,In Progress,,1
+"Environment, Climate & Forestry",Natural Area Maintenance,Cancelled,,6
+"Environment, Climate & Forestry",Natural Area Maintenance,Completed,,105
+"Environment, Climate & Forestry",Natural Area Maintenance,In Progress,,3
+"Environment, Climate & Forestry",Natural Area Maintenance,New,,3
+"Environment, Climate & Forestry",New Tree Planting,Cancelled,,69
+"Environment, Climate & Forestry",New Tree Planting,Completed,,101
+"Environment, Climate & Forestry",New Tree Planting,In Progress,,90
+"Environment, Climate & Forestry",New Tree Planting,New,,34
+"Environment, Climate & Forestry",New Tree Planting,Unknown,,2
+"Environment, Climate & Forestry",Pit Cover/Paver Maintenance,Cancelled,,49
+"Environment, Climate & Forestry",Pit Cover/Paver Maintenance,Completed,,101
+"Environment, Climate & Forestry",Pit Cover/Paver Maintenance,In Progress,,33
+"Environment, Climate & Forestry",Pit Cover/Paver Maintenance,New,,50
+"Environment, Climate & Forestry",Planting 11 Plus Trees,Cancelled,,1
+"Environment, Climate & Forestry",Planting 11 Plus Trees,Completed,,2
+"Environment, Climate & Forestry",RNFP Request for Letter of Clearance,Completed,,8
+"Environment, Climate & Forestry",RNFP Request for Letter of Clearance,In Progress,,8
+"Environment, Climate & Forestry",RNFP Request for Letter of Clearance,New,,1
+"Environment, Climate & Forestry",RNFP Request to Refund Guarantee Deposit,Completed,,6
+"Environment, Climate & Forestry",RNFP Request to Refund Guarantee Deposit,In Progress,,6
+"Environment, Climate & Forestry",RNFP Request to Refund Guarantee Deposit,New,,7
+"Environment, Climate & Forestry",RNFP Request to Withdraw Permit Application,Cancelled,,1
+"Environment, Climate & Forestry",RNFP Request to Withdraw Permit Application,In Progress,,1
+"Environment, Climate & Forestry",Residential or Park Tree Removal,Cancelled,,328
+"Environment, Climate & Forestry",Residential or Park Tree Removal,Completed,,652
+"Environment, Climate & Forestry",Residential or Park Tree Removal,In Progress,,847
+"Environment, Climate & Forestry",Residential or Park Tree Removal,New,,1848
+"Environment, Climate & Forestry",Residential or Park Tree Removal,Unknown,,4
+"Environment, Climate & Forestry",Spongy Moth Control Insp,Cancelled,,3
+"Environment, Climate & Forestry",Spongy Moth Control Insp,Completed,,38
+"Environment, Climate & Forestry",Spongy Moth Control Insp,In Progress,,6
+"Environment, Climate & Forestry",Stump Removal,Cancelled,,143
+"Environment, Climate & Forestry",Stump Removal,Completed,,124
+"Environment, Climate & Forestry",Stump Removal,In Progress,,19
+"Environment, Climate & Forestry",Stump Removal,New,,179
+"Environment, Climate & Forestry",TPPR Request for Letter of Clearance,Cancelled,,6
+"Environment, Climate & Forestry",TPPR Request for Letter of Clearance,Completed,,36
+"Environment, Climate & Forestry",TPPR Request for Letter of Clearance,In Progress,,20
+"Environment, Climate & Forestry",TPPR Request for Letter of Clearance,New,,3
+"Environment, Climate & Forestry",TPPR Request to Refund Guarantee Deposit,Cancelled,,9
+"Environment, Climate & Forestry",TPPR Request to Refund Guarantee Deposit,Completed,,45
+"Environment, Climate & Forestry",TPPR Request to Refund Guarantee Deposit,In Progress,,7
+"Environment, Climate & Forestry",TPPR Request to Refund Guarantee Deposit,New,,7
+"Environment, Climate & Forestry",TPPR Request to Withdraw Permit Application,Completed,,2
+"Environment, Climate & Forestry",Tree Brush Pick-up,Cancelled,,44
+"Environment, Climate & Forestry",Tree Brush Pick-up,Completed,,113
+"Environment, Climate & Forestry",Tree Brush Pick-up,In Progress,,37
+"Environment, Climate & Forestry",Tree Brush Pick-up,New,,143
+"Environment, Climate & Forestry",Tree Emergency Clean-Up,Cancelled,,474
+"Environment, Climate & Forestry",Tree Emergency Clean-Up,Completed,,4697
+"Environment, Climate & Forestry",Tree Emergency Clean-Up,In Progress,,2608
+"Environment, Climate & Forestry",Tree Emergency Clean-Up,New,,439
+"Environment, Climate & Forestry",Tree Emergency Clean-Up,Unknown,,9
+"Environment, Climate & Forestry",Tree Planting,Cancelled,,100
+"Environment, Climate & Forestry",Tree Planting,Completed,,400
+"Environment, Climate & Forestry",Tree Planting,In Progress,,97
+"Environment, Climate & Forestry",Tree Planting,New,,1
+"Environment, Climate & Forestry",Unauthorized Tree Injury or Removal,Cancelled,,64
+"Environment, Climate & Forestry",Unauthorized Tree Injury or Removal,Completed,,1920
+"Environment, Climate & Forestry",Unauthorized Tree Injury or Removal,In Progress,,262
+"Environment, Climate & Forestry",Unauthorized Tree Injury or Removal,New,,1
+"Environment, Climate & Forestry",Unauthorized Tree Injury or Removal,Unknown,,2
+Municipal Licensing & Standards,Adequate Heat,Cancelled,,58
+Municipal Licensing & Standards,Adequate Heat,Closed,,5
+Municipal Licensing & Standards,Adequate Heat,Completed,,1819
+Municipal Licensing & Standards,Adequate Heat,In Progress,,82
+Municipal Licensing & Standards,Adequate Heat,Unknown,,7
+Municipal Licensing & Standards,Amplified Sound or Instrument Sound,Cancelled,,84
+Municipal Licensing & Standards,Amplified Sound or Instrument Sound,Completed,,5191
+Municipal Licensing & Standards,Amplified Sound or Instrument Sound,In Progress,,47
+Municipal Licensing & Standards,Amplified Sound or Instrument Sound,New,,1
+Municipal Licensing & Standards,Amplified or Musical Instrument Noise,Cancelled,,14
+Municipal Licensing & Standards,Amplified or Musical Instrument Noise,Completed,,2891
+Municipal Licensing & Standards,Amplified or Musical Instrument Noise,In Progress,,278
+Municipal Licensing & Standards,Amplified or Musical Instrument Noise,New,,1
+Municipal Licensing & Standards,Animal Noise,Cancelled,,616
+Municipal Licensing & Standards,Animal Noise,Closed,,5
+Municipal Licensing & Standards,Animal Noise,Completed,,1601
+Municipal Licensing & Standards,Animal on Short Tether,Completed,,15
+Municipal Licensing & Standards,Business Complaint,Unknown,,1247
+Municipal Licensing & Standards,Commercial Dog Walkers,Completed,,11
+Municipal Licensing & Standards,Commercial Enterprises,Cancelled,,3
+Municipal Licensing & Standards,Commercial Enterprises,Completed,,22
+Municipal Licensing & Standards,Commercial Enterprises,In Progress,,1
+Municipal Licensing & Standards,Construction Noise,Cancelled,,15
+Municipal Licensing & Standards,Construction Noise,Completed,,3623
+Municipal Licensing & Standards,Construction Noise,In Progress,,141
+Municipal Licensing & Standards,Construction Noise,New,,1
+Municipal Licensing & Standards,Containers,Cancelled,,86
+Municipal Licensing & Standards,Containers,Closed,,46
+Municipal Licensing & Standards,Containers,Completed,,31
+Municipal Licensing & Standards,Containers,In Progress,,22
+Municipal Licensing & Standards,Contaminated Waste / Preparation,Cancelled,,114
+Municipal Licensing & Standards,Contaminated Waste / Preparation,Closed,,113
+Municipal Licensing & Standards,Contaminated Waste / Preparation,Completed,,55
+Municipal Licensing & Standards,Contaminated Waste / Preparation,In Progress,,21
+Municipal Licensing & Standards,Contaminated Waste / Preparation,Unknown,,2
+Municipal Licensing & Standards,Coyote Dangerous to Public Safety,Cancelled,,28
+Municipal Licensing & Standards,Coyote Dangerous to Public Safety,Closed,,14
+Municipal Licensing & Standards,Coyote Dangerous to Public Safety,Completed,,289
+Municipal Licensing & Standards,Coyote Dangerous to Public Safety,In Progress,,30
+Municipal Licensing & Standards,Coyote Response - Animal Attack,Cancelled,,6
+Municipal Licensing & Standards,Coyote Response - Animal Attack,Closed,,16
+Municipal Licensing & Standards,Coyote Response - Animal Attack,Completed,,38
+Municipal Licensing & Standards,Coyote Response - Animal Attack,In Progress,,1
+Municipal Licensing & Standards,Coyote Response - Animal Attack,Unknown,,1
+Municipal Licensing & Standards,Coyote Response - Animal Bite,Cancelled,,3
+Municipal Licensing & Standards,Coyote Response - Animal Bite,Closed,,4
+Municipal Licensing & Standards,Coyote Response - Animal Bite,Completed,,29
+Municipal Licensing & Standards,Coyote Response - Animal Bite,Unknown,,5
+Municipal Licensing & Standards,Coyote Response - Human Attack,Cancelled,,4
+Municipal Licensing & Standards,Coyote Response - Human Attack,Closed,,12
+Municipal Licensing & Standards,Coyote Response - Human Attack,Completed,,12
+Municipal Licensing & Standards,Coyote Response - Human Attack,In Progress,,1
+Municipal Licensing & Standards,Coyote Response - Human Bite,Cancelled,,1
+Municipal Licensing & Standards,Coyote Response - Human Bite,Closed,,1
+Municipal Licensing & Standards,Coyote Response - Human Bite,Completed,,3
+Municipal Licensing & Standards,Damage or Removal of Plants in City Parks,Cancelled,,11
+Municipal Licensing & Standards,Damage or Removal of Plants in City Parks,Completed,,36
+Municipal Licensing & Standards,Dangerous Dog Complaint,Cancelled,,5
+Municipal Licensing & Standards,Dangerous Dog Complaint,Completed,,22
+Municipal Licensing & Standards,Disturbing/Injuring/Feeding Wildlife in a City Park,Cancelled,,6
+Municipal Licensing & Standards,Disturbing/Injuring/Feeding Wildlife in a City Park,Completed,,55
+Municipal Licensing & Standards,Dog Off-Leash,Cancelled,,184
+Municipal Licensing & Standards,Dog Off-Leash,Closed,,5
+Municipal Licensing & Standards,Dog Off-Leash,Completed,,580
+Municipal Licensing & Standards,Dog Off-Leash,In Progress,,1
+Municipal Licensing & Standards,Dog Off-Leash,Unknown,,3
+Municipal Licensing & Standards,Dog Off-Leash in a City Park,Cancelled,,26
+Municipal Licensing & Standards,Dog Off-Leash in a City Park,Closed,,8
+Municipal Licensing & Standards,Dog Off-Leash in a City Park,Completed,,985
+Municipal Licensing & Standards,Dog Off-Leash in a City Park,Unknown,,2
+Municipal Licensing & Standards,Election Signs,Cancelled,,6
+Municipal Licensing & Standards,Election Signs,Closed,,756
+Municipal Licensing & Standards,Election Signs,In Progress,,33
+Municipal Licensing & Standards,Encroachments,Cancelled,,79
+Municipal Licensing & Standards,Encroachments,Closed,,2
+Municipal Licensing & Standards,Encroachments,Completed,,155
+Municipal Licensing & Standards,Encroachments,In Progress,,1
+Municipal Licensing & Standards,Excessive Heat in a Rental Unit,Cancelled,,25
+Municipal Licensing & Standards,Excessive Heat in a Rental Unit,Closed,,371
+Municipal Licensing & Standards,Excessive Heat in a Rental Unit,In Progress,,14
+Municipal Licensing & Standards,Fence,Cancelled,,48
+Municipal Licensing & Standards,Fence,Completed,,441
+Municipal Licensing & Standards,Fence,In Progress,,159
+Municipal Licensing & Standards,Fireworks,Cancelled,,11
+Municipal Licensing & Standards,Fireworks,Completed,,124
+Municipal Licensing & Standards,Games,Cancelled,,1
+Municipal Licensing & Standards,Games,Completed,,43
+Municipal Licensing & Standards,Graffiti on Private Property,Cancelled,,91
+Municipal Licensing & Standards,Graffiti on Private Property,Closed,,1
+Municipal Licensing & Standards,Graffiti on Private Property,Completed,,986
+Municipal Licensing & Standards,Graffiti on Private Property,In Progress,,329
+Municipal Licensing & Standards,Graffiti on Private Property,Unknown,,4
+Municipal Licensing & Standards,Illegal Dumping in City Parks,Cancelled,,21
+Municipal Licensing & Standards,Illegal Dumping in City Parks,Closed,,1
+Municipal Licensing & Standards,Illegal Dumping in City Parks,Completed,,109
+Municipal Licensing & Standards,Illegal Dumping in City Parks,In Progress,,1
+Municipal Licensing & Standards,Illegal Dumping on City Property,Cancelled,,310
+Municipal Licensing & Standards,Illegal Dumping on City Property,Closed,,367
+Municipal Licensing & Standards,Illegal Dumping on City Property,Completed,,175
+Municipal Licensing & Standards,Illegal Dumping on City Property,In Progress,,88
+Municipal Licensing & Standards,Illegally Dumped Appliance with Doors On (Emergency),Cancelled,,3
+Municipal Licensing & Standards,Illegally Dumped Appliance with Doors On (Emergency),Completed,,44
+Municipal Licensing & Standards,Illegally Dumped Appliance with Doors On (Emergency),In Progress,,1
+Municipal Licensing & Standards,Injured - Domestic,Cancelled,,144
+Municipal Licensing & Standards,Injured - Domestic,Closed,,53
+Municipal Licensing & Standards,Injured - Domestic,Completed,,752
+Municipal Licensing & Standards,Injured - Domestic,In Progress,,1
+Municipal Licensing & Standards,Injured - Wildlife,Cancelled,,2143
+Municipal Licensing & Standards,Injured - Wildlife,Closed,,121
+Municipal Licensing & Standards,Injured - Wildlife,Completed,,12920
+Municipal Licensing & Standards,Injured - Wildlife,In Progress,,2
+Municipal Licensing & Standards,Injured - Wildlife,Unknown,,6
+Municipal Licensing & Standards,Investigate - Animal Care,Cancelled,,126
+Municipal Licensing & Standards,Investigate - Animal Care,Closed,,25
+Municipal Licensing & Standards,Investigate - Animal Care,Completed,,652
+Municipal Licensing & Standards,Investigate - Animal Extreme Condition,Cancelled,,20
+Municipal Licensing & Standards,Investigate - Animal Extreme Condition,Closed,,4
+Municipal Licensing & Standards,Investigate - Animal Extreme Condition,Completed,,80
+Municipal Licensing & Standards,Investigate - Animal to Animal Bite,Cancelled,,32
+Municipal Licensing & Standards,Investigate - Animal to Animal Bite,Closed,,2
+Municipal Licensing & Standards,Investigate - Animal to Animal Bite,Completed,,360
+Municipal Licensing & Standards,Investigate - Animal to Human Bite,Cancelled,,70
+Municipal Licensing & Standards,Investigate - Animal to Human Bite,Closed,,7
+Municipal Licensing & Standards,Investigate - Animal to Human Bite,Completed,,684
+Municipal Licensing & Standards,Investigate - Attack to Animal,Cancelled,,19
+Municipal Licensing & Standards,Investigate - Attack to Animal,Closed,,12
+Municipal Licensing & Standards,Investigate - Attack to Animal,Completed,,217
+Municipal Licensing & Standards,Investigate - Attack to Human,Cancelled,,23
+Municipal Licensing & Standards,Investigate - Attack to Human,Closed,,12
+Municipal Licensing & Standards,Investigate - Attack to Human,Completed,,305
+Municipal Licensing & Standards,Investigate - Dangerous Dog with no Dangerous Dog Tag,Cancelled,,1
+Municipal Licensing & Standards,Investigate - Dangerous Dog with no Warning Sign Displayed,Cancelled,,1
+Municipal Licensing & Standards,Investigate - Dangerous Dog with no Warning Sign Displayed,Completed,,1
+Municipal Licensing & Standards,Investigate - Dog Excrement,Cancelled,,84
+Municipal Licensing & Standards,Investigate - Dog Excrement,Completed,,273
+Municipal Licensing & Standards,Investigate - Dog Excrement,Unknown,,1
+Municipal Licensing & Standards,Investigate - Dog Frequently At Large,Cancelled,,58
+Municipal Licensing & Standards,Investigate - Dog Frequently At Large,Closed,,19
+Municipal Licensing & Standards,Investigate - Dog Frequently At Large,Completed,,299
+Municipal Licensing & Standards,Investigate - Dog Frequently At Large,Unknown,,1
+Municipal Licensing & Standards,Investigate - Licence,Cancelled,,9
+Municipal Licensing & Standards,Investigate - Licence,Closed,,1
+Municipal Licensing & Standards,Investigate - Licence,Completed,,51
+Municipal Licensing & Standards,Investigate - Menace,Cancelled,,115
+Municipal Licensing & Standards,Investigate - Menace,Closed,,6
+Municipal Licensing & Standards,Investigate - Menace,Completed,,501
+Municipal Licensing & Standards,Investigate - Nuisance Cat,Cancelled,,3
+Municipal Licensing & Standards,Investigate - Nuisance Cat,Completed,,53
+Municipal Licensing & Standards,Investigate - Pigeons,Cancelled,,17
+Municipal Licensing & Standards,Investigate - Pigeons,Completed,,18
+Municipal Licensing & Standards,Investigate - Pit Bull,Cancelled,,15
+Municipal Licensing & Standards,Investigate - Pit Bull,Completed,,77
+Municipal Licensing & Standards,Investigate - Prohibited Animal,Cancelled,,19
+Municipal Licensing & Standards,Investigate - Prohibited Animal,Completed,,101
+Municipal Licensing & Standards,Investigate - Prohibited Collar,Cancelled,,3
+Municipal Licensing & Standards,Investigate - Prohibited Collar,Closed,,2
+Municipal Licensing & Standards,Investigate - Prohibited Collar,Completed,,1
+Municipal Licensing & Standards,Investigate - Shelter,Cancelled,,12
+Municipal Licensing & Standards,Investigate - Shelter,Closed,,2
+Municipal Licensing & Standards,Investigate - Shelter,Completed,,139
+Municipal Licensing & Standards,Investigate - Tied Excessive Time,Cancelled,,3
+Municipal Licensing & Standards,Investigate - Tied Excessive Time,Closed,,4
+Municipal Licensing & Standards,Investigate - Tied Excessive Time,Completed,,20
+Municipal Licensing & Standards,Investigate - Tied Prohibited Collar,Cancelled,,2
+Municipal Licensing & Standards,Investigate - Tied Prohibited Collar,Completed,,1
+Municipal Licensing & Standards,Investigate - Too Many Animals,Cancelled,,21
+Municipal Licensing & Standards,Investigate - Too Many Animals,Closed,,1
+Municipal Licensing & Standards,Investigate - Too Many Animals,Completed,,95
+Municipal Licensing & Standards,Investigate - Unsanitary Conditions,Cancelled,,37
+Municipal Licensing & Standards,Investigate - Unsanitary Conditions,Closed,,2
+Municipal Licensing & Standards,Investigate - Unsanitary Conditions,Completed,,207
+Municipal Licensing & Standards,Investigate - Walking Too Many,Cancelled,,3
+Municipal Licensing & Standards,Investigate - Walking Too Many,Completed,,1
+Municipal Licensing & Standards,Loading and Unloading Noise,Cancelled,,3
+Municipal Licensing & Standards,Loading and Unloading Noise,Completed,,172
+Municipal Licensing & Standards,Loading and Unloading Noise,In Progress,,6
+Municipal Licensing & Standards,Long Grass and Prohibited Plants on Private Property,Cancelled,,591
+Municipal Licensing & Standards,Long Grass and Prohibited Plants on Private Property,Closed,,9
+Municipal Licensing & Standards,Long Grass and Prohibited Plants on Private Property,Completed,,4139
+Municipal Licensing & Standards,Long Grass and Prohibited Plants on Private Property,In Progress,,386
+Municipal Licensing & Standards,Long Grass and Prohibited Plants on Private Property,Unknown,,6
+Municipal Licensing & Standards,Moving Motor Vehicle Noise,Completed,,2802
+Municipal Licensing & Standards,Multi-Tenant Houses Licensing and Violations,Cancelled,,4
+Municipal Licensing & Standards,Multi-Tenant Houses Licensing and Violations,Closed,,3
+Municipal Licensing & Standards,Multi-Tenant Houses Licensing and Violations,Completed,,718
+Municipal Licensing & Standards,Multi-Tenant Houses Licensing and Violations,In Progress,,72
+Municipal Licensing & Standards,Multi-Tenant Houses Licensing and Violations,Unknown,,1
+Municipal Licensing & Standards,Owner Surr Deceased,Completed,,1
+Municipal Licensing & Standards,Owner Surr Live,Completed,,1
+Municipal Licensing & Standards,Park Conduct,Cancelled,,29
+Municipal Licensing & Standards,Park Conduct,Closed,,2
+Municipal Licensing & Standards,Park Conduct,Completed,,198
+Municipal Licensing & Standards,Park Conduct,In Progress,,1
+Municipal Licensing & Standards,Park Use,Cancelled,,139
+Municipal Licensing & Standards,Park Use,Closed,,21
+Municipal Licensing & Standards,Park Use,Completed,,1066
+Municipal Licensing & Standards,Park Use,In Progress,,8
+Municipal Licensing & Standards,Park Use,Unknown,,2
+Municipal Licensing & Standards,Permitted or Exempted Noise,Completed,,550
+Municipal Licensing & Standards,Pick up Dead Domestic Animals,Cancelled,,568
+Municipal Licensing & Standards,Pick up Dead Domestic Animals,Closed,,61
+Municipal Licensing & Standards,Pick up Dead Domestic Animals,Completed,,658
+Municipal Licensing & Standards,Pick up Dead Domestic Animals,Unknown,,1
+Municipal Licensing & Standards,Pick up Dead Wildlife,Cancelled,,6026
+Municipal Licensing & Standards,Pick up Dead Wildlife,Closed,,1700
+Municipal Licensing & Standards,Pick up Dead Wildlife,Completed,,7780
+Municipal Licensing & Standards,Pick up Dead Wildlife,In Progress,,1
+Municipal Licensing & Standards,Pick up Dead Wildlife,Unknown,,6
+Municipal Licensing & Standards,Postering City Property / Structures,Cancelled,,40
+Municipal Licensing & Standards,Postering City Property / Structures,Closed,,1
+Municipal Licensing & Standards,Postering City Property / Structures,Completed,,1928
+Municipal Licensing & Standards,Postering City Property / Structures,In Progress,,2
+Municipal Licensing & Standards,Postering City Property / Structures,Unknown,,2
+Municipal Licensing & Standards,Postering Kiosks,Cancelled,,1
+Municipal Licensing & Standards,Postering Kiosks,Completed,,10
+Municipal Licensing & Standards,Power Device Noise,Cancelled,,3
+Municipal Licensing & Standards,Power Device Noise,Completed,,371
+Municipal Licensing & Standards,Power Device Noise,In Progress,,9
+Municipal Licensing & Standards,Private Transportation Company Complaint,Unknown,,24
+Municipal Licensing & Standards,Prohibited Acts / Pollicking,Cancelled,,10
+Municipal Licensing & Standards,Prohibited Acts / Pollicking,Closed,,5
+Municipal Licensing & Standards,Prohibited Acts / Pollicking,Completed,,2
+Municipal Licensing & Standards,Prohibited Acts / Pollicking,In Progress,,1
+Municipal Licensing & Standards,Prohibited Waste,Cancelled,,76
+Municipal Licensing & Standards,Prohibited Waste,Closed,,66
+Municipal Licensing & Standards,Prohibited Waste,Completed,,25
+Municipal Licensing & Standards,Prohibited Waste,In Progress,,14
+Municipal Licensing & Standards,Property Standards and Maintenance Violations,Cancelled,,1227
+Municipal Licensing & Standards,Property Standards and Maintenance Violations,Closed,,20
+Municipal Licensing & Standards,Property Standards and Maintenance Violations,Completed,,13125
+Municipal Licensing & Standards,Property Standards and Maintenance Violations,In Progress,,2685
+Municipal Licensing & Standards,Property Standards and Maintenance Violations,Unknown,,22
+Municipal Licensing & Standards,Protective Custody,Cancelled,,77
+Municipal Licensing & Standards,Protective Custody,Closed,,10
+Municipal Licensing & Standards,Protective Custody,Completed,,377
+Municipal Licensing & Standards,Public Spaces Complaint,Unknown,,1059
+Municipal Licensing & Standards,Rabies Suspect,Closed,,1
+Municipal Licensing & Standards,Rabies Suspect,Completed,,6
+Municipal Licensing & Standards,Right of Entry,Cancelled,,4
+Municipal Licensing & Standards,Right of Entry,Closed,,66
+Municipal Licensing & Standards,Right of Entry,In Progress,,17
+Municipal Licensing & Standards,Service/Staff - Complaint - Toronto Animal Services,Unknown,,82
+Municipal Licensing & Standards,Service/Staff - Compliment - Toronto Animal Services,Unknown,,9
+Municipal Licensing & Standards,Service/Staff Comment - Toronto Animal Services,Unknown,,15
+Municipal Licensing & Standards,Services Wild Educ,Completed,,3
+Municipal Licensing & Standards,Signs,Cancelled,,53
+Municipal Licensing & Standards,Signs,Closed,,3
+Municipal Licensing & Standards,Signs,Completed,,1366
+Municipal Licensing & Standards,Signs,In Progress,,9
+Municipal Licensing & Standards,Signs,Unknown,,1
+Municipal Licensing & Standards,Stationary Motor Vehicle Noise,Cancelled,,5
+Municipal Licensing & Standards,Stationary Motor Vehicle Noise,Completed,,434
+Municipal Licensing & Standards,Stationary Motor Vehicle Noise,In Progress,,15
+Municipal Licensing & Standards,Stationary Source and Residential Air Conditioner Noise,Cancelled,,6
+Municipal Licensing & Standards,Stationary Source and Residential Air Conditioner Noise,Completed,,864
+Municipal Licensing & Standards,Stationary Source and Residential Air Conditioner Noise,In Progress,,57
+Municipal Licensing & Standards,Stoop and Scoop,Cancelled,,6
+Municipal Licensing & Standards,Stoop and Scoop,Completed,,31
+Municipal Licensing & Standards,Stray - At Large,Cancelled,,234
+Municipal Licensing & Standards,Stray - At Large,Closed,,12
+Municipal Licensing & Standards,Stray - At Large,Completed,,843
+Municipal Licensing & Standards,Stray - At Large,Unknown,,1
+Municipal Licensing & Standards,Stray - Attack,Cancelled,,10
+Municipal Licensing & Standards,Stray - Attack,Closed,,26
+Municipal Licensing & Standards,Stray - Attack,Completed,,47
+Municipal Licensing & Standards,Stray - Attack,Unknown,,1
+Municipal Licensing & Standards,Stray - Confined,Cancelled,,357
+Municipal Licensing & Standards,Stray - Confined,Closed,,57
+Municipal Licensing & Standards,Stray - Confined,Completed,,900
+Municipal Licensing & Standards,Stray - Confined,In Progress,,1
+Municipal Licensing & Standards,Stray - Confined,Unknown,,1
+Municipal Licensing & Standards,Stray - Menace,Cancelled,,3
+Municipal Licensing & Standards,Stray - Menace,Closed,,6
+Municipal Licensing & Standards,Stray - Menace,Completed,,14
+Municipal Licensing & Standards,Taxi|| Limo Complaint,Unknown,,361
+Municipal Licensing & Standards,Trades Complaint,Unknown,,13
+Municipal Licensing & Standards,Unreasonable and Persistent Noise,Cancelled,,74
+Municipal Licensing & Standards,Unreasonable and Persistent Noise,Completed,,2197
+Municipal Licensing & Standards,Unreasonable and Persistent Noise,In Progress,,107
+Municipal Licensing & Standards,Vehicles,Cancelled,,14
+Municipal Licensing & Standards,Vehicles,Completed,,61
+Municipal Licensing & Standards,Waste Set Out - Wrong Location / Time/ Day,Cancelled,,998
+Municipal Licensing & Standards,Waste Set Out - Wrong Location / Time/ Day,Closed,,1051
+Municipal Licensing & Standards,Waste Set Out - Wrong Location / Time/ Day,Completed,,360
+Municipal Licensing & Standards,Waste Set Out - Wrong Location / Time/ Day,In Progress,,217
+Municipal Licensing & Standards,Waste Set Out - Wrong Location / Time/ Day,Unknown,,1
+Municipal Licensing & Standards,Waste Storage on a Multi-residential / Commercial Property,Cancelled,,132
+Municipal Licensing & Standards,Waste Storage on a Multi-residential / Commercial Property,Closed,,203
+Municipal Licensing & Standards,Waste Storage on a Multi-residential / Commercial Property,Completed,,118
+Municipal Licensing & Standards,Waste Storage on a Multi-residential / Commercial Property,In Progress,,54
+Municipal Licensing & Standards,Waste Storage on a Multi-residential / Commercial Property,Unknown,,2
+Municipal Licensing & Standards,Waste or Illegal Dumping on Private Property,Cancelled,,555
+Municipal Licensing & Standards,Waste or Illegal Dumping on Private Property,Closed,,4
+Municipal Licensing & Standards,Waste or Illegal Dumping on Private Property,Completed,,3903
+Municipal Licensing & Standards,Waste or Illegal Dumping on Private Property,In Progress,,684
+Municipal Licensing & Standards,Waste or Illegal Dumping on Private Property,Unknown,,8
+Municipal Licensing & Standards,Watercraft,Completed,,11
+Municipal Licensing & Standards,Zoning Regulations Violations,Cancelled,,513
+Municipal Licensing & Standards,Zoning Regulations Violations,Closed,,7
+Municipal Licensing & Standards,Zoning Regulations Violations,Completed,,3907
+Municipal Licensing & Standards,Zoning Regulations Violations,In Progress,,1013
+Municipal Licensing & Standards,Zoning Regulations Violations,Unknown,,5
+Parks and Recreation,Beach Sand Maintenance,Completed,,3
+Parks and Recreation,Dangerous or Trapped Wildlife in a Park,Cancelled,,6
+Parks and Recreation,Dangerous or Trapped Wildlife in a Park,Completed,,5
+Parks and Recreation,Grass and Sports Field Maintenance in Parks,Cancelled,,3
+Parks and Recreation,Grass and Sports Field Maintenance in Parks,Completed,,31
+Parks and Recreation,Grass and Sports Field Maintenance in Parks,In Progress,,1
+Parks and Recreation,Investigate Unauthorized Use of Permitted Park Facility,Completed,,15
+Parks and Recreation,Investigate Unauthorized Use of Permitted Park Facility,In Progress,,3
+Parks and Recreation,Ornamental Plant Maintenance in Parks,Cancelled,,9
+Parks and Recreation,Ornamental Plant Maintenance in Parks,Completed,,18
+Parks and Recreation,Park Community Garden Maintenance,Completed,,2
+Parks and Recreation,Park Dog Off-leash Area Maintenance,Completed,,26
+Parks and Recreation,Park Dog Off-leash Area Maintenance,In Progress,,3
+Parks and Recreation,Park Dog Off-leash Area Repair Request,Cancelled,,2
+Parks and Recreation,Park Dog Off-leash Area Repair Request,Completed,,31
+Parks and Recreation,Park Dog Off-leash Area Repair Request,In Progress,,2
+Parks and Recreation,Park Farm Animal Wellbeing,Completed,,2
+Parks and Recreation,Park General Maintenance,Cancelled,,17
+Parks and Recreation,Park General Maintenance,Completed,,90
+Parks and Recreation,Park General Maintenance,In Progress,,10
+Parks and Recreation,Park Graffiti Removal,Cancelled,,6
+Parks and Recreation,Park Graffiti Removal,Completed,,73
+Parks and Recreation,Park Graffiti Removal,In Progress,,5
+Parks and Recreation,Park Hazardous Plants and Weeds,Completed,,4
+Parks and Recreation,Park Lighting Maintenance,Cancelled,,50
+Parks and Recreation,Park Lighting Maintenance,Completed,,170
+Parks and Recreation,Park Lighting Maintenance,In Progress,,57
+Parks and Recreation,Park Litter and Garbage,Cancelled,,28
+Parks and Recreation,Park Litter and Garbage,Completed,,250
+Parks and Recreation,Park Litter and Garbage,In Progress,,8
+Parks and Recreation,Park Litter and Garbage,Unknown,,1
+Parks and Recreation,Park Outdoor Rink and Skate Trail Maintenance,Completed,,13
+Parks and Recreation,Park Pathways and Trails Maintenance,Cancelled,,15
+Parks and Recreation,Park Pathways and Trails Maintenance,Completed,,70
+Parks and Recreation,Park Pathways and Trails Maintenance,In Progress,,9
+Parks and Recreation,Park Playground Repairs,Cancelled,,5
+Parks and Recreation,Park Playground Repairs,Completed,,58
+Parks and Recreation,Park Playground Repairs,In Progress,,8
+Parks and Recreation,Park Property Snow and Ice Clearing,Cancelled,,10
+Parks and Recreation,Park Property Snow and Ice Clearing,Completed,,69
+Parks and Recreation,Park Property Snow and Ice Clearing,In Progress,,3
+Parks and Recreation,Park Seating Repairs,Cancelled,,1
+Parks and Recreation,Park Seating Repairs,Completed,,17
+Parks and Recreation,Park Seating Repairs,In Progress,,1
+Parks and Recreation,Park Sign Maintenance,Cancelled,,6
+Parks and Recreation,Park Sign Maintenance,Completed,,10
+Parks and Recreation,Park Sign Maintenance,In Progress,,3
+Parks and Recreation,Park Stadium Maintenance,Completed,,1
+Parks and Recreation,Park Washroom Maintenance,Cancelled,,5
+Parks and Recreation,Park Washroom Maintenance,Completed,,56
+Parks and Recreation,Park Washroom Maintenance,In Progress,,1
+Parks and Recreation,Park Washroom Maintenance,Unknown,,1
+Parks and Recreation,Park Washroom Repairs,Cancelled,,1
+Parks and Recreation,Park Washroom Repairs,Completed,,16
+Parks and Recreation,Park Washroom Repairs,In Progress,,2
+Parks and Recreation,Park Water Feature Repairs,Cancelled,,7
+Parks and Recreation,Park Water Feature Repairs,Completed,,57
+Parks and Recreation,River and Ravine Dumping,Cancelled,,9
+Parks and Recreation,River and Ravine Dumping,Completed,,31
+Parks and Recreation,Suggestions about Signs in Parks,Cancelled,,2
+Parks and Recreation,Suggestions about Signs in Parks,Completed,,16
+Parks and Recreation,Suggestions about Signs in Parks,In Progress,,3
+Solid Waste Management Services,Accessibility / Disability - Complaint - Solid Waste Management,Completed,,2
+Solid Waste Management Services,Accessibility / Disability - Complaint - Solid Waste Management,New,,4
+Solid Waste Management Services,Additional Residential Organic Bin,Cancelled,,112
+Solid Waste Management Services,Additional Residential Organic Bin,Closed,,1
+Solid Waste Management Services,Additional Residential Organic Bin,Completed,,2407
+Solid Waste Management Services,Additional Residential Organic Bin,In Progress,,38
+Solid Waste Management Services,Additional Residential Organic Bin,New,,3
+Solid Waste Management Services,Additional Residential Organic Bin,Unknown,,3
+Solid Waste Management Services,All / Hazardous Waste / Not Picked Up,Cancelled,,15
+Solid Waste Management Services,All / Hazardous Waste / Not Picked Up,Completed,,177
+Solid Waste Management Services,All / Hazardous Waste / Not Picked Up,New,,1
+Solid Waste Management Services,Application Mail Out / Premium Organics,Completed,,1
+Solid Waste Management Services,Bike Removal and Lost Bike Inquiry,Cancelled,,174
+Solid Waste Management Services,Bike Removal and Lost Bike Inquiry,Completed,,256
+Solid Waste Management Services,Bike Removal and Lost Bike Inquiry,New,,74
+Solid Waste Management Services,Bin Investigation Request,Cancelled,,249
+Solid Waste Management Services,Bin Investigation Request,Closed,,19
+Solid Waste Management Services,Bin Investigation Request,Completed,,2763
+Solid Waste Management Services,Bin Investigation Request,In Progress,,102
+Solid Waste Management Services,Bin Investigation Request,New,,14
+Solid Waste Management Services,Bin Investigation Request,Unknown,,5
+Solid Waste Management Services,Bins - Complaint - Solid Waste Management,Cancelled,,74
+Solid Waste Management Services,Bins - Complaint - Solid Waste Management,Closed,,3
+Solid Waste Management Services,Bins - Complaint - Solid Waste Management,Completed,,1176
+Solid Waste Management Services,Bins - Complaint - Solid Waste Management,In Progress,,7
+Solid Waste Management Services,Bins - Complaint - Solid Waste Management,New,,1
+Solid Waste Management Services,Bins - Complaint - Solid Waste Management,Unknown,,4
+Solid Waste Management Services,Biohazard Human Waste Removal,Cancelled,,150
+Solid Waste Management Services,Biohazard Human Waste Removal,Completed,,271
+Solid Waste Management Services,Biohazard Human Waste Removal,Unknown,,1
+Solid Waste Management Services,Clean up Illegal Dumping on City Road Allowance,Cancelled,,1953
+Solid Waste Management Services,Clean up Illegal Dumping on City Road Allowance,Completed,,4978
+Solid Waste Management Services,Clean up Illegal Dumping on City Road Allowance,In Progress,,1
+Solid Waste Management Services,Clean up Illegal Dumping on City Road Allowance,New,,2
+Solid Waste Management Services,Clean up Illegal Dumping on City Road Allowance,Unknown,,36
+Solid Waste Management Services,Clean up Litter on Laneways,Cancelled,,184
+Solid Waste Management Services,Clean up Litter on Laneways,Closed,,1
+Solid Waste Management Services,Clean up Litter on Laneways,Completed,,601
+Solid Waste Management Services,Clean up Litter on Laneways,Unknown,,5
+Solid Waste Management Services,Clean up Litter on Sidewalks and Boulevards,Cancelled,,466
+Solid Waste Management Services,Clean up Litter on Sidewalks and Boulevards,Completed,,1762
+Solid Waste Management Services,Clean up Litter on Sidewalks and Boulevards,Unknown,,23
+Solid Waste Management Services,Clean up Needles or Syringes,Cancelled,,257
+Solid Waste Management Services,Clean up Needles or Syringes,Completed,,821
+Solid Waste Management Services,Clean up Needles or Syringes,Unknown,,13
+Solid Waste Management Services,Curb Day Collection - Complaint - Solid Waste Management,Cancelled,,747
+Solid Waste Management Services,Curb Day Collection - Complaint - Solid Waste Management,Closed,,9
+Solid Waste Management Services,Curb Day Collection - Complaint - Solid Waste Management,Completed,,2377
+Solid Waste Management Services,Curb Day Collection - Complaint - Solid Waste Management,In Progress,,11
+Solid Waste Management Services,Curb Day Collection - Complaint - Solid Waste Management,New,,2
+Solid Waste Management Services,Curb Day Collection - Complaint - Solid Waste Management,Unknown,,2
+Solid Waste Management Services,Curb Day Collection Staff - Complaint - Solid Waste Management,Cancelled,,315
+Solid Waste Management Services,Curb Day Collection Staff - Complaint - Solid Waste Management,Closed,,8
+Solid Waste Management Services,Curb Day Collection Staff - Complaint - Solid Waste Management,Completed,,2341
+Solid Waste Management Services,Curb Day Collection Staff - Complaint - Solid Waste Management,In Progress,,6
+Solid Waste Management Services,Curb Day Collection Staff - Complaint - Solid Waste Management,Unknown,,1
+Solid Waste Management Services,Dispute Recycling Contamination Notice,Completed,,1
+Solid Waste Management Services,Dispute Recycling Contamination Notice,New,,3
+Solid Waste Management Services,Front End Load Customer Property Damage,Cancelled,,3
+Solid Waste Management Services,Front End Load Customer Property Damage,Completed,,21
+Solid Waste Management Services,Front End Load Customer Property Damage,In Progress,,2
+Solid Waste Management Services,Front End Loaded Bin Spills Clean-up,Cancelled,,3
+Solid Waste Management Services,Front End Loaded Bin Spills Clean-up,Completed,,7
+Solid Waste Management Services,Hazardous Waste Pick-up,Cancelled,,235
+Solid Waste Management Services,Hazardous Waste Pick-up,Completed,,5393
+Solid Waste Management Services,Hazardous Waste Pick-up,New,,133
+Solid Waste Management Services,Hazardous Waste Pick-up,Unknown,,2
+Solid Waste Management Services,Large Apartment or Condo Building Collection - Complaint - Solid Waste Management,Cancelled,,85
+Solid Waste Management Services,Large Apartment or Condo Building Collection - Complaint - Solid Waste Management,Closed,,4
+Solid Waste Management Services,Large Apartment or Condo Building Collection - Complaint - Solid Waste Management,Completed,,432
+Solid Waste Management Services,Large Apartment or Condo Building Collection - Complaint - Solid Waste Management,New,,1
+Solid Waste Management Services,Large Apartment/Condo Building Collection Staff - Complaint - Solid Waste Management,Cancelled,,36
+Solid Waste Management Services,Large Apartment/Condo Building Collection Staff - Complaint - Solid Waste Management,Completed,,210
+Solid Waste Management Services,Litter / Bin / Graffiti on Bin,Completed,,1
+Solid Waste Management Services,Litter / Bin / Overflow or Not Picked Up,Cancelled,,791
+Solid Waste Management Services,Litter / Bin / Overflow or Not Picked Up,Closed,,1
+Solid Waste Management Services,Litter / Bin / Overflow or Not Picked Up,Completed,,1494
+Solid Waste Management Services,Litter / Bin / Overflow or Not Picked Up,Unknown,,15
+Solid Waste Management Services,Litter / Bin / Relocate,Cancelled,,1
+Solid Waste Management Services,Litter / Bin / Removal,Cancelled,,1
+Solid Waste Management Services,Litter Operations - Complaint - Solid Waste Management,Cancelled,,83
+Solid Waste Management Services,Litter Operations - Complaint - Solid Waste Management,Closed,,1
+Solid Waste Management Services,Litter Operations - Complaint - Solid Waste Management,Completed,,122
+Solid Waste Management Services,Litter Operations - Complaint - Solid Waste Management,New,,1
+Solid Waste Management Services,Litter Operations Staff - Complaint - Solid Waste Management,Cancelled,,77
+Solid Waste Management Services,Litter Operations Staff - Complaint - Solid Waste Management,Closed,,3
+Solid Waste Management Services,Litter Operations Staff - Complaint - Solid Waste Management,Completed,,16
+Solid Waste Management Services,Litter Operations Staff - Complaint - Solid Waste Management,New,,1
+Solid Waste Management Services,Multi-Res / Ewaste / Not Picked Up,Completed,,4
+Solid Waste Management Services,Multi-Res / Furniture Pile / Not Picked Up,Cancelled,,104
+Solid Waste Management Services,Multi-Res / Furniture Pile / Not Picked Up,Closed,,2
+Solid Waste Management Services,Multi-Res / Furniture Pile / Not Picked Up,Completed,,478
+Solid Waste Management Services,Multi-Res / Furniture Pile / Not Picked Up,In Progress,,4
+Solid Waste Management Services,Multi-Res / Garbage Cart / Not Picked Up,Cancelled,,60
+Solid Waste Management Services,Multi-Res / Garbage Cart / Not Picked Up,Completed,,241
+Solid Waste Management Services,Multi-Res / Garbage Cart / Not Picked Up,In Progress,,3
+Solid Waste Management Services,Multi-Res / Garbage Front-End / Not Picked Up,Cancelled,,539
+Solid Waste Management Services,Multi-Res / Garbage Front-End / Not Picked Up,Completed,,691
+Solid Waste Management Services,Multi-Res / Garbage Front-End / Not Picked Up,Unknown,,5
+Solid Waste Management Services,Multi-Res / Garbage Pile / Not Picked Up,Cancelled,,21
+Solid Waste Management Services,Multi-Res / Garbage Pile / Not Picked Up,Completed,,87
+Solid Waste Management Services,Multi-Res / Garbage Pile / Not Picked Up,In Progress,,2
+Solid Waste Management Services,Multi-Res / Nite Furniture Pile / Not Picked Up,Cancelled,,8
+Solid Waste Management Services,Multi-Res / Nite Furniture Pile / Not Picked Up,Completed,,7
+Solid Waste Management Services,Multi-Res / Nite Garbage Pile / Not Picked Up,Cancelled,,27
+Solid Waste Management Services,Multi-Res / Nite Garbage Pile / Not Picked Up,Completed,,46
+Solid Waste Management Services,Multi-Res / Nite Recycle Cart / Not Picked Up,Cancelled,,13
+Solid Waste Management Services,Multi-Res / Nite Recycle Cart / Not Picked Up,Completed,,21
+Solid Waste Management Services,Multi-Res / Recycle Cart / Not Picked Up,Cancelled,,56
+Solid Waste Management Services,Multi-Res / Recycle Cart / Not Picked Up,Completed,,173
+Solid Waste Management Services,Multi-Res / Recycle Cart / Not Picked Up,In Progress,,2
+Solid Waste Management Services,Multi-Res / Recycle Front-End / Not Picked Up,Cancelled,,219
+Solid Waste Management Services,Multi-Res / Recycle Front-End / Not Picked Up,Completed,,379
+Solid Waste Management Services,Multi-Res / XMAS Tree / Not Picked Up,Cancelled,,2
+Solid Waste Management Services,Multi-Res / XMAS Tree / Not Picked Up,Completed,,3
+Solid Waste Management Services,Multi-Res / Yard Waste / Not Picked Up,Cancelled,,18
+Solid Waste Management Services,Multi-Res / Yard Waste / Not Picked Up,Completed,,17
+Solid Waste Management Services,Multi-Residential Christmas Tree Pick Up,Cancelled,,16
+Solid Waste Management Services,Multi-Residential Christmas Tree Pick Up,Completed,,113
+Solid Waste Management Services,Multi-Residential Christmas Tree Pick Up,In Progress,,19
+Solid Waste Management Services,Multi-Residential Front End Loaded Christmas Tree Not Picked Up,Completed,,4
+Solid Waste Management Services,Multi-residential Front End Loaded Bin Inventory,Cancelled,,2
+Solid Waste Management Services,Multi-residential Front End Loaded Bin Inventory,Completed,,18
+Solid Waste Management Services,Multi-residential Front End Loaded Bin Inventory,New,,1
+Solid Waste Management Services,Multi-residential Front End Loaded Oversized Items Not Picked Up,Cancelled,,180
+Solid Waste Management Services,Multi-residential Front End Loaded Oversized Items Not Picked Up,Completed,,3336
+Solid Waste Management Services,Multi-residential Front End Loaded Oversized Items Not Picked Up,In Progress,,11
+Solid Waste Management Services,Multi-residential Front End Loaded Recycling Cart Not Picked Up,Cancelled,,128
+Solid Waste Management Services,Multi-residential Front End Loaded Recycling Cart Not Picked Up,Completed,,277
+Solid Waste Management Services,Multi-residential Front End Loaded Recycling Cart Not Picked Up,New,,1
+Solid Waste Management Services,Multi-residential Front End Loaded Yard Waste Not Picked up,Cancelled,,8
+Solid Waste Management Services,Multi-residential Front End Loaded Yard Waste Not Picked up,Completed,,14
+Solid Waste Management Services,Multi-residential Front-end Loaded Organics Not Picked Up,Cancelled,,255
+Solid Waste Management Services,Multi-residential Front-end Loaded Organics Not Picked Up,Completed,,204
+Solid Waste Management Services,Multi-residential Organic Bin Not Picked Up,Cancelled,,47
+Solid Waste Management Services,Multi-residential Organic Bin Not Picked Up,Completed,,149
+Solid Waste Management Services,Multi-residential Organic Cart Not Picked Up,Cancelled,,12
+Solid Waste Management Services,Multi-residential Organic Cart Not Picked Up,Completed,,47
+Solid Waste Management Services,Night Collection - Complaint - Solid Waste Management,Cancelled,,52
+Solid Waste Management Services,Night Collection - Complaint - Solid Waste Management,Completed,,66
+Solid Waste Management Services,Night Collection - Complaint - Solid Waste Management,New,,2
+Solid Waste Management Services,Night Collection Staff - Complaint - Solid Waste Management,Cancelled,,47
+Solid Waste Management Services,Night Collection Staff - Complaint - Solid Waste Management,Completed,,23
+Solid Waste Management Services,Night Collection Staff - Complaint - Solid Waste Management,Unknown,,1
+Solid Waste Management Services,Non Qualifying Service Request,Closed,,1
+Solid Waste Management Services,Non-Collections Staff - Complaint - Solid Waste Management,Cancelled,,4
+Solid Waste Management Services,Non-Collections Staff - Complaint - Solid Waste Management,Completed,,26
+Solid Waste Management Services,Non-Collections Staff - Complaint - Solid Waste Management,New,,4
+Solid Waste Management Services,Non-Residential - Garbage Bag Night Collection - Not Picked Up,Cancelled,,47
+Solid Waste Management Services,Non-Residential - Garbage Bag Night Collection - Not Picked Up,Completed,,66
+Solid Waste Management Services,Non-Residential - Garbage Bin Night Collection - Not Picked Up,Cancelled,,95
+Solid Waste Management Services,Non-Residential - Garbage Bin Night Collection - Not Picked Up,Completed,,112
+Solid Waste Management Services,Non-Residential - Organic Bin Night Collection - Not Picked Up,Cancelled,,47
+Solid Waste Management Services,Non-Residential - Organic Bin Night Collection - Not Picked Up,Completed,,123
+Solid Waste Management Services,Non-Residential - Recycling Bin Night Collection - Not Picked Up,Cancelled,,83
+Solid Waste Management Services,Non-Residential - Recycling Bin Night Collection - Not Picked Up,Completed,,124
+Solid Waste Management Services,Non-Residential - Recycling Bin Night Collection - Not Picked Up,Unknown,,1
+Solid Waste Management Services,Non-compliance - Single-Use/Takeaway Items,Unknown,,4
+Solid Waste Management Services,Non-residential Front End Loaded Garbage Not Picked Up,Cancelled,,243
+Solid Waste Management Services,Non-residential Front End Loaded Garbage Not Picked Up,Completed,,272
+Solid Waste Management Services,Non-residential Front End Loaded Garbage Not Picked Up,In Progress,,2
+Solid Waste Management Services,Non-residential Front End Loaded Organic Cart Not Picked Up,Cancelled,,16
+Solid Waste Management Services,Non-residential Front End Loaded Organic Cart Not Picked Up,Completed,,22
+Solid Waste Management Services,Non-residential Front End Loaded Organics Not Picked Up,Cancelled,,24
+Solid Waste Management Services,Non-residential Front End Loaded Organics Not Picked Up,Completed,,26
+Solid Waste Management Services,Non-residential Front End Loaded Recycling Cart Not Picked Up,Cancelled,,28
+Solid Waste Management Services,Non-residential Front End Loaded Recycling Cart Not Picked Up,Completed,,67
+Solid Waste Management Services,Non-residential Front End Loaded Recycling Cart Not Picked Up,In Progress,,1
+Solid Waste Management Services,Non-residential Front End Loaded Recycling Not Picked Up,Cancelled,,99
+Solid Waste Management Services,Non-residential Front End Loaded Recycling Not Picked Up,Completed,,110
+Solid Waste Management Services,Non-residential Garbage Bag/s Not PIcked Up,Cancelled,,12
+Solid Waste Management Services,Non-residential Garbage Bag/s Not PIcked Up,Completed,,32
+Solid Waste Management Services,Non-residential Garbage Bag/s Not Picked Up,Cancelled,,68
+Solid Waste Management Services,Non-residential Garbage Bag/s Not Picked Up,Completed,,194
+Solid Waste Management Services,Non-residential Garbage Bag/s Not Picked Up,In Progress,,1
+Solid Waste Management Services,Non-residential Organic Bin Not Picked Up,Cancelled,,26
+Solid Waste Management Services,Non-residential Organic Bin Not Picked Up,Completed,,123
+Solid Waste Management Services,Non-residential Recycling Bin Not Picked Up,Cancelled,,44
+Solid Waste Management Services,Non-residential Recycling Bin Not Picked Up,Completed,,141
+Solid Waste Management Services,Non-residential Recycling Bin Not Picked Up,In Progress,,2
+Solid Waste Management Services,Operator / Operations - Compliment - Solid Waste Management,Cancelled,,11
+Solid Waste Management Services,Operator / Operations - Compliment - Solid Waste Management,Closed,,1
+Solid Waste Management Services,Operator / Operations - Compliment - Solid Waste Management,Completed,,216
+Solid Waste Management Services,Operator / Operations - Compliment - Solid Waste Management,In Progress,,1
+Solid Waste Management Services,Operator / Operations - Compliment - Solid Waste Management,New,,3
+Solid Waste Management Services,Park Garbage Bin Damaged,Cancelled,,2
+Solid Waste Management Services,Park Garbage Bin Damaged,Completed,,32
+Solid Waste Management Services,Park Garbage Bin Damaged,Unknown,,2
+Solid Waste Management Services,Park Garbage Bin Graffiti,Cancelled,,23
+Solid Waste Management Services,Park Garbage Bin Graffiti,Completed,,23
+Solid Waste Management Services,Park Garbage Bin Graffiti,Unknown,,3
+Solid Waste Management Services,Park Garbage Bin Installation,Cancelled,,1
+Solid Waste Management Services,Park Garbage Bin Installation,Completed,,25
+Solid Waste Management Services,Park Garbage Bin Installation,Unknown,,5
+Solid Waste Management Services,Park Garbage Bin Missing,Cancelled,,1
+Solid Waste Management Services,Park Garbage Bin Missing,Completed,,15
+Solid Waste Management Services,Park Garbage Bin Missing,Unknown,,5
+Solid Waste Management Services,Park Garbage Bin Overflowing,Cancelled,,133
+Solid Waste Management Services,Park Garbage Bin Overflowing,Closed,,3
+Solid Waste Management Services,Park Garbage Bin Overflowing,Completed,,176
+Solid Waste Management Services,Park Garbage Bin Overflowing,Unknown,,25
+Solid Waste Management Services,Park Garbage Bin Relocate or Remove,Cancelled,,4
+Solid Waste Management Services,Park Garbage Bin Relocate or Remove,Completed,,16
+Solid Waste Management Services,Park Garbage Bin Relocate or Remove,Unknown,,2
+Solid Waste Management Services,Park Recycling Bin Damaged,Completed,,7
+Solid Waste Management Services,Park Recycling Bin Damaged,Unknown,,4
+Solid Waste Management Services,Park Recycling Bin Graffiti,Cancelled,,2
+Solid Waste Management Services,Park Recycling Bin Graffiti,Completed,,13
+Solid Waste Management Services,Park Recycling Bin Graffiti,Unknown,,2
+Solid Waste Management Services,Park Recycling Bin Installation,Completed,,4
+Solid Waste Management Services,Park Recycling Bin Missing,Completed,,6
+Solid Waste Management Services,Park Recycling Bin Missing,Unknown,,4
+Solid Waste Management Services,Park Recycling Bin Overflowing,Cancelled,,29
+Solid Waste Management Services,Park Recycling Bin Overflowing,Completed,,25
+Solid Waste Management Services,Park Recycling Bin Overflowing,Unknown,,3
+Solid Waste Management Services,Park Recycling Bin Relocation or Removal,Cancelled,,1
+Solid Waste Management Services,Park Recycling Bin Relocation or Removal,Completed,,1
+Solid Waste Management Services,Parks Collections Staff - Complaint - Solid Waste Management,Completed,,6
+Solid Waste Management Services,Property Damaged - Curbside Day Collection,Cancelled,,35
+Solid Waste Management Services,Property Damaged - Curbside Day Collection,Completed,,149
+Solid Waste Management Services,Property Damaged - Curbside Day Collection,In Progress,,1
+Solid Waste Management Services,Property Damaged - Night Collections,Cancelled,,2
+Solid Waste Management Services,Property Damaged - Night Collections,Completed,,2
+Solid Waste Management Services,Property Damaged - Transfer Station,New,,1
+Solid Waste Management Services,Property Damaged/Litter Operations,Cancelled,,11
+Solid Waste Management Services,Property Damaged/Litter Operations,Completed,,2
+Solid Waste Management Services,Replace Missing Residential Organic Bin,Cancelled,,398
+Solid Waste Management Services,Replace Missing Residential Organic Bin,Completed,,3691
+Solid Waste Management Services,Replace Missing Residential Organic Bin,In Progress,,110
+Solid Waste Management Services,Replace Missing Residential Organic Bin,New,,12
+Solid Waste Management Services,Replace Missing Residential Organic Bin,Unknown,,2
+Solid Waste Management Services,Res / Above Comm / Organic Green Bin / Not Picked Up,Cancelled,,9
+Solid Waste Management Services,Res / Above Comm / Organic Green Bin / Not Picked Up,Completed,,19
+Solid Waste Management Services,Res / Garbage / Multiple Addresses Not Picked Up,Cancelled,,261
+Solid Waste Management Services,Res / Garbage / Multiple Addresses Not Picked Up,Completed,,567
+Solid Waste Management Services,Res / Garbage / Multiple Addresses Not Picked Up,Unknown,,4
+Solid Waste Management Services,Res / Garbage / Not Picked Up,Cancelled,,2447
+Solid Waste Management Services,Res / Garbage / Not Picked Up,Completed,,6678
+Solid Waste Management Services,Res / Garbage / Not Picked Up,In Progress,,33
+Solid Waste Management Services,Res / Garbage / Not Picked Up,Unknown,,1
+Solid Waste Management Services,Res / Garbage Front&Side / Not Picked Up,Cancelled,,89
+Solid Waste Management Services,Res / Garbage Front&Side / Not Picked Up,Completed,,160
+Solid Waste Management Services,Res / Nite Garbage / Multiple Addresses / Not Picked Up,Cancelled,,1
+Solid Waste Management Services,Res / Nite Garbage / Multiple Addresses / Not Picked Up,Completed,,6
+Solid Waste Management Services,Res / Nite Garbage / Not Picked Up,Cancelled,,107
+Solid Waste Management Services,Res / Nite Garbage / Not Picked Up,Completed,,171
+Solid Waste Management Services,Res / Nite Org&Garbage Front&Side / Not Picked Up,Cancelled,,2
+Solid Waste Management Services,Res / Nite Org&Garbage Front&Side / Not Picked Up,Completed,,1
+Solid Waste Management Services,Res / Nite Org&Garbage Multiple Addresses / Not Picked Up,Completed,,1
+Solid Waste Management Services,Res / Nite Org&Recycle Front&Side / Not Picked Up,Cancelled,,1
+Solid Waste Management Services,Res / Nite Org&Recycle Front&Side / Not Picked Up,Completed,,2
+Solid Waste Management Services,Res / Nite Org&Recycle Multiple Addresses / Not Picked Up,Completed,,3
+Solid Waste Management Services,Res / Nite Organic / Not Picked Up,Cancelled,,48
+Solid Waste Management Services,Res / Nite Organic / Not Picked Up,Completed,,95
+Solid Waste Management Services,Res / Nite Organic Front&Side / Not Picked Up,Completed,,1
+Solid Waste Management Services,Res / Nite Organic&Garbage / Not Picked Up,Cancelled,,5
+Solid Waste Management Services,Res / Nite Organic&Garbage / Not Picked Up,Completed,,8
+Solid Waste Management Services,Res / Nite Organic&Recycle / Not Picked Up,Cancelled,,9
+Solid Waste Management Services,Res / Nite Organic&Recycle / Not Picked Up,Completed,,11
+Solid Waste Management Services,Res / Nite Recycle / Not Picked Up,Cancelled,,72
+Solid Waste Management Services,Res / Nite Recycle / Not Picked Up,Completed,,109
+Solid Waste Management Services,Res / Nite Recycle Front&Side / Not Picked Up,Cancelled,,1
+Solid Waste Management Services,Res / Nite Recycle Front&Side / Not Picked Up,Completed,,2
+Solid Waste Management Services,Res / Nite Recycle Multiple Addresses / Not Picked Up,Completed,,6
+Solid Waste Management Services,Res / Nite Yard Waste Multiple Addresses / Not Picked Up,Cancelled,,3
+Solid Waste Management Services,Res / Nite Yard Waste Multiple Addresses / Not Picked Up,Closed,,1
+Solid Waste Management Services,Res / Nite Yard Waste Multiple Addresses / Not Picked Up,Completed,,1
+Solid Waste Management Services,Res / Org&Garbage Front&Side / Not Picked Up,Cancelled,,44
+Solid Waste Management Services,Res / Org&Garbage Front&Side / Not Picked Up,Completed,,116
+Solid Waste Management Services,Res / Org&Garbage Front&Side / Not Picked Up,In Progress,,4
+Solid Waste Management Services,Res / Org&Garbage Multiple Addresses / Not Picked Up,Cancelled,,122
+Solid Waste Management Services,Res / Org&Garbage Multiple Addresses / Not Picked Up,Completed,,79
+Solid Waste Management Services,Res / Org&Recycle Front&Side / Not Picked Up,Cancelled,,34
+Solid Waste Management Services,Res / Org&Recycle Front&Side / Not Picked Up,Completed,,99
+Solid Waste Management Services,Res / Org&Recycle Multiple Addresses / Not Picked Up,Cancelled,,135
+Solid Waste Management Services,Res / Org&Recycle Multiple Addresses / Not Picked Up,Completed,,146
+Solid Waste Management Services,Res / Org&Recycle Multiple Addresses / Not Picked Up,In Progress,,1
+Solid Waste Management Services,Res / Org&Recycle Multiple Addresses / Not Picked Up,Unknown,,1
+Solid Waste Management Services,Res / Organic Bin / Replace Damaged,Cancelled,,7
+Solid Waste Management Services,Res / Organic Bin / Replace Damaged,Completed,,4
+Solid Waste Management Services,Res / Organic Bin / Replace Damaged,In Progress,,1
+Solid Waste Management Services,Res / Organic Front&Side / Not Picked Up,Cancelled,,55
+Solid Waste Management Services,Res / Organic Front&Side / Not Picked Up,Closed,,1
+Solid Waste Management Services,Res / Organic Front&Side / Not Picked Up,Completed,,145
+Solid Waste Management Services,Res / Organic Front&Side / Not Picked Up,In Progress,,1
+Solid Waste Management Services,Res / Organic Green Bin / Multiple Addresses / Not Picked Up,Cancelled,,480
+Solid Waste Management Services,Res / Organic Green Bin / Multiple Addresses / Not Picked Up,Completed,,1324
+Solid Waste Management Services,Res / Organic Green Bin / Multiple Addresses / Not Picked Up,In Progress,,1
+Solid Waste Management Services,Res / Organic Green Bin / Not Picked Up,Cancelled,,1612
+Solid Waste Management Services,Res / Organic Green Bin / Not Picked Up,Closed,,1
+Solid Waste Management Services,Res / Organic Green Bin / Not Picked Up,Completed,,6380
+Solid Waste Management Services,Res / Organic Green Bin / Not Picked Up,In Progress,,7
+Solid Waste Management Services,Res / Organic Green Bin / Not Picked Up,Unknown,,8
+Solid Waste Management Services,Res / Organic Green Bin / Retrieval,New,,1
+Solid Waste Management Services,Res / Organic&Garbage / Not Picked Up,Cancelled,,207
+Solid Waste Management Services,Res / Organic&Garbage / Not Picked Up,Completed,,499
+Solid Waste Management Services,Res / Organic&Garbage / Not Picked Up,In Progress,,2
+Solid Waste Management Services,Res / Organic&Recycle / Not Picked Up,Cancelled,,247
+Solid Waste Management Services,Res / Organic&Recycle / Not Picked Up,Completed,,550
+Solid Waste Management Services,Res / Organic&Recycle / Not Picked Up,In Progress,,4
+Solid Waste Management Services,Res / Organic&Recycle / Not Picked Up,Unknown,,1
+Solid Waste Management Services,Res / Recycle / Multiple Addresses / Not Picked Up,Cancelled,,407
+Solid Waste Management Services,Res / Recycle / Multiple Addresses / Not Picked Up,Completed,,737
+Solid Waste Management Services,Res / Recycle / Not Picked Up,Cancelled,,2391
+Solid Waste Management Services,Res / Recycle / Not Picked Up,Closed,,2
+Solid Waste Management Services,Res / Recycle / Not Picked Up,Completed,,5968
+Solid Waste Management Services,Res / Recycle / Not Picked Up,In Progress,,7
+Solid Waste Management Services,Res / Recycle / Not Picked Up,Unknown,,2
+Solid Waste Management Services,Res / Recycle Front&Side / Not Picked Up,Cancelled,,60
+Solid Waste Management Services,Res / Recycle Front&Side / Not Picked Up,Completed,,164
+Solid Waste Management Services,Res / Yard Waste Multiple Addresses / Not Picked Up,Cancelled,,603
+Solid Waste Management Services,Res / Yard Waste Multiple Addresses / Not Picked Up,Completed,,451
+Solid Waste Management Services,Res / Yard Waste Multiple Addresses / Not Picked Up,New,,1
+Solid Waste Management Services,Res Above Comm / Nite Garbage / Not Picked Up,Cancelled,,66
+Solid Waste Management Services,Res Above Comm / Nite Garbage / Not Picked Up,Completed,,112
+Solid Waste Management Services,Res Above Comm / Nite Garbage / Not Picked Up,Unknown,,3
+Solid Waste Management Services,Res Above Comm / Nite Recycle / Not Picked Up,Cancelled,,47
+Solid Waste Management Services,Res Above Comm / Nite Recycle / Not Picked Up,Completed,,65
+Solid Waste Management Services,Res Above Comm / Nite Yard Waste / Not Picked Up,Cancelled,,8
+Solid Waste Management Services,Res Above Comm / Nite Yard Waste / Not Picked Up,Completed,,8
+Solid Waste Management Services,Residential - Organic Night Collection - Bin Inquiry,Cancelled,,1
+Solid Waste Management Services,Residential / Nite Furniture / Not Picked Up,Cancelled,,75
+Solid Waste Management Services,Residential / Nite Furniture / Not Picked Up,Completed,,45
+Solid Waste Management Services,Residential / Nite Furniture / Not Picked Up,In Progress,,1
+Solid Waste Management Services,Residential / Nite XMAS Tree / Not Picked Up,Completed,,1
+Solid Waste Management Services,Residential / Nite Yard Waste / Not Picked Up,Cancelled,,29
+Solid Waste Management Services,Residential / Nite Yard Waste / Not Picked Up,Completed,,28
+Solid Waste Management Services,Residential / XMAS Tree / Not Picked Up,Cancelled,,38
+Solid Waste Management Services,Residential / XMAS Tree / Not Picked Up,Completed,,259
+Solid Waste Management Services,Residential / Yard Waste / Not Picked Up,Cancelled,,1095
+Solid Waste Management Services,Residential / Yard Waste / Not Picked Up,Completed,,1463
+Solid Waste Management Services,Residential Bin Body or Handle Damaged,Cancelled,,300
+Solid Waste Management Services,Residential Bin Body or Handle Damaged,Completed,,10708
+Solid Waste Management Services,Residential Bin Body or Handle Damaged,In Progress,,223
+Solid Waste Management Services,Residential Bin Body or Handle Damaged,Unknown,,7
+Solid Waste Management Services,Residential Bin Lid Damaged,Cancelled,,574
+Solid Waste Management Services,Residential Bin Lid Damaged,Completed,,23334
+Solid Waste Management Services,Residential Bin Lid Damaged,In Progress,,527
+Solid Waste Management Services,Residential Bin Lid Damaged,New,,1
+Solid Waste Management Services,Residential Bin Lid Damaged,Unknown,,12
+Solid Waste Management Services,Residential Bin Metal Bar Damaged,Cancelled,,16
+Solid Waste Management Services,Residential Bin Metal Bar Damaged,Completed,,315
+Solid Waste Management Services,Residential Bin Metal Bar Damaged,In Progress,,7
+Solid Waste Management Services,Residential Bin Wheel Damaged,Cancelled,,75
+Solid Waste Management Services,Residential Bin Wheel Damaged,Completed,,1866
+Solid Waste Management Services,Residential Bin Wheel Damaged,In Progress,,46
+Solid Waste Management Services,Residential Bin Wheel Damaged,Unknown,,1
+Solid Waste Management Services,Residential Furniture / Not Picked Up,Cancelled,,2044
+Solid Waste Management Services,Residential Furniture / Not Picked Up,Completed,,6581
+Solid Waste Management Services,Residential Furniture / Not Picked Up,In Progress,,8
+Solid Waste Management Services,Residential Furniture / Not Picked Up,New,,1
+Solid Waste Management Services,Residential New Account Organic Bin,Cancelled,,15
+Solid Waste Management Services,Residential New Account Organic Bin,Completed,,351
+Solid Waste Management Services,Residential New Account Organic Bin,In Progress,,2
+Solid Waste Management Services,Residential New Account Organic Bin,New,,7
+Solid Waste Management Services,Residential New Account Organic Bin,Unknown,,1
+Solid Waste Management Services,Residential: Bin: Wrong Delivery or Bin Return,Cancelled,,286
+Solid Waste Management Services,Residential: Bin: Wrong Delivery or Bin Return,Closed,,2263
+Solid Waste Management Services,Residential: Bin: Wrong Delivery or Bin Return,Completed,,197
+Solid Waste Management Services,Residential: Bin: Wrong Delivery or Bin Return,In Progress,,90
+Solid Waste Management Services,Residential: Bin: Wrong Delivery or Bin Return,New,,2
+Solid Waste Management Services,Residential: Garbage Bin: Additional Extra Large,Cancelled,,106
+Solid Waste Management Services,Residential: Garbage Bin: Additional Extra Large,Closed,,1
+Solid Waste Management Services,Residential: Garbage Bin: Additional Extra Large,Completed,,546
+Solid Waste Management Services,Residential: Garbage Bin: Additional Extra Large,In Progress,,12
+Solid Waste Management Services,Residential: Garbage Bin: Additional Extra Large,New,,10
+Solid Waste Management Services,Residential: Garbage Bin: Additional Extra Large,Unknown,,1
+Solid Waste Management Services,Residential: Garbage Bin: Additional Large,Cancelled,,28
+Solid Waste Management Services,Residential: Garbage Bin: Additional Large,Closed,,2
+Solid Waste Management Services,Residential: Garbage Bin: Additional Large,Completed,,236
+Solid Waste Management Services,Residential: Garbage Bin: Additional Large,In Progress,,2
+Solid Waste Management Services,Residential: Garbage Bin: Additional Large,New,,7
+Solid Waste Management Services,Residential: Garbage Bin: Additional Medium,Cancelled,,28
+Solid Waste Management Services,Residential: Garbage Bin: Additional Medium,Closed,,1
+Solid Waste Management Services,Residential: Garbage Bin: Additional Medium,Completed,,152
+Solid Waste Management Services,Residential: Garbage Bin: Additional Medium,In Progress,,3
+Solid Waste Management Services,Residential: Garbage Bin: Additional Medium,New,,3
+Solid Waste Management Services,Residential: Garbage Bin: Additional Small,Cancelled,,13
+Solid Waste Management Services,Residential: Garbage Bin: Additional Small,Completed,,82
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Extra Large,Cancelled,,79
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Extra Large,Completed,,2167
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Extra Large,In Progress,,73
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Extra Large,Unknown,,3
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Large,Cancelled,,90
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Large,Completed,,3138
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Large,In Progress,,126
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Large,Unknown,,2
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Medium,Cancelled,,83
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Medium,Completed,,3425
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Medium,In Progress,,132
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Medium,Unknown,,3
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Small,Cancelled,,67
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Small,Completed,,1828
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Small,In Progress,,114
+Solid Waste Management Services,Residential: Garbage Bin: Exchange to Small,Unknown,,1
+Solid Waste Management Services,Residential: Garbage Bin: Missing,Cancelled,,299
+Solid Waste Management Services,Residential: Garbage Bin: Missing,Closed,,1
+Solid Waste Management Services,Residential: Garbage Bin: Missing,Completed,,3953
+Solid Waste Management Services,Residential: Garbage Bin: Missing,In Progress,,228
+Solid Waste Management Services,Residential: Garbage Bin: Missing,Unknown,,2
+Solid Waste Management Services,Residential: Garbage Bin: New Account Extra Large,Cancelled,,9
+Solid Waste Management Services,Residential: Garbage Bin: New Account Extra Large,Completed,,137
+Solid Waste Management Services,Residential: Garbage Bin: New Account Extra Large,In Progress,,1
+Solid Waste Management Services,Residential: Garbage Bin: New Account Extra Large,New,,3
+Solid Waste Management Services,Residential: Garbage Bin: New Account Large,Cancelled,,16
+Solid Waste Management Services,Residential: Garbage Bin: New Account Large,Completed,,119
+Solid Waste Management Services,Residential: Garbage Bin: New Account Large,In Progress,,1
+Solid Waste Management Services,Residential: Garbage Bin: New Account Large,New,,1
+Solid Waste Management Services,Residential: Garbage Bin: New Account Medium,Cancelled,,4
+Solid Waste Management Services,Residential: Garbage Bin: New Account Medium,Completed,,144
+Solid Waste Management Services,Residential: Garbage Bin: New Account Small,Cancelled,,2
+Solid Waste Management Services,Residential: Garbage Bin: New Account Small,Completed,,48
+Solid Waste Management Services,Residential: Garbage Bin: New Account Small,In Progress,,1
+Solid Waste Management Services,Residential: Garbage Bin: New Account Small,New,,1
+Solid Waste Management Services,Residential: Recycle Bin: Additional Extra Large,Cancelled,,52
+Solid Waste Management Services,Residential: Recycle Bin: Additional Extra Large,Completed,,2185
+Solid Waste Management Services,Residential: Recycle Bin: Additional Extra Large,In Progress,,90
+Solid Waste Management Services,Residential: Recycle Bin: Additional Extra Large,Unknown,,1
+Solid Waste Management Services,Residential: Recycle Bin: Additional Large,Cancelled,,16
+Solid Waste Management Services,Residential: Recycle Bin: Additional Large,Completed,,667
+Solid Waste Management Services,Residential: Recycle Bin: Additional Large,In Progress,,32
+Solid Waste Management Services,Residential: Recycle Bin: Additional Medium,Cancelled,,7
+Solid Waste Management Services,Residential: Recycle Bin: Additional Medium,Closed,,1
+Solid Waste Management Services,Residential: Recycle Bin: Additional Medium,Completed,,183
+Solid Waste Management Services,Residential: Recycle Bin: Additional Medium,In Progress,,5
+Solid Waste Management Services,Residential: Recycle Bin: Additional Small,Cancelled,,5
+Solid Waste Management Services,Residential: Recycle Bin: Additional Small,Completed,,42
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Extra Large,Cancelled,,90
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Extra Large,Completed,,3032
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Extra Large,In Progress,,143
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Extra Large,Unknown,,2
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Large,Cancelled,,77
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Large,Completed,,1609
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Large,In Progress,,56
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Large,Unknown,,1
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Medium,Cancelled,,58
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Medium,Completed,,1080
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Medium,In Progress,,51
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Small,Cancelled,,21
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Small,Completed,,301
+Solid Waste Management Services,Residential: Recycle Bin: Exchange to Small,In Progress,,17
+Solid Waste Management Services,Residential: Recycle Bin: Missing,Cancelled,,370
+Solid Waste Management Services,Residential: Recycle Bin: Missing,Closed,,1
+Solid Waste Management Services,Residential: Recycle Bin: Missing,Completed,,4255
+Solid Waste Management Services,Residential: Recycle Bin: Missing,In Progress,,150
+Solid Waste Management Services,Residential: Recycle Bin: Missing,New,,1
+Solid Waste Management Services,Residential: Recycle Bin: New Account Extra Large,Cancelled,,9
+Solid Waste Management Services,Residential: Recycle Bin: New Account Extra Large,Completed,,177
+Solid Waste Management Services,Residential: Recycle Bin: New Account Extra Large,In Progress,,3
+Solid Waste Management Services,Residential: Recycle Bin: New Account Large,Cancelled,,7
+Solid Waste Management Services,Residential: Recycle Bin: New Account Large,Completed,,112
+Solid Waste Management Services,Residential: Recycle Bin: New Account Large,In Progress,,5
+Solid Waste Management Services,Residential: Recycle Bin: New Account Medium,Cancelled,,6
+Solid Waste Management Services,Residential: Recycle Bin: New Account Medium,Completed,,93
+Solid Waste Management Services,Residential: Recycle Bin: New Account Medium,In Progress,,2
+Solid Waste Management Services,Residential: Recycle Bin: New Account Small,Cancelled,,1
+Solid Waste Management Services,Residential: Recycle Bin: New Account Small,Completed,,22
+Solid Waste Management Services,Residential: Recycle Bin: New Account Small,In Progress,,1
+Solid Waste Management Services,Special Event Litter Pick-up Request,Cancelled,,8
+Solid Waste Management Services,Special Event Litter Pick-up Request,Completed,,31
+Solid Waste Management Services,Special Event Litter Pick-up Request,Unknown,,1
+Solid Waste Management Services,Spills/Cleanup/Collections Curb Day,Cancelled,,74
+Solid Waste Management Services,Spills/Cleanup/Collections Curb Day,Completed,,418
+Solid Waste Management Services,Spills/Cleanup/Collections Nights,Cancelled,,8
+Solid Waste Management Services,Spills/Cleanup/Collections Nights,Completed,,2
+Solid Waste Management Services,Spills/Cleanup/Litter Operations,Cancelled,,13
+Solid Waste Management Services,Spills/Cleanup/Litter Operations,Completed,,7
+Solid Waste Management Services,Transfer Station Odour,Cancelled,,1
+Solid Waste Management Services,Transfer Station Odour,Completed,,12
+Solid Waste Management Services,Transfer Station Odour,New,,2
+Solid Waste Management Services,Transfer Station Spill Cleanup,New,,4
+Solid Waste Management Services,Transfer Station/Drop-off Depot - Complaint - Solid Waste Management,Cancelled,,4
+Solid Waste Management Services,Transfer Station/Drop-off Depot - Complaint - Solid Waste Management,Closed,,3
+Solid Waste Management Services,Transfer Station/Drop-off Depot - Complaint - Solid Waste Management,Completed,,15
+Solid Waste Management Services,Transfer Station/Drop-off Depot - Complaint - Solid Waste Management,New,,2
+Toronto Water,Catch basin (Storm)-Damage,Cancelled,,37
+Toronto Water,Catch basin (Storm)-Damage,Completed,,377
+Toronto Water,Catch basin (Storm)-Damage,In Progress,,17
+Toronto Water,Catch basin (Storm)-Overflowing,Cancelled,,42
+Toronto Water,Catch basin (Storm)-Overflowing,Closed,,2
+Toronto Water,Catch basin (Storm)-Overflowing,Completed,,539
+Toronto Water,Catch basin (Storm)-Overflowing,In Progress,,16
+Toronto Water,Catch basin (Storm)-Overflowing,New,,27
+Toronto Water,Contractor - Complaint - Toronto Water,Cancelled,,10
+Toronto Water,Contractor - Complaint - Toronto Water,Completed,,258
+Toronto Water,Contractor - Complaint - Toronto Water,In Progress,,20
+Toronto Water,Contractor - Complaint - Toronto Water,New,,2
+Toronto Water,Emergency Watermain Turn-off,In Progress,,1
+Toronto Water,Emergency Watermain Turn-off,New,,7
+Toronto Water,Hydrant-After Usage Test,Cancelled,,15
+Toronto Water,Hydrant-After Usage Test,Closed,,1
+Toronto Water,Hydrant-After Usage Test,Completed,,122
+Toronto Water,Hydrant-After Usage Test,New,,8
+Toronto Water,Hydrant-Damage,Cancelled,,40
+Toronto Water,Hydrant-Damage,Closed,,1
+Toronto Water,Hydrant-Damage,Completed,,437
+Toronto Water,Hydrant-Damage,In Progress,,6
+Toronto Water,Hydrant-Leaking,Cancelled,,98
+Toronto Water,Hydrant-Leaking,Completed,,591
+Toronto Water,Hydrant-Leaking,In Progress,,15
+Toronto Water,Lead Water Pipes Record Search,Cancelled,,10
+Toronto Water,Lead Water Pipes Record Search,Closed,,20
+Toronto Water,Lead Water Pipes Record Search,Completed,,491
+Toronto Water,Lead Water Pipes Record Search,New,,36
+Toronto Water,Lost Items in Catch Basin,Cancelled,,26
+Toronto Water,Lost Items in Catch Basin,Completed,,161
+Toronto Water,Lost Items in Catch Basin,In Progress,,5
+Toronto Water,Maintenance Hole - Overflowing,Cancelled,,19
+Toronto Water,Maintenance Hole - Overflowing,Closed,,1
+Toronto Water,Maintenance Hole - Overflowing,Completed,,143
+Toronto Water,Maintenance Hole - Overflowing,In Progress,,10
+Toronto Water,Maintenance Hole - Overflowing,New,,1
+Toronto Water,Maintenance Hole-Damage,Cancelled,,61
+Toronto Water,Maintenance Hole-Damage,Closed,,2
+Toronto Water,Maintenance Hole-Damage,Completed,,736
+Toronto Water,Maintenance Hole-Damage,In Progress,,12
+Toronto Water,Maintenance Hole-Damage,New,,10
+Toronto Water,Maintenance Hole-Damage,Unknown,,1
+Toronto Water,Maintenance Hole-Missing Cover,Cancelled,,6
+Toronto Water,Maintenance Hole-Missing Cover,Closed,,1
+Toronto Water,Maintenance Hole-Missing Cover,Completed,,45
+Toronto Water,Maintenance Hole-Missing Cover,In Progress,,2
+Toronto Water,Maintenance Hole-Missing Cover,New,,1
+Toronto Water,New Large Water Service Turn-On,Cancelled,,28
+Toronto Water,New Large Water Service Turn-On,Closed,,122
+Toronto Water,New Large Water Service Turn-On,In Progress,,21
+Toronto Water,Pollution Spill & Illegal Dumping Response,Cancelled,,37
+Toronto Water,Pollution Spill & Illegal Dumping Response,Closed,,3
+Toronto Water,Pollution Spill & Illegal Dumping Response,Completed,,518
+Toronto Water,Pollution Spill & Illegal Dumping Response,In Progress,,34
+Toronto Water,Pollution Spill & Illegal Dumping Response,Unknown,,2
+Toronto Water,Process or Procedure - Complaint - Toronto Water,Cancelled,,34
+Toronto Water,Process or Procedure - Complaint - Toronto Water,Closed,,1
+Toronto Water,Process or Procedure - Complaint - Toronto Water,Completed,,779
+Toronto Water,Process or Procedure - Complaint - Toronto Water,In Progress,,46
+Toronto Water,Process or Procedure - Complaint - Toronto Water,New,,8
+Toronto Water,Process or Procedure - Complaint - Toronto Water,Unknown,,1
+Toronto Water,Request Water Service Turn Off,Cancelled,,349
+Toronto Water,Request Water Service Turn Off,Closed,,11
+Toronto Water,Request Water Service Turn Off,Completed,,2962
+Toronto Water,Request Water Service Turn Off,In Progress,,239
+Toronto Water,Request Water Service Turn On,Cancelled,,444
+Toronto Water,Request Water Service Turn On,Closed,,5
+Toronto Water,Request Water Service Turn On,Completed,,1787
+Toronto Water,Request Water Service Turn On,In Progress,,332
+Toronto Water,Request Water Service Turn On,Unknown,,3
+Toronto Water,Restoration - Complaint - Toronto Water,Cancelled,,9
+Toronto Water,Restoration - Complaint - Toronto Water,Completed,,260
+Toronto Water,Restoration - Complaint - Toronto Water,In Progress,,15
+Toronto Water,Restoration Related,Cancelled,,36
+Toronto Water,Restoration Related,Closed,,1
+Toronto Water,Restoration Related,Completed,,926
+Toronto Water,Restoration Related,In Progress,,51
+Toronto Water,Restoration Related,New,,6
+Toronto Water,Salting - Toronto Water Asset or Site,Cancelled,,8
+Toronto Water,Salting - Toronto Water Asset or Site,Completed,,42
+Toronto Water,Salting - Toronto Water Asset or Site,In Progress,,1
+Toronto Water,Sewer Odour,Cancelled,,93
+Toronto Water,Sewer Odour,Closed,,2
+Toronto Water,Sewer Odour,Completed,,475
+Toronto Water,Sewer Odour,In Progress,,16
+Toronto Water,Sewer Odour,New,,59
+Toronto Water,Sewer Service Line-Blocked,Cancelled,,320
+Toronto Water,Sewer Service Line-Blocked,Closed,,6
+Toronto Water,Sewer Service Line-Blocked,Completed,,6230
+Toronto Water,Sewer Service Line-Blocked,In Progress,,151
+Toronto Water,Sewer Service Line-Blocked,New,,2
+Toronto Water,Sewer Service Line-Blocked,Unknown,,3
+Toronto Water,Sewer Service Line-Cleanout Repair,Cancelled,,52
+Toronto Water,Sewer Service Line-Cleanout Repair,Closed,,2
+Toronto Water,Sewer Service Line-Cleanout Repair,Completed,,208
+Toronto Water,Sewer Service Line-Cleanout Repair,In Progress,,13
+Toronto Water,Sewer Service Line-Cleanout Repair,New,,20
+Toronto Water,Sewer Service Line-Cleanout Repair,Unknown,,1
+Toronto Water,Sewer main-Backup,Cancelled,,16
+Toronto Water,Sewer main-Backup,Completed,,75
+Toronto Water,Sewer main-Backup,In Progress,,2
+Toronto Water,Sewer-See and Advise,Cancelled,,1
+Toronto Water,Sewer-See and Advise,In Progress,,3
+Toronto Water,Sink Hole,Cancelled,,65
+Toronto Water,Sink Hole,Closed,,3
+Toronto Water,Sink Hole,Completed,,1380
+Toronto Water,Sink Hole,In Progress,,35
+Toronto Water,Sink Hole,New,,1
+Toronto Water,Sink Hole,Unknown,,3
+Toronto Water,Staff - Complaint - Toronto Water,Cancelled,,1
+Toronto Water,Staff - Complaint - Toronto Water,Completed,,109
+Toronto Water,Staff - Complaint - Toronto Water,In Progress,,6
+Toronto Water,Staff - Compliment - Toronto Water,Cancelled,,1
+Toronto Water,Staff - Compliment - Toronto Water,Closed,,1
+Toronto Water,Staff - Compliment - Toronto Water,Completed,,75
+Toronto Water,Timeliness - Complaint - Toronto Water,Cancelled,,42
+Toronto Water,Timeliness - Complaint - Toronto Water,Completed,,1130
+Toronto Water,Timeliness - Complaint - Toronto Water,In Progress,,45
+Toronto Water,Timeliness - Complaint - Toronto Water,New,,3
+Toronto Water,Timeliness - Complaint - Toronto Water,Unknown,,4
+Toronto Water,Unsafe Construction Site - Complaint - Toronto Water,Cancelled,,3
+Toronto Water,Unsafe Construction Site - Complaint - Toronto Water,Completed,,65
+Toronto Water,Unsafe Construction Site - Complaint - Toronto Water,In Progress,,8
+Toronto Water,Unsafe Construction Site - Complaint - Toronto Water,Unknown,,1
+Toronto Water,Untidy Construction Site/ Equipment - Complaint - Toronto Water,Cancelled,,3
+Toronto Water,Untidy Construction Site/ Equipment - Complaint - Toronto Water,Completed,,93
+Toronto Water,Untidy Construction Site/ Equipment - Complaint - Toronto Water,In Progress,,10
+Toronto Water,Untidy Construction Site/ Equipment - Complaint - Toronto Water,New,,1
+Toronto Water,Water Meter Strong Leak or Burst,Cancelled,,69
+Toronto Water,Water Meter Strong Leak or Burst,Closed,,2
+Toronto Water,Water Meter Strong Leak or Burst,Completed,,372
+Toronto Water,Water Meter Strong Leak or Burst,In Progress,,42
+Toronto Water,Water Quality-Discoloured (Rusty or dirty) Water,Cancelled,,68
+Toronto Water,Water Quality-Discoloured (Rusty or dirty) Water,Completed,,273
+Toronto Water,Water Quality-Discoloured (Rusty or dirty) Water,In Progress,,12
+Toronto Water,Water Quality-Discoloured (Rusty or dirty) Water,New,,5
+Toronto Water,Water Service Line - Low Pressure|| Low Flow - Ongoing,Cancelled,,121
+Toronto Water,Water Service Line - Low Pressure|| Low Flow - Ongoing,Completed,,670
+Toronto Water,Water Service Line - Low Pressure|| Low Flow - Ongoing,In Progress,,105
+Toronto Water,Water Service Line - Low Pressure|| Low Flow - Ongoing - Non-residential,Cancelled,,35
+Toronto Water,Water Service Line - Low Pressure|| Low Flow - Ongoing - Non-residential,Closed,,12
+Toronto Water,Water Service Line - Low Pressure|| Low Flow - Ongoing - Non-residential,In Progress,,49
+Toronto Water,Water Service Line - Low Pressure|| Low Flow - Ongoing - Non-residential,New,,3
+Toronto Water,Water Service Line - Low Pressure|| Low Flow Inspection - (Sudden),Cancelled,,247
+Toronto Water,Water Service Line - Low Pressure|| Low Flow Inspection - (Sudden),Completed,,562
+Toronto Water,Water Service Line - Low Pressure|| Low Flow Inspection - (Sudden),In Progress,,26
+Toronto Water,Water Service Line - Low Pressure|| Low Flow Inspection - (Sudden),New,,38
+Toronto Water,Water Service Line-Check Water Service Box,Cancelled,,112
+Toronto Water,Water Service Line-Check Water Service Box,Closed,,5
+Toronto Water,Water Service Line-Check Water Service Box,Completed,,1986
+Toronto Water,Water Service Line-Check Water Service Box,In Progress,,82
+Toronto Water,Water Service Line-Check Water Service Box,New,,47
+Toronto Water,Water Service Line-Leaking,Cancelled,,244
+Toronto Water,Water Service Line-Leaking,Closed,,13
+Toronto Water,Water Service Line-Leaking,Completed,,1621
+Toronto Water,Water Service Line-Leaking,In Progress,,105
+Toronto Water,Water Service Line-Leaking,New,,1
+Toronto Water,Water Service Line-Leaking,Unknown,,3
+Toronto Water,Water Service Line-No Water,Cancelled,,587
+Toronto Water,Water Service Line-No Water,Completed,,1153
+Toronto Water,Water Service Line-No Water,In Progress,,34
+Toronto Water,Water Service Line-Turn Off/Burst,Cancelled,,91
+Toronto Water,Water Service Line-Turn Off/Burst,Closed,,6
+Toronto Water,Water Service Line-Turn Off/Burst,Completed,,1141
+Toronto Water,Water Service Line-Turn Off/Burst,In Progress,,96
+Toronto Water,Water Service Valve Leaking,Closed,,2
+Toronto Water,Water Service Valve Leaking,Completed,,98
+Toronto Water,Water Service Valve Leaking,In Progress,,6
+Toronto Water,Water-Miscellaneous,Cancelled,,31
+Toronto Water,Water-Miscellaneous,Closed,,19
+Toronto Water,Water-Miscellaneous,In Progress,,35
+Toronto Water,Watercourse Investigation,Cancelled,,13
+Toronto Water,Watercourse Investigation,Completed,,23
+Toronto Water,Watercourse Investigation,New,,3
+Toronto Water,Watermain Emergency Valve - Turn Off,In Progress,,1
+Toronto Water,Watermain emergency Valve - Turn On,In Progress,,1
+Toronto Water,Watermain-Possible Break,Cancelled,,272
+Toronto Water,Watermain-Possible Break,Closed,,6
+Toronto Water,Watermain-Possible Break,Completed,,1747
+Toronto Water,Watermain-Possible Break,In Progress,,95
+Toronto Water,Watermain-Possible Break,Unknown,,1
+Transportation Services,Access - Complaint - Road Operations,Cancelled,,1
+Transportation Services,Access - Complaint - Road Operations,Completed,,31
+Transportation Services,Access - Complaint - Road Operations,New,,1
+Transportation Services,Accessibility / Disability - Complaint - Transportation Services,Cancelled,,3
+Transportation Services,Accessibility / Disability - Complaint - Transportation Services,Completed,,34
+Transportation Services,All-Way Stop Control Sign,Cancelled,,5
+Transportation Services,All-Way Stop Control Sign,Completed,,78
+Transportation Services,All-Way Stop Control Sign,In Progress,,67
+Transportation Services,All-Way Stop Control Sign,New,,5
+Transportation Services,Alternate Side Parking,Completed,,18
+Transportation Services,Automated Speed Enforcement (ASE ) Camera Vandalism or Damage,Cancelled,,168
+Transportation Services,Automated Speed Enforcement (ASE ) Camera Vandalism or Damage,Completed,,418
+Transportation Services,Automated Speed Enforcement (ASE ) Camera Vandalism or Damage,New,,1
+Transportation Services,Automated Speed Enforcement (ASE ) Camera Vandalism or Damage,Unknown,,6
+Transportation Services,Bicycle Stand (Post and Ring) Repair or Graffiti Removal,Cancelled,,4
+Transportation Services,Bicycle Stand (Post and Ring) Repair or Graffiti Removal,Completed,,470
+Transportation Services,Bicycle Stand (Post and Ring) Repair or Graffiti Removal,In Progress,,4
+Transportation Services,Bicycle Stand (Post and Ring) Repair or Graffiti Removal,New,,7
+Transportation Services,Bike Lane Pothole,Cancelled,,3
+Transportation Services,Bike Lane Pothole,Completed,,116
+Transportation Services,Bike Lane Winter Maintenance Required,Cancelled,,4
+Transportation Services,Bike Lane Winter Maintenance Required,Completed,,340
+Transportation Services,Bike Lane Winter Maintenance Required,In Progress,,6
+Transportation Services,Blocked Access By Parking,Cancelled,,4
+Transportation Services,Blocked Access By Parking,Closed,,1
+Transportation Services,Blocked Access By Parking,Completed,,60
+Transportation Services,Blocked Access By Parking,In Progress,,8
+Transportation Services,Blocked Access By Parking,New,,2
+Transportation Services,Bollard - Damaged,Cancelled,,3
+Transportation Services,Bollard - Damaged,Completed,,128
+Transportation Services,Bollard - Damaged,In Progress,,5
+Transportation Services,Boulevard - Pick-Up Shopping Carts,Cancelled,,4
+Transportation Services,Boulevard - Pick-Up Shopping Carts,Completed,,112
+Transportation Services,Boulevard - Pick-Up Shopping Carts,New,,1
+Transportation Services,Boulevard Plow Damage,Cancelled,,19
+Transportation Services,Boulevard Plow Damage,Completed,,1843
+Transportation Services,Boulevard Plow Damage,In Progress,,179
+Transportation Services,Boulevard Plow Damage,New,,4
+Transportation Services,Boulevard Plow Damage,Unknown,,1
+Transportation Services,Boulevards - Damaged Asphalt,Cancelled,,13
+Transportation Services,Boulevards - Damaged Asphalt,Completed,,1508
+Transportation Services,Boulevards - Damaged Asphalt,In Progress,,20
+Transportation Services,Boulevards - Damaged Asphalt,New,,3
+Transportation Services,Boulevards - Damaged Asphalt,Unknown,,2
+Transportation Services,Boulevards - Weed Removal,Cancelled,,5
+Transportation Services,Boulevards - Weed Removal,Completed,,469
+Transportation Services,Boulevards - Weed Removal,In Progress,,5
+Transportation Services,Boulevards-Grass Cutting,Cancelled,,21
+Transportation Services,Boulevards-Grass Cutting,Completed,,1103
+Transportation Services,Boulevards-Grass Cutting,In Progress,,2
+Transportation Services,Boulevards-Grass Cutting,New,,1
+Transportation Services,Bridge - Damaged Structure,Cancelled,,7
+Transportation Services,Bridge - Damaged Structure,Completed,,108
+Transportation Services,Bridge - Damaged Structure,In Progress,,1
+Transportation Services,Bridge - Damaged Structure,New,,1
+Transportation Services,Bridge - Debris / Litter,Cancelled,,1
+Transportation Services,Bridge - Debris / Litter,Completed,,111
+Transportation Services,Bridge - Graffiti Complaint,Cancelled,,9
+Transportation Services,Bridge - Graffiti Complaint,Completed,,426
+Transportation Services,Bridge - Graffiti Complaint,In Progress,,17
+Transportation Services,Bridge - Graffiti Complaint,New,,2
+Transportation Services,Bridge - Graffiti Complaint,Unknown,,1
+Transportation Services,Bridge - Surface Repair,Cancelled,,2
+Transportation Services,Bridge - Surface Repair,Completed,,31
+Transportation Services,Bridge Falling Debris,Cancelled,,1
+Transportation Services,Bridge Falling Debris,Completed,,27
+Transportation Services,Bridge Falling Debris,In Progress,,2
+Transportation Services,Bus Stops Snow Clearing Required,Cancelled,,6
+Transportation Services,Bus Stops Snow Clearing Required,Completed,,835
+Transportation Services,Bus Stops Snow Clearing Required,In Progress,,2
+Transportation Services,Bus Stops Snow Clearing Required,New,,5
+Transportation Services,Bus Stops Snow Clearing Required,Unknown,,1
+Transportation Services,Bus/Streetcar Signal Issues,Completed,,15
+Transportation Services,Bus/Streetcar Signal Issues,New,,8
+Transportation Services,Bus/Streetcar Signal Issues,Unknown,,1
+Transportation Services,Bylaw Enforcement: Excavation,Cancelled,,7
+Transportation Services,Bylaw Enforcement: Excavation,Completed,,155
+Transportation Services,Bylaw Enforcement: Excavation,New,,38
+Transportation Services,Bylaw Enforcement: Excavation,Unknown,,2
+Transportation Services,CaféTO Encroachment Complaint,Cancelled,,2
+Transportation Services,CaféTO Encroachment Complaint,Completed,,48
+Transportation Services,Catch Basin - Blocked / Flooding,Cancelled,,58
+Transportation Services,Catch Basin - Blocked / Flooding,Completed,,2782
+Transportation Services,Catch Basin - Blocked / Flooding,In Progress,,25
+Transportation Services,Catch Basin - Blocked / Flooding,New,,15
+Transportation Services,Catch Basin - Blocked / Flooding,Unknown,,10
+Transportation Services,Catch Basin - Debris / Litter,Cancelled,,9
+Transportation Services,Catch Basin - Debris / Litter,Completed,,409
+Transportation Services,Catch Basin - Debris / Litter,In Progress,,1
+Transportation Services,Catch Basin - Debris / Litter,New,,2
+Transportation Services,Catch Basin - Debris / Litter,Unknown,,2
+Transportation Services,Catch Basin -Cover Missing / Damaged / Loose,Cancelled,,14
+Transportation Services,Catch Basin -Cover Missing / Damaged / Loose,Completed,,163
+Transportation Services,Catch Basin -Cover Missing / Damaged / Loose,In Progress,,1
+Transportation Services,Catch Basin -Cover Missing / Damaged / Loose,Unknown,,8
+Transportation Services,Catch basin on Expressway damaged,Completed,,2
+Transportation Services,Catch basin on Expressway requires cleaning,Cancelled,,1
+Transportation Services,Catch basin on Expressway requires cleaning,Completed,,8
+Transportation Services,Clean up Debris on Road,Cancelled,,130
+Transportation Services,Clean up Debris on Road,Completed,,6184
+Transportation Services,Clean up Debris on Road,In Progress,,53
+Transportation Services,Clean up Debris on Road,New,,54
+Transportation Services,Clean up Debris on Road,Unknown,,5
+Transportation Services,Clean up Illegal Dumping on Roadways and Bridge Underpass,Cancelled,,32
+Transportation Services,Clean up Illegal Dumping on Roadways and Bridge Underpass,Completed,,663
+Transportation Services,Clean up Illegal Dumping on Roadways and Bridge Underpass,New,,5
+Transportation Services,Commercial Loading Zone,Cancelled,,1
+Transportation Services,Commercial Loading Zone,Completed,,5
+Transportation Services,Commercial Loading Zone,In Progress,,2
+Transportation Services,Complaint - Abandoned Bikes in Rideable Condition,Cancelled,,11
+Transportation Services,Complaint - Abandoned Bikes in Rideable Condition,Completed,,93
+Transportation Services,Complaint - Abandoned Bikes in Rideable Condition,New,,25
+Transportation Services,Complaint - Abandoned Bikes in Rideable Condition,Unknown,,1
+Transportation Services,Complaint - Crossing Guard Conduct,Completed,,384
+Transportation Services,Complaint - Crossing Guard Conduct,Unknown,,1
+Transportation Services,Complaint / Investigation - Idling Enforcement,Cancelled,,2
+Transportation Services,Complaint / Investigation - Idling Enforcement,Closed,,1
+Transportation Services,Complaint / Investigation - Idling Enforcement,Completed,,371
+Transportation Services,Complaint / Investigation - Idling Enforcement,New,,274
+Transportation Services,Complaint / Investigation - Idling Enforcement,Unknown,,6
+Transportation Services,Complaint / Investigation - Leaves,Cancelled,,15
+Transportation Services,Complaint / Investigation - Leaves,Completed,,325
+Transportation Services,Complaint / Investigation - Leaves,New,,28
+Transportation Services,Complaint / Investigation - Leaves,Unknown,,1
+Transportation Services,Contractor Complaint,Cancelled,,18
+Transportation Services,Contractor Complaint,Completed,,2329
+Transportation Services,Contractor Complaint,In Progress,,32
+Transportation Services,Contractor Complaint,New,,37
+Transportation Services,Contractor Complaint,Unknown,,1
+Transportation Services,Corner Parking Prohibition,Cancelled,,3
+Transportation Services,Corner Parking Prohibition,Completed,,28
+Transportation Services,Corner Parking Prohibition,In Progress,,15
+Transportation Services,Culverts - Blocked,Cancelled,,1
+Transportation Services,Culverts - Blocked,Completed,,201
+Transportation Services,Culverts - Blocked,In Progress,,1
+Transportation Services,Culverts - Blocked,New,,2
+Transportation Services,Culverts-Damaged / Maintenance Requested,Cancelled,,2
+Transportation Services,Culverts-Damaged / Maintenance Requested,Completed,,120
+Transportation Services,Culverts-Damaged / Maintenance Requested,New,,1
+Transportation Services,Curb - Adjust Height (Too High/Low),Cancelled,,11
+Transportation Services,Curb - Adjust Height (Too High/Low),Completed,,375
+Transportation Services,Curb - Adjust Height (Too High/Low),In Progress,,5
+Transportation Services,Curb - Adjust Height (Too High/Low),New,,6
+Transportation Services,Curb - Damaged,Cancelled,,8
+Transportation Services,Curb - Damaged,Completed,,621
+Transportation Services,Curb - Damaged,In Progress,,9
+Transportation Services,Curb - Damaged,New,,8
+Transportation Services,Damaged Bike Lane Barrier,Cancelled,,9
+Transportation Services,Damaged Bike Lane Barrier,Completed,,306
+Transportation Services,Damaged Bike Lane Barrier,In Progress,,3
+Transportation Services,Damaged Bike Lane Barrier,New,,1
+Transportation Services,Damaged Catch Basin on the Road,Cancelled,,18
+Transportation Services,Damaged Catch Basin on the Road,Completed,,428
+Transportation Services,Damaged Catch Basin on the Road,In Progress,,1
+Transportation Services,Damaged Catch Basin on the Road,New,,2
+Transportation Services,Damaged Catch Basin on the Roadside,Cancelled,,10
+Transportation Services,Damaged Catch Basin on the Roadside,Completed,,238
+Transportation Services,Damaged Catch Basin on the Roadside,Unknown,,1
+Transportation Services,Damaged Concrete Sidewalk,Cancelled,,39
+Transportation Services,Damaged Concrete Sidewalk,Completed,,2806
+Transportation Services,Damaged Concrete Sidewalk,In Progress,,114
+Transportation Services,Damaged Concrete Sidewalk,New,,30
+Transportation Services,Damaged Concrete Sidewalk,Unknown,,1
+Transportation Services,Dead Animal On Expressway,Cancelled,,34
+Transportation Services,Dead Animal On Expressway,Completed,,215
+Transportation Services,Disabled Loading Zone,Cancelled,,1
+Transportation Services,Disabled Loading Zone,Completed,,16
+Transportation Services,Disabled Loading Zone,In Progress,,1
+Transportation Services,Disabled Persons' Parking Space,Cancelled,,8
+Transportation Services,Disabled Persons' Parking Space,Completed,,264
+Transportation Services,Disabled Persons' Parking Space,In Progress,,61
+Transportation Services,Disabled Persons' Parking Space,New,,2
+Transportation Services,Ditch Maintenance Request,Cancelled,,3
+Transportation Services,Ditch Maintenance Request,Completed,,199
+Transportation Services,Ditch Maintenance Request,In Progress,,3
+Transportation Services,Driveway - Damaged / Ponding,Cancelled,,23
+Transportation Services,Driveway - Damaged / Ponding,Completed,,957
+Transportation Services,Driveway - Damaged / Ponding,In Progress,,19
+Transportation Services,Driveway - Damaged / Ponding,New,,3
+Transportation Services,Driveway Blocked By Plowed Snowbank,Cancelled,,155
+Transportation Services,Driveway Blocked By Plowed Snowbank,Completed,,5642
+Transportation Services,Driveway Blocked By Plowed Snowbank,In Progress,,14
+Transportation Services,Driveway Blocked By Plowed Snowbank,New,,2
+Transportation Services,Driveway Blocked By Plowed Snowbank,Unknown,,3
+Transportation Services,Expressway Fence - Damaged,Completed,,13
+Transportation Services,Expressway Guide Rail Damaged,Cancelled,,1
+Transportation Services,Expressway Guide Rail Damaged,Completed,,23
+Transportation Services,Expressway Requires Cleaning,Cancelled,,57
+Transportation Services,Expressway Requires Cleaning,Completed,,428
+Transportation Services,Expressway Requires Cleaning,New,,3
+Transportation Services,Fence - Damaged,Cancelled,,2
+Transportation Services,Fence - Damaged,Completed,,170
+Transportation Services,Fence - Damaged,In Progress,,4
+Transportation Services,Fence - Damaged,New,,1
+Transportation Services,Fence - Damaged,Unknown,,1
+Transportation Services,Flashing Beacon Maintenance,Cancelled,,4
+Transportation Services,Flashing Beacon Maintenance,Closed,,11
+Transportation Services,Flashing Beacon Maintenance,Completed,,31
+Transportation Services,Flashing Beacon Maintenance,In Progress,,3
+Transportation Services,Flashing Beacon Maintenance,Unknown,,1
+Transportation Services,Free-floating Car Share - Parking Complaint - Communauto Flex,Unknown,,29
+Transportation Services,General Parking Regulations,Cancelled,,4
+Transportation Services,General Parking Regulations,Completed,,213
+Transportation Services,General Parking Regulations,In Progress,,51
+Transportation Services,General Parking Regulations,New,,6
+Transportation Services,Guardrail - Damaged,Cancelled,,4
+Transportation Services,Guardrail - Damaged,Completed,,125
+Transportation Services,Guardrail - Damaged,In Progress,,7
+Transportation Services,Guardrail - Damaged,New,,2
+Transportation Services,Heavy Trucks,Cancelled,,2
+Transportation Services,Heavy Trucks,Completed,,34
+Transportation Services,Heavy Trucks,In Progress,,7
+Transportation Services,Icy Bridge Needs Salting,Completed,,87
+Transportation Services,Icy Bus Stop Needs Salting,Completed,,158
+Transportation Services,Icy Bus Stop Needs Salting,In Progress,,2
+Transportation Services,Icy Bus Stop Needs Salting,New,,1
+Transportation Services,Icy Sidewalk Needs Salting,Cancelled,,30
+Transportation Services,Icy Sidewalk Needs Salting,Completed,,2792
+Transportation Services,Icy Sidewalk Needs Salting,In Progress,,9
+Transportation Services,Icy Sidewalk Needs Salting,New,,3
+Transportation Services,Icy Sidewalk Needs Salting,Unknown,,1
+Transportation Services,Illegal Dumping on Road,Cancelled,,29
+Transportation Services,Illegal Dumping on Road,Completed,,435
+Transportation Services,Illegal Dumping on Road,In Progress,,2
+Transportation Services,Illegal Dumping on Road,New,,4
+Transportation Services,Illegal Dumping on Road,Unknown,,2
+Transportation Services,Illegal Off-Street Parking,Cancelled,,47
+Transportation Services,Illegal Off-Street Parking,Completed,,1425
+Transportation Services,Illegal Off-Street Parking,New,,155
+Transportation Services,Illegal Off-Street Parking,Unknown,,8
+Transportation Services,Illegal On-Street Parking,Cancelled,,13
+Transportation Services,Illegal On-Street Parking,Completed,,213
+Transportation Services,Illegal On-Street Parking,New,,375
+Transportation Services,Illegal On-Street Parking,Unknown,,2
+Transportation Services,Illegal Snow Dumping & Failure to Clear Snow or Ice on Public Sidewalk,Cancelled,,34
+Transportation Services,Illegal Snow Dumping & Failure to Clear Snow or Ice on Public Sidewalk,Completed,,1048
+Transportation Services,Illegal Snow Dumping & Failure to Clear Snow or Ice on Public Sidewalk,New,,572
+Transportation Services,Illegal Snow Dumping & Failure to Clear Snow or Ice on Public Sidewalk,Unknown,,2
+Transportation Services,Intersection Safety Review,Cancelled,,6
+Transportation Services,Intersection Safety Review,Completed,,352
+Transportation Services,Intersection Safety Review,In Progress,,75
+Transportation Services,Intersection Safety Review,New,,52
+Transportation Services,Intersection Safety Review,Unknown,,6
+Transportation Services,Investigate Guide and Information Signs,In Progress,,1
+Transportation Services,Investigate Mud or Water Discharge on the Street Allowance,Cancelled,,21
+Transportation Services,Investigate Mud or Water Discharge on the Street Allowance,Completed,,512
+Transportation Services,Investigate Mud or Water Discharge on the Street Allowance,In Progress,,1
+Transportation Services,Investigate Mud or Water Discharge on the Street Allowance,New,,137
+Transportation Services,Investigate Pavement Markings,Cancelled,,43
+Transportation Services,Investigate Pavement Markings,Completed,,206
+Transportation Services,Investigate Pavement Markings,In Progress,,43
+Transportation Services,Investigate Pavement Markings,New,,13
+Transportation Services,Investigate Regulatory Signs,Cancelled,,71
+Transportation Services,Investigate Regulatory Signs,Completed,,847
+Transportation Services,Investigate Regulatory Signs,In Progress,,157
+Transportation Services,Investigate Regulatory Signs,New,,37
+Transportation Services,Investigate Regulatory Signs,Unknown,,5
+Transportation Services,Investigate Temporary Condition Markings,Completed,,28
+Transportation Services,Investigate Temporary Condition Markings,New,,11
+Transportation Services,Investigate Temporary Condition Signs,Cancelled,,22
+Transportation Services,Investigate Temporary Condition Signs,Completed,,340
+Transportation Services,Investigate Temporary Condition Signs,In Progress,,4
+Transportation Services,Investigate Temporary Condition Signs,New,,112
+Transportation Services,Investigate Temporary Condition Signs,Unknown,,4
+Transportation Services,Investigate Vehicles Leaving Roadway,Cancelled,,7
+Transportation Services,Investigate Vehicles Leaving Roadway,Completed,,41
+Transportation Services,Investigate Vehicles Leaving Roadway,In Progress,,16
+Transportation Services,Investigate Vehicles Leaving Roadway,New,,5
+Transportation Services,Investigate Vehicles Leaving Roadway,Unknown,,2
+Transportation Services,Investigate Warning Signs,Cancelled,,26
+Transportation Services,Investigate Warning Signs,Completed,,193
+Transportation Services,Investigate Warning Signs,In Progress,,40
+Transportation Services,Investigate Warning Signs,New,,8
+Transportation Services,Investigate Warning Signs,Unknown,,1
+Transportation Services,King Liberty Pedestrian Bridge Elevator Repair,Unknown,,1
+Transportation Services,Lane Designation,Cancelled,,6
+Transportation Services,Lane Designation,Completed,,61
+Transportation Services,Lane Designation,In Progress,,11
+Transportation Services,Lane Designation,New,,7
+Transportation Services,Laneway - Surface Damage,Cancelled,,14
+Transportation Services,Laneway - Surface Damage,Completed,,515
+Transportation Services,Laneway - Surface Damage,In Progress,,7
+Transportation Services,Laneway - Surface Damage,New,,2
+Transportation Services,Laneway - Surface Damage,Unknown,,2
+Transportation Services,Laneway Needs Salting,Cancelled,,11
+Transportation Services,Laneway Needs Salting,Completed,,1170
+Transportation Services,Laneway Needs Salting,In Progress,,14
+Transportation Services,Laneway Needs Salting,New,,10
+Transportation Services,Left/Right Turn Signal Priority Features,Completed,,2
+Transportation Services,Left/Right Turn Signal Priority Features,New,,1
+Transportation Services,Long Grass and Weeds on the Boulevard,Cancelled,,22
+Transportation Services,Long Grass and Weeds on the Boulevard,Completed,,643
+Transportation Services,Long Grass and Weeds on the Boulevard,New,,127
+Transportation Services,Long Grass and Weeds on the Boulevard,Unknown,,3
+Transportation Services,Maintenance Holes -Damage / Repair,Cancelled,,13
+Transportation Services,Maintenance Holes -Damage / Repair,Completed,,735
+Transportation Services,Maintenance Holes -Damage / Repair,In Progress,,7
+Transportation Services,Maintenance Holes -Damage / Repair,New,,9
+Transportation Services,Maintenance Holes -Damage / Repair,Unknown,,12
+Transportation Services,Maintenance Holes Lid Loose/Missing,Cancelled,,98
+Transportation Services,Maintenance Holes Lid Loose/Missing,Completed,,1006
+Transportation Services,Maintenance Holes Lid Loose/Missing,In Progress,,8
+Transportation Services,Maintenance Holes Lid Loose/Missing,New,,1
+Transportation Services,Maintenance Holes Lid Loose/Missing,Unknown,,9
+Transportation Services,Minor Road Damage,Completed,,9
+Transportation Services,Missing / Damaged Street or Traffic Signs,Cancelled,,81
+Transportation Services,Missing / Damaged Street or Traffic Signs,Closed,,4
+Transportation Services,Missing / Damaged Street or Traffic Signs,Completed,,4254
+Transportation Services,Missing / Damaged Street or Traffic Signs,In Progress,,1249
+Transportation Services,Missing / Damaged Street or Traffic Signs,New,,139
+Transportation Services,Missing / Damaged Street or Traffic Signs,Unknown,,29
+Transportation Services,Missing/Damaged Flexible Bollards,Cancelled,,14
+Transportation Services,Missing/Damaged Flexible Bollards,Completed,,183
+Transportation Services,Missing/Damaged Flexible Bollards,In Progress,,1
+Transportation Services,Missing/Damaged Flexible Bollards,Unknown,,1
+Transportation Services,Missing/Damaged School Flashing Beacons,Completed,,28
+Transportation Services,Missing/Damaged School Flashing Beacons,In Progress,,2
+Transportation Services,Missing/Damaged School Flashing Beacons,New,,1
+Transportation Services,Missing/Damaged Watch Your Speed Boards,Cancelled,,1
+Transportation Services,Missing/Damaged Watch Your Speed Boards,Completed,,65
+Transportation Services,Missing/Damaged Watch Your Speed Boards,In Progress,,4
+Transportation Services,Missing/Damaged Watch Your Speed Boards,New,,40
+Transportation Services,Missing/Faded Pavement Markings,Cancelled,,15
+Transportation Services,Missing/Faded Pavement Markings,Completed,,310
+Transportation Services,Missing/Faded Pavement Markings,In Progress,,192
+Transportation Services,Missing/Faded Pavement Markings,New,,274
+Transportation Services,Missing/Faded Pavement Markings,Unknown,,4
+Transportation Services,Mode of Control of TCS,Completed,,1
+Transportation Services,Motor Coach Parking,Completed,,1
+Transportation Services,Motor Coach Parking,In Progress,,1
+Transportation Services,New Pedestrian Crossover,Cancelled,,3
+Transportation Services,New Pedestrian Crossover,Completed,,96
+Transportation Services,New Pedestrian Crossover,In Progress,,87
+Transportation Services,New Pedestrian Crossover,New,,10
+Transportation Services,New Pedestrian Crossover,Unknown,,4
+Transportation Services,New Traffic Control Signal Request,Cancelled,,20
+Transportation Services,New Traffic Control Signal Request,Completed,,114
+Transportation Services,New Traffic Control Signal Request,In Progress,,48
+Transportation Services,New Traffic Control Signal Request,New,,28
+Transportation Services,One-way Streets,Cancelled,,1
+Transportation Services,One-way Streets,Completed,,24
+Transportation Services,One-way Streets,In Progress,,4
+Transportation Services,One-way Streets,Unknown,,1
+Transportation Services,Outcome of Service - Complaint - Road Operations,Cancelled,,40
+Transportation Services,Outcome of Service - Complaint - Road Operations,Completed,,2574
+Transportation Services,Outcome of Service - Complaint - Road Operations,In Progress,,48
+Transportation Services,Outcome of Service - Complaint - Road Operations,New,,27
+Transportation Services,Outcome of Service - Complaint - Road Operations,Unknown,,8
+Transportation Services,Parking in a Public Lane,Completed,,26
+Transportation Services,Parking in a Public Lane,Unknown,,1
+Transportation Services,Pedestrian Crossing Protection,Cancelled,,19
+Transportation Services,Pedestrian Crossing Protection,Completed,,91
+Transportation Services,Pedestrian Crossing Protection,In Progress,,35
+Transportation Services,Pedestrian Crossing Protection,New,,16
+Transportation Services,Pedestrian Crossing Protection,Unknown,,3
+Transportation Services,Pedestrian Crossover (PXO) Maintenance,Cancelled,,33
+Transportation Services,Pedestrian Crossover (PXO) Maintenance,Closed,,191
+Transportation Services,Pedestrian Crossover (PXO) Maintenance,Completed,,241
+Transportation Services,Pedestrian Crossover (PXO) Maintenance,In Progress,,7
+Transportation Services,Pedestrian Crossover (PXO) Maintenance,New,,2
+Transportation Services,Pedestrian Crossover (PXO) Maintenance,Unknown,,7
+Transportation Services,Pedestrian Crossover Operation,Cancelled,,8
+Transportation Services,Pedestrian Crossover Operation,Completed,,49
+Transportation Services,Pedestrian Crossover Operation,In Progress,,13
+Transportation Services,Pedestrian Crossover Operation,New,,6
+Transportation Services,Pedestrian Issues / Timing / Delays,Completed,,5
+Transportation Services,Pedestrian Refuge Island,Completed,,2
+Transportation Services,Pedestrian Refuge Island,In Progress,,1
+Transportation Services,Pedestrian Signal Issue,Cancelled,,19
+Transportation Services,Pedestrian Signal Issue,Completed,,193
+Transportation Services,Pedestrian Signal Issue,New,,109
+Transportation Services,Pedestrian Signal Issue,Unknown,,5
+Transportation Services,Pothole on Expressway,Cancelled,,46
+Transportation Services,Pothole on Expressway,Completed,,248
+Transportation Services,Pothole on Expressway,In Progress,,1
+Transportation Services,Process and Procedures - Complaint - Road Operations,Cancelled,,16
+Transportation Services,Process and Procedures - Complaint - Road Operations,Completed,,861
+Transportation Services,Process and Procedures - Complaint - Road Operations,In Progress,,16
+Transportation Services,Process and Procedures - Complaint - Road Operations,New,,13
+Transportation Services,Process and Procedures - Complaint - Road Operations,Unknown,,1
+Transportation Services,Report an Encroachment on City Property,Cancelled,,101
+Transportation Services,Report an Encroachment on City Property,Closed,,2
+Transportation Services,Report an Encroachment on City Property,Completed,,3445
+Transportation Services,Report an Encroachment on City Property,In Progress,,15
+Transportation Services,Report an Encroachment on City Property,New,,1224
+Transportation Services,Report an Encroachment on City Property,Unknown,,15
+Transportation Services,Request for Special Parking Consideration,Cancelled,,2
+Transportation Services,Request for Special Parking Consideration,Completed,,27
+Transportation Services,Request for Special Parking Consideration,In Progress,,5
+Transportation Services,Request for Special Parking Consideration,New,,17
+Transportation Services,Reserved Lane,Cancelled,,7
+Transportation Services,Reserved Lane,Completed,,52
+Transportation Services,Reserved Lane,In Progress,,2
+Transportation Services,Reserved Lane,New,,10
+Transportation Services,Reserved Lane,Unknown,,1
+Transportation Services,Retaining Wall - Damage / Repair,Cancelled,,7
+Transportation Services,Retaining Wall - Damage / Repair,Completed,,88
+Transportation Services,Retaining Wall - Damage / Repair,In Progress,,3
+Transportation Services,Retaining Wall - Damage / Repair,New,,1
+Transportation Services,Road - Graffiti Complaint,Cancelled,,13
+Transportation Services,Road - Graffiti Complaint,Completed,,557
+Transportation Services,Road - Graffiti Complaint,In Progress,,13
+Transportation Services,Road - Graffiti Complaint,New,,2
+Transportation Services,Road - Graffiti Complaint,Unknown,,1
+Transportation Services,Road - Gravel Roads/Construction,Cancelled,,4
+Transportation Services,Road - Gravel Roads/Construction,Completed,,93
+Transportation Services,Road - Gravel Roads/Construction,In Progress,,2
+Transportation Services,Road - Sinking,Cancelled,,35
+Transportation Services,Road - Sinking,Completed,,2559
+Transportation Services,Road - Sinking,In Progress,,20
+Transportation Services,Road - Sinking,New,,8
+Transportation Services,Road - Sinking,Unknown,,19
+Transportation Services,Road Design,Cancelled,,9
+Transportation Services,Road Design,Completed,,86
+Transportation Services,Road Design,In Progress,,14
+Transportation Services,Road Design,New,,8
+Transportation Services,Road Design,Unknown,,1
+Transportation Services,Road Plow Damage,Cancelled,,25
+Transportation Services,Road Plow Damage,Completed,,209
+Transportation Services,Road Plow Damage,In Progress,,12
+Transportation Services,Road Plow Damage,New,,3
+Transportation Services,Road Plowing Request,Cancelled,,59
+Transportation Services,Road Plowing Request,Completed,,6351
+Transportation Services,Road Plowing Request,In Progress,,20
+Transportation Services,Road Plowing Request,New,,4
+Transportation Services,Road Plowing Request,Unknown,,1
+Transportation Services,Road Pothole / Road Damage,Cancelled,,367
+Transportation Services,Road Pothole / Road Damage,Completed,,10787
+Transportation Services,Road Pothole / Road Damage,In Progress,,127
+Transportation Services,Road Pothole / Road Damage,New,,14
+Transportation Services,Road Pothole / Road Damage,Unknown,,9
+Transportation Services,Road Salting Request,Cancelled,,48
+Transportation Services,Road Salting Request,Completed,,1962
+Transportation Services,Road Salting Request,In Progress,,12
+Transportation Services,Road Water Ponding,Cancelled,,6
+Transportation Services,Road Water Ponding,Completed,,410
+Transportation Services,Road Water Ponding,In Progress,,12
+Transportation Services,Road Water Ponding,New,,7
+Transportation Services,Road Water Ponding,Unknown,,1
+Transportation Services,Road damaged on Expressway,Cancelled,,9
+Transportation Services,Road damaged on Expressway,Completed,,74
+Transportation Services,Roadside Utility Cut - Settlement,Cancelled,,6
+Transportation Services,Roadside Utility Cut - Settlement,Completed,,176
+Transportation Services,Roadside Utility Cut - Settlement,In Progress,,4
+Transportation Services,Roadside Utility Cut - Settlement,Unknown,,1
+Transportation Services,Roadway Utility Cut - Settlement,Cancelled,,9
+Transportation Services,Roadway Utility Cut - Settlement,Completed,,603
+Transportation Services,Roadway Utility Cut - Settlement,In Progress,,4
+Transportation Services,Roadway Utility Cut - Settlement,New,,3
+Transportation Services,Roadway Utility Cut - Settlement,Unknown,,1
+Transportation Services,School Bus Loading Zone,Completed,,3
+Transportation Services,School Crossing Guard - No Show,Cancelled,,1
+Transportation Services,School Crossing Guard - No Show,Completed,,43
+Transportation Services,School Crossing Guard Shift Time Change Request,Completed,,6
+Transportation Services,School Safety Programs,Completed,,10
+Transportation Services,School Safety Programs,In Progress,,1
+Transportation Services,School Zone Safety Review,Cancelled,,1
+Transportation Services,School Zone Safety Review,Completed,,46
+Transportation Services,School Zone Safety Review,In Progress,,13
+Transportation Services,School Zone Safety Review,New,,2
+Transportation Services,School Zone Safety Review,Unknown,,1
+Transportation Services,School Zone Snow Clearing,Cancelled,,2
+Transportation Services,School Zone Snow Clearing,Completed,,745
+Transportation Services,School-Related Warning Signs,Completed,,22
+Transportation Services,School-Related Warning Signs,New,,3
+Transportation Services,Shoulder - Maintenance,Completed,,57
+Transportation Services,Shoulder - Maintenance,In Progress,,1
+Transportation Services,Shoulder - Maintenance,New,,1
+Transportation Services,Sidewalk - Accessible Ramps & Tactile Pavers,Completed,,130
+Transportation Services,Sidewalk - Accessible Ramps & Tactile Pavers,In Progress,,8
+Transportation Services,Sidewalk - Accessible Ramps & Tactile Pavers,New,,1
+Transportation Services,Sidewalk - Cleaning,Cancelled,,46
+Transportation Services,Sidewalk - Cleaning,Completed,,2662
+Transportation Services,Sidewalk - Cleaning,In Progress,,105
+Transportation Services,Sidewalk - Cleaning,New,,92
+Transportation Services,Sidewalk - Cleaning,Unknown,,3
+Transportation Services,Sidewalk - Damaged /Brick/Interlock,Cancelled,,8
+Transportation Services,Sidewalk - Damaged /Brick/Interlock,Completed,,378
+Transportation Services,Sidewalk - Damaged /Brick/Interlock,In Progress,,15
+Transportation Services,Sidewalk - Damaged /Brick/Interlock,New,,13
+Transportation Services,Sidewalk - Graffiti Complaint,Cancelled,,16
+Transportation Services,Sidewalk - Graffiti Complaint,Completed,,564
+Transportation Services,Sidewalk - Graffiti Complaint,In Progress,,11
+Transportation Services,Sidewalk - Graffiti Complaint,New,,10
+Transportation Services,Sidewalk - Graffiti Complaint,Unknown,,1
+Transportation Services,Sidewalk Snow Clearing Required,Cancelled,,79
+Transportation Services,Sidewalk Snow Clearing Required,Completed,,10110
+Transportation Services,Sidewalk Snow Clearing Required,In Progress,,20
+Transportation Services,Sidewalk Snow Clearing Required,New,,30
+Transportation Services,Sidewalk Snow Clearing Required,Unknown,,2
+Transportation Services,Sidewalk-Water Ponding,Cancelled,,2
+Transportation Services,Sidewalk-Water Ponding,Completed,,75
+Transportation Services,Sidewalk-Water Ponding,In Progress,,3
+Transportation Services,Sidewalk-Water Ponding,New,,3
+Transportation Services,Sight Line Obstruction,Cancelled,,51
+Transportation Services,Sight Line Obstruction,Closed,,2
+Transportation Services,Sight Line Obstruction,Completed,,327
+Transportation Services,Sight Line Obstruction,In Progress,,53
+Transportation Services,Sight Line Obstruction,New,,18
+Transportation Services,Sight Line Obstruction,Unknown,,4
+Transportation Services,Sign Maintenance,Cancelled,,2
+Transportation Services,Sign Maintenance,Closed,,4
+Transportation Services,Sign Maintenance,Completed,,18
+Transportation Services,Sign Maintenance,In Progress,,5
+Transportation Services,Snow Removal - Sightline Problem,Cancelled,,5
+Transportation Services,Snow Removal - Sightline Problem,Completed,,448
+Transportation Services,Snow at Intersections - Impeded Mobility,Cancelled,,7
+Transportation Services,Snow at Intersections - Impeded Mobility,Completed,,1373
+Transportation Services,Snow at Intersections - Impeded Mobility,In Progress,,6
+Transportation Services,Snow at Intersections - Impeded Mobility,Unknown,,1
+Transportation Services,Speed Bumps in Laneway,Cancelled,,1
+Transportation Services,Speed Bumps in Laneway,Completed,,13
+Transportation Services,Speed Bumps in Laneway,In Progress,,4
+Transportation Services,Speed Watch Programme,Completed,,2
+Transportation Services,Speeding,Cancelled,,7
+Transportation Services,Speeding,Completed,,88
+Transportation Services,Speeding,In Progress,,13
+Transportation Services,Speeding,New,,4
+Transportation Services,Staff Service - Complaint - Road Operations,Cancelled,,20
+Transportation Services,Staff Service - Complaint - Road Operations,Completed,,1062
+Transportation Services,Staff Service - Complaint - Road Operations,In Progress,,17
+Transportation Services,Staff Service - Complaint - Road Operations,New,,8
+Transportation Services,Staff Service - Compliment - Road Operations,Cancelled,,1
+Transportation Services,Staff Service - Compliment - Road Operations,Completed,,220
+Transportation Services,Staff Service - Compliment - Road Operations,New,,2
+Transportation Services,Street Furniture Request,Unknown,,3373
+Transportation Services,Streetcar Platforms,Cancelled,,2
+Transportation Services,Streetcar Platforms,Completed,,3
+Transportation Services,Streetcar Platforms,In Progress,,1
+Transportation Services,Student Crossing Issues,Completed,,15
+Transportation Services,Student Crossing Issues,In Progress,,1
+Transportation Services,Student Crossing Issues,New,,1
+Transportation Services,Student Pick-up/Drop-off Area,Closed,,1
+Transportation Services,Student Pick-up/Drop-off Area,Completed,,6
+Transportation Services,Student Pick-up/Drop-off Area,In Progress,,2
+Transportation Services,Student Pick-up/Drop-off Area,New,,1
+Transportation Services,Taxicab Stand,Completed,,3
+Transportation Services,Taxicab Stand,In Progress,,2
+Transportation Services,Temporary Signal Timings,Completed,,1
+Transportation Services,Temporary Signal Timings,New,,1
+Transportation Services,Time Limit or Excessive Duration Parking,Cancelled,,3
+Transportation Services,Time Limit or Excessive Duration Parking,Completed,,41
+Transportation Services,Time Limit or Excessive Duration Parking,In Progress,,5
+Transportation Services,Time Limit or Excessive Duration Parking,New,,1
+Transportation Services,Timeliness of Service - Complaint - Road Operations,Cancelled,,9
+Transportation Services,Timeliness of Service - Complaint - Road Operations,Completed,,633
+Transportation Services,Timeliness of Service - Complaint - Road Operations,In Progress,,11
+Transportation Services,Timeliness of Service - Complaint - Road Operations,New,,5
+Transportation Services,Timeliness of Service - Complaint - Road Operations,Unknown,,4
+Transportation Services,Traffic Calming Measures,Cancelled,,6
+Transportation Services,Traffic Calming Measures,Completed,,63
+Transportation Services,Traffic Calming Measures,In Progress,,52
+Transportation Services,Traffic Calming Measures,New,,9
+Transportation Services,Traffic Camera (RESCU) Maintenance,Cancelled,,5
+Transportation Services,Traffic Camera (RESCU) Maintenance,Closed,,1
+Transportation Services,Traffic Camera (RESCU) Maintenance,Completed,,23
+Transportation Services,Traffic Infiltration,Cancelled,,12
+Transportation Services,Traffic Infiltration,Completed,,94
+Transportation Services,Traffic Infiltration,In Progress,,22
+Transportation Services,Traffic Infiltration,New,,7
+Transportation Services,Traffic Infiltration,Unknown,,3
+Transportation Services,Traffic Island - Damaged,Completed,,51
+Transportation Services,Traffic Island - Damaged,In Progress,,2
+Transportation Services,Traffic Island - Damaged,New,,1
+Transportation Services,Traffic Island-Grass Needs Cutting,Cancelled,,3
+Transportation Services,Traffic Island-Grass Needs Cutting,Completed,,183
+Transportation Services,Traffic Island-Grass Needs Cutting,In Progress,,2
+Transportation Services,Traffic Island-Grass Needs Cutting,New,,1
+Transportation Services,Traffic Island-Grass Needs Cutting,Unknown,,1
+Transportation Services,Traffic Signal Equipment - Graffiti Complaint,Cancelled,,65
+Transportation Services,Traffic Signal Equipment - Graffiti Complaint,Completed,,743
+Transportation Services,Traffic Signal Equipment - Graffiti Complaint,In Progress,,7
+Transportation Services,Traffic Signal Equipment - Graffiti Complaint,New,,2
+Transportation Services,Traffic Signal Equipment - Graffiti Complaint,Unknown,,1
+Transportation Services,Traffic Signal Information Requests,Cancelled,,3
+Transportation Services,Traffic Signal Information Requests,Completed,,34
+Transportation Services,Traffic Signal Information Requests,In Progress,,2
+Transportation Services,Traffic Signal Information Requests,New,,32
+Transportation Services,Traffic Signal Repair,Cancelled,,319
+Transportation Services,Traffic Signal Repair,Closed,,2030
+Transportation Services,Traffic Signal Repair,Completed,,3080
+Transportation Services,Traffic Signal Repair,In Progress,,84
+Transportation Services,Traffic Signal Repair,New,,32
+Transportation Services,Traffic Signal Repair,Unknown,,40
+Transportation Services,Traffic or Street Name Sign - Graffiti Complaint,Cancelled,,3
+Transportation Services,Traffic or Street Name Sign - Graffiti Complaint,Completed,,294
+Transportation Services,Traffic or Street Name Sign - Graffiti Complaint,In Progress,,48
+Transportation Services,Traffic or Street Name Sign - Graffiti Complaint,New,,4
+Transportation Services,Traffic or Street Name Sign - Graffiti Complaint,Unknown,,1
+Transportation Services,Vehicle Traffic Signal Issue,Cancelled,,18
+Transportation Services,Vehicle Traffic Signal Issue,Completed,,380
+Transportation Services,Vehicle Traffic Signal Issue,In Progress,,1
+Transportation Services,Vehicle Traffic Signal Issue,New,,400
+Transportation Services,Vehicle Traffic Signal Issue,Unknown,,33
+Transportation Services,Walkway - Damaged or Uneven,Cancelled,,27
+Transportation Services,Walkway - Damaged or Uneven,Completed,,1429
+Transportation Services,Walkway - Damaged or Uneven,In Progress,,47
+Transportation Services,Walkway - Damaged or Uneven,New,,9
+Transportation Services,Walkway - Damaged or Uneven,Unknown,,2
+Transportation Services,Walkway Snow Clearing/Salting Request,Cancelled,,8
+Transportation Services,Walkway Snow Clearing/Salting Request,Completed,,981
+Transportation Services,Walkway Snow Clearing/Salting Request,In Progress,,3
+Transportation Services,Walkway Snow Clearing/Salting Request,New,,3
+Transportation Services,Walkway-Weeds Need Cutting,Cancelled,,4
+Transportation Services,Walkway-Weeds Need Cutting,Completed,,289
+Transportation Services,West Nile Virus - Standing Water / Roadway,Cancelled,,3
+Transportation Services,West Nile Virus - Standing Water / Roadway,Completed,,44
+Transportation Services,West Nile Virus - Standing Water / Roadway,New,,1
+Transportation Services,West Nile Virus - Standing Water / Roadway,Unknown,,1
+Transportation Services,West Nile Virus-Standing Water / Roadside,Cancelled,,3
+Transportation Services,West Nile Virus-Standing Water / Roadside,Completed,,123
+Transportation Services,West Nile Virus-Standing Water / Roadside,In Progress,,1
+Transportation Services,West Nile Virus-Standing Water / Roadside,New,,3

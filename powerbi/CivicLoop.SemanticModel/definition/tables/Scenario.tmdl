@@ -1,0 +1,29 @@
+/// The demonstration scenarios
+table Scenario
+	lineageTag: 5592a33a-d420-5117-8a83-ddaa9f182747
+
+	column 'Scenario key'
+		dataType: string
+		isHidden
+		lineageTag: 56ce1547-617d-51eb-9cf0-233d0792f1b8
+		summarizeBy: none
+		sourceColumn: Scenario key
+
+	column Scenario
+		dataType: string
+		lineageTag: d50f03bf-80c4-5e5d-aee8-c0be97f8999a
+		summarizeBy: none
+		sourceColumn: Scenario
+		sortByColumn: 'Sort order'
+
+	column 'Sort order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6c414c13-bfc7-5e22-af6e-5cb86de11e73
+		summarizeBy: none
+		sourceColumn: Sort order
+
+	partition Scenario = m
+		mode: import
+		source = Load("dim_scenario", {{"scenario_key", type text, "Scenario key"}, {"scenario", type text, "Scenario"}, {"sort_order", Int64.Type, "Sort order"}})

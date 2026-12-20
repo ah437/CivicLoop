@@ -1,0 +1,20 @@
+/// Salesforce or ServiceNow
+table 'System'
+	lineageTag: 341832ef-e926-5929-806f-f357dc225af9
+
+	column 'System key'
+		dataType: string
+		isHidden
+		lineageTag: b44b066d-500c-5773-a9ca-8bd5ba1cd832
+		summarizeBy: none
+		sourceColumn: System key
+
+	column 'System'
+		dataType: string
+		lineageTag: b861d496-82f0-53a4-b600-aadcf97e0386
+		summarizeBy: none
+		sourceColumn: System
+
+	partition 'System' = m
+		mode: import
+		source = Load("dim_system", {{"system_key", type text, "System key"}, {"system", type text, "System"}})

@@ -1,0 +1,63 @@
+/// One row for each try at sending a message
+table Attempt
+	lineageTag: 8f3a4b00-7bf4-59ff-a019-138291602511
+
+	column 'Attempt id'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b2b9a5bc-9b09-5097-966d-dcff8e15238d
+		summarizeBy: none
+		sourceColumn: Attempt id
+
+	column 'System key'
+		dataType: string
+		isHidden
+		lineageTag: 8c2213f3-ffec-5adf-a400-fbcdbb567bb9
+		summarizeBy: none
+		sourceColumn: System key
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 723de6ee-e926-55ec-aec8-e0034fcde99b
+		summarizeBy: none
+		sourceColumn: Date
+
+	column 'Attempt no'
+		dataType: int64
+		formatString: 0
+		lineageTag: c836e7ca-d180-5e87-aca5-69581d445f18
+		summarizeBy: none
+		sourceColumn: Attempt no
+
+	column Result
+		dataType: string
+		lineageTag: 83d14a9f-c5bd-5b7b-9035-f002643945ed
+		summarizeBy: none
+		sourceColumn: Result
+
+	column 'Error kind'
+		dataType: string
+		lineageTag: 5e574296-9755-5caa-9124-d3f21b3ccb57
+		summarizeBy: none
+		sourceColumn: Error kind
+
+	column 'HTTP status'
+		dataType: int64
+		formatString: 0
+		lineageTag: f9f0bdbc-ceed-5683-90c9-76031110db84
+		summarizeBy: none
+		sourceColumn: HTTP status
+
+	column 'Duration ms'
+		dataType: int64
+		formatString: 0
+		lineageTag: 94ff38f2-c9eb-5ec2-a09f-000843d489c9
+		summarizeBy: none
+		sourceColumn: Duration ms
+
+	partition Attempt = m
+		mode: import
+		source = Load("fact_attempt", {{"attempt_id", Int64.Type, "Attempt id"}, {"system_key", type text, "System key"}, {"date", type date, "Date"}, {"attempt_no", Int64.Type, "Attempt no"}, {"result", type text, "Result"}, {"error_kind", type text, "Error kind"}, {"http_status", Int64.Type, "HTTP status"}, {"duration_ms", Int64.Type, "Duration ms"}})

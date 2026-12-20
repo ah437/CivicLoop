@@ -1,0 +1,29 @@
+/// Daily counts from the website. No visitor is identified
+table 'Page count'
+	lineageTag: c65d7ad0-fd94-5931-a8fc-c0967cb29772
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 6e03a233-0704-5cfa-aacf-28331bc3644c
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Event
+		dataType: string
+		lineageTag: ab666000-76c0-5127-8228-76a25f567fe3
+		summarizeBy: none
+		sourceColumn: Event
+
+	column N
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b01b0986-afdc-55a4-9a66-4b18b7a0f85d
+		summarizeBy: none
+		sourceColumn: N
+
+	partition 'Page count' = m
+		mode: import
+		source = Load("fact_page_count", {{"date", type date, "Date"}, {"event", type text, "Event"}, {"n", Int64.Type, "N"}})

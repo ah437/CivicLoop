@@ -1,0 +1,85 @@
+/// One row for each simulated request
+table Request
+	lineageTag: 6dac55d5-f0d3-57ac-b427-a4c9bb4f6369
+
+	column Reference
+		dataType: string
+		lineageTag: 19ed9f04-92f3-5ea3-9a03-543ea54e45b5
+		summarizeBy: none
+		sourceColumn: Reference
+
+	column 'Trace id'
+		dataType: string
+		lineageTag: e3b3e92f-7b42-5a01-8d33-b297a5f0d955
+		summarizeBy: none
+		sourceColumn: Trace id
+
+	column 'Request type'
+		dataType: string
+		lineageTag: 6792b242-4b16-5749-92e9-c345eb12da91
+		summarizeBy: none
+		sourceColumn: Request type
+
+	column Division
+		dataType: string
+		lineageTag: 4cda97f8-0895-5139-92d8-2c04d422ce9c
+		summarizeBy: none
+		sourceColumn: Division
+
+	column Status
+		dataType: string
+		lineageTag: c22c103a-9a8f-5f3b-8322-849c378b0944
+		summarizeBy: none
+		sourceColumn: Status
+
+	column Outcome
+		dataType: string
+		lineageTag: b83abf94-c089-558f-a7e8-9a0f097a4447
+		summarizeBy: none
+		sourceColumn: Outcome
+
+	column 'Created at'
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn:ss
+		lineageTag: 8e95f287-d4bf-54da-adcb-c5532dd242b5
+		summarizeBy: none
+		sourceColumn: Created at
+
+	column Handovers
+		dataType: int64
+		formatString: 0
+		lineageTag: 9d69c60f-1ad0-5ed1-9a3e-ebab63d56f82
+		summarizeBy: none
+		sourceColumn: Handovers
+
+	column 'Is linked'
+		dataType: int64
+		formatString: 0
+		lineageTag: 207a460b-8711-5748-9d6d-5f9f4ab42c73
+		summarizeBy: none
+		sourceColumn: Is linked
+
+	column 'Needs review'
+		dataType: int64
+		formatString: 0
+		lineageTag: a7bf42ed-b290-5bdb-96d1-7423a5dc3b06
+		summarizeBy: none
+		sourceColumn: Needs review
+
+	column 'Refused updates'
+		dataType: int64
+		formatString: 0
+		lineageTag: f5aed2ed-d0a8-543c-b8a8-a05e00a103a5
+		summarizeBy: none
+		sourceColumn: Refused updates
+
+	column 'Late updates'
+		dataType: int64
+		formatString: 0
+		lineageTag: cfc301d0-f2f5-5f42-9991-072cacd2c16e
+		summarizeBy: none
+		sourceColumn: Late updates
+
+	partition Request = m
+		mode: import
+		source = Load("fact_request", {{"reference", type text, "Reference"}, {"trace_id", type text, "Trace id"}, {"request_type", type text, "Request type"}, {"division", type text, "Division"}, {"status", type text, "Status"}, {"outcome", type text, "Outcome"}, {"created_at", type datetime, "Created at"}, {"handovers", Int64.Type, "Handovers"}, {"is_linked", Int64.Type, "Is linked"}, {"needs_review", Int64.Type, "Needs review"}, {"refused_updates", Int64.Type, "Refused updates"}, {"late_updates", Int64.Type, "Late updates"}})

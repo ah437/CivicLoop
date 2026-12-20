@@ -1,0 +1,25 @@
+# Downloads Toronto's current 311 file and counts it. Run by hand. Changes nothing in the repository.
+name: City data
+on:
+  workflow_dispatch:
+    inputs: { year: { description: "Year of the file", default: "2025", required: true } }
+permissions: { contents: read }
+
+jobs:
+  count:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env: { YEAR: "${{ inputs.year }}" }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.13" }
+      - run: pip install .
+      - run: |
+          mkdir -p work
+          python -m civicloop.opendata.toronto_snapshot --years "$YEAR" --out work
+          for file in work/*.zip; do python -m civicloop.opendata.toronto_clean "$file" work/clean.csv; done
+          python -m civicloop.opendata.load toronto work/clean.csv > "work/toronto_$YEAR.csv"
+          sha256sum "work/toronto_$YEAR.csv" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with: { name: "toronto-counts", path: "work/toronto_*.csv" }

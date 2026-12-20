@@ -1,0 +1,29 @@
+{
+  "name": "CivicLoop",
+  "dataColors": [
+    "#3F56B0",
+    "#C77800",
+    "#1F8A5B",
+    "#B81F2D"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1D2758",
+  "tableAccent": "#1D2758",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#1D2758"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#1D2758"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#1D2758"
+    }
+  }
+}

@@ -1,0 +1,1564 @@
+reference,step_no,at,source,step,result,detail
+CL-2026-001081,1,2026-12-16T17:00:46,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001081,2,2026-12-16T17:00:46,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001081,3,2026-12-16T17:00:46,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001081,4,2026-12-16T17:00:46,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001081,5,2026-12-16T17:00:46,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001081,6,2026-12-16T17:00:47,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001081,7,2026-12-16T17:00:48,WORK,order.started,Applied,The team started work
+CL-2026-001081,8,2026-12-16T17:00:49,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001081,9,2026-12-16T17:00:50,WORK,order.completed,Applied,The team finished the work
+CL-2026-001081,10,2026-12-16T17:00:50,CIVICLOOP,send to CRM: update_case,Parked,"attempt 1, The system refused the data (400): [{""errorCode"":""INVALID_FIELD"",""message"":""No such column 'CivicLoop_Outcome__c' on sobject of type Case""}]"
+CL-2026-001217,1,2026-12-10T17:02:52,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001217,2,2026-12-10T17:02:52,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001217,3,2026-12-10T17:02:52,CIVICLOOP,send to CRM: update_case,Parked,"attempt 1, The system refused the data (400): [{""errorCode"":""INVALID_FIELD"",""message"":""No such column 'CivicLoop_Outcome__c' on sobject of type Case""}]"
+CL-2026-001217,4,2026-12-10T17:02:52,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001217,5,2026-12-10T17:02:53,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001217,6,2026-12-10T17:02:56,WORK,order.started,Applied,The team started work
+CL-2026-001217,7,2026-12-10T17:02:59,WORK,order.completed,Applied,The team finished the work
+CL-2026-001256,1,2026-12-10T17:03:26,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001256,2,2026-12-10T17:03:26,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001256,3,2026-12-10T17:03:26,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001256,4,2026-12-10T17:03:26,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001256,5,2026-12-10T17:03:26,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001256,6,2026-12-10T17:03:27,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001256,7,2026-12-10T17:03:28,WORK,order.started,Applied,The team started work
+CL-2026-001256,8,2026-12-10T17:03:29,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001256,9,2026-12-10T17:03:30,WORK,order.completed,Applied,The team finished the work
+CL-2026-001256,10,2026-12-10T17:03:30,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001257,1,2026-12-16T17:03:27,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001257,2,2026-12-16T17:03:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001257,3,2026-12-16T17:03:27,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001257,4,2026-12-16T17:03:27,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001257,5,2026-12-16T17:03:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001257,6,2026-12-16T17:03:28,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001257,7,2026-12-16T17:03:29,WORK,order.started,Applied,The team started work
+CL-2026-001257,8,2026-12-16T17:03:30,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001257,9,2026-12-16T17:03:31,WORK,order.completed,Applied,The team finished the work
+CL-2026-001257,10,2026-12-16T17:03:31,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001258,1,2026-12-09T17:03:28,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001258,2,2026-12-09T17:03:28,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001258,3,2026-12-09T17:03:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001258,4,2026-12-09T17:03:28,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001258,5,2026-12-09T17:03:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001258,6,2026-12-09T17:03:29,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001258,7,2026-12-09T17:03:30,WORK,order.wrong_division,Applied,"Moved to another team: Water on the road, not a missed collection"
+CL-2026-001258,8,2026-12-09T17:03:31,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001258,9,2026-12-09T17:03:31,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001258,10,2026-12-09T17:03:31,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001258,11,2026-12-09T17:03:32,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001258,12,2026-12-09T17:03:32,WORK,order.started,"Kept, not applied",This work order was replaced when the request moved to another team
+CL-2026-001258,13,2026-12-09T17:03:33,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001258,14,2026-12-09T17:03:33,WORK,order.started,Applied,The team started work
+CL-2026-001258,15,2026-12-09T17:03:33,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001258,16,2026-12-09T17:03:34,WORK,order.completed,Applied,The team finished the work
+CL-2026-001258,17,2026-12-09T17:03:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001259,1,2026-12-19T17:03:29,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001259,2,2026-12-19T17:03:29,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001259,3,2026-12-19T17:03:29,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001259,4,2026-12-19T17:03:29,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001259,5,2026-12-19T17:03:29,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001259,6,2026-12-19T17:03:30,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001259,7,2026-12-19T17:03:32,WORK,order.started,Applied,The team started work
+CL-2026-001259,8,2026-12-19T17:03:32,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001259,9,2026-12-19T17:03:33,WORK,order.completed,Applied,The team finished the work
+CL-2026-001259,10,2026-12-19T17:03:33,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001260,1,2026-12-20T17:03:30,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001260,2,2026-12-20T17:03:30,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001260,3,2026-12-20T17:03:30,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001260,4,2026-12-20T17:03:30,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001260,5,2026-12-20T17:03:30,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001260,6,2026-12-20T17:03:31,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001260,7,2026-12-20T17:03:34,WORK,order.started,Applied,The team started work
+CL-2026-001260,8,2026-12-20T17:03:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001260,9,2026-12-20T17:03:36,WORK,order.completed,Applied,The team finished the work
+CL-2026-001260,10,2026-12-20T17:03:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001261,1,2026-12-16T17:03:31,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001261,2,2026-12-16T17:03:31,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001261,3,2026-12-16T17:03:31,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001261,4,2026-12-16T17:03:31,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001261,5,2026-12-16T17:03:31,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001261,6,2026-12-16T17:03:32,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001261,7,2026-12-16T17:03:33,WORK,order.started,Applied,The team started work
+CL-2026-001261,8,2026-12-16T17:03:33,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001261,9,2026-12-16T17:03:34,WORK,order.completed,Applied,The team finished the work
+CL-2026-001261,10,2026-12-16T17:03:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001262,1,2026-12-14T17:03:32,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001262,2,2026-12-14T17:03:32,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001262,3,2026-12-14T17:03:32,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001262,4,2026-12-14T17:03:32,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001262,5,2026-12-14T17:03:32,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001262,6,2026-12-14T17:03:33,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001262,7,2026-12-14T17:03:34,WORK,order.started,Applied,The team started work
+CL-2026-001262,8,2026-12-14T17:03:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001262,9,2026-12-14T17:03:36,WORK,order.completed,Applied,The team finished the work
+CL-2026-001262,10,2026-12-14T17:03:36,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001263,1,2026-12-18T17:03:33,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001263,2,2026-12-18T17:03:33,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001263,3,2026-12-18T17:03:33,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001263,4,2026-12-18T17:03:33,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001263,5,2026-12-18T17:03:33,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001263,6,2026-12-18T17:03:34,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001263,7,2026-12-18T17:03:35,WORK,order.started,Applied,The team started work
+CL-2026-001263,8,2026-12-18T17:03:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001263,9,2026-12-18T17:03:37,WORK,order.completed,Applied,The team finished the work
+CL-2026-001263,10,2026-12-18T17:03:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001264,1,2026-12-15T17:03:33,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001264,2,2026-12-15T17:03:33,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001260, reported earlier"
+CL-2026-001264,3,2026-12-15T17:03:33,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001264,4,2026-12-15T17:03:36,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001260
+CL-2026-001264,5,2026-12-15T17:03:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001265,1,2026-12-17T17:03:34,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001265,2,2026-12-17T17:03:34,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001265,3,2026-12-17T17:03:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001265,4,2026-12-17T17:03:34,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001265,5,2026-12-17T17:03:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001265,6,2026-12-17T17:03:35,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001265,7,2026-12-17T17:03:38,WORK,order.started,Applied,The team started work
+CL-2026-001265,8,2026-12-17T17:03:38,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001265,9,2026-12-17T17:03:41,WORK,order.completed,Applied,The team finished the work
+CL-2026-001265,10,2026-12-17T17:03:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001266,1,2026-12-15T17:03:35,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001266,2,2026-12-15T17:03:35,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001266,3,2026-12-15T17:03:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001266,4,2026-12-15T17:03:35,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001266,5,2026-12-15T17:03:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001266,6,2026-12-15T17:03:36,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001266,7,2026-12-15T17:03:37,WORK,order.started,Applied,The team started work
+CL-2026-001266,8,2026-12-15T17:03:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001266,9,2026-12-15T17:03:39,WORK,order.completed,Applied,The team finished the work
+CL-2026-001266,10,2026-12-15T17:03:39,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001267,1,2026-12-09T17:03:36,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001267,2,2026-12-09T17:03:36,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001267,3,2026-12-09T17:03:36,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001267,4,2026-12-09T17:03:36,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001267,5,2026-12-09T17:03:36,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001267,6,2026-12-09T17:03:37,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001267,7,2026-12-09T17:03:38,WORK,order.started,Applied,The team started work
+CL-2026-001267,8,2026-12-09T17:03:38,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001267,9,2026-12-09T17:03:40,WORK,order.completed,Applied,The team finished the work
+CL-2026-001267,10,2026-12-09T17:03:40,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001268,1,2026-12-18T17:03:37,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001268,2,2026-12-18T17:03:37,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001265, reported earlier"
+CL-2026-001268,3,2026-12-18T17:03:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001268,4,2026-12-18T17:03:41,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001265
+CL-2026-001268,5,2026-12-18T17:03:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001269,1,2026-12-20T17:03:37,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001269,2,2026-12-20T17:03:37,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001269,3,2026-12-20T17:03:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001269,4,2026-12-20T17:03:37,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001269,5,2026-12-20T17:03:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001269,6,2026-12-20T17:03:38,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001269,7,2026-12-20T17:03:39,WORK,order.started,Applied,The team started work
+CL-2026-001269,8,2026-12-20T17:03:40,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001269,9,2026-12-20T17:03:41,WORK,order.cancelled,Applied,The team closed the request without doing the work
+CL-2026-001269,10,2026-12-20T17:03:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001270,1,2026-12-07T17:03:38,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001270,2,2026-12-07T17:03:38,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001270,3,2026-12-07T17:03:38,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001270,4,2026-12-07T17:03:38,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001270,5,2026-12-07T17:03:38,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001270,6,2026-12-07T17:03:39,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001270,7,2026-12-07T17:03:40,WORK,order.started,Applied,The team started work
+CL-2026-001270,8,2026-12-07T17:03:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001270,9,2026-12-07T17:03:42,WORK,order.completed,Applied,The team finished the work
+CL-2026-001270,10,2026-12-07T17:03:42,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001271,1,2026-12-15T17:03:39,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001271,2,2026-12-15T17:03:39,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001271,3,2026-12-15T17:03:39,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001271,4,2026-12-15T17:03:42,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001271,5,2026-12-15T17:03:45,CIVICLOOP,send to WORK: create_order,Retry,"attempt 3, The system answered 503"
+CL-2026-001271,6,2026-12-15T17:03:53,CIVICLOOP,send to WORK: create_order,Sent,attempt 4
+CL-2026-001271,7,2026-12-15T17:03:53,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001271,8,2026-12-15T17:03:53,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001271,9,2026-12-15T17:03:55,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001271,10,2026-12-15T17:03:56,WORK,order.started,Applied,The team started work
+CL-2026-001271,11,2026-12-15T17:03:56,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001271,12,2026-12-15T17:03:57,WORK,order.completed,Applied,The team finished the work
+CL-2026-001271,13,2026-12-15T17:03:57,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001272,1,2026-12-11T17:03:40,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001272,2,2026-12-11T17:03:40,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 504"
+CL-2026-001272,3,2026-12-11T17:03:40,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001272,4,2026-12-11T17:03:41,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001272,5,2026-12-11T17:03:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001272,6,2026-12-11T17:03:42,CIVICLOOP,send to WORK: create_order,Sent,attempt 2
+CL-2026-001272,7,2026-12-11T17:03:44,WORK,order.started,Applied,The team started work
+CL-2026-001272,8,2026-12-11T17:03:44,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001272,9,2026-12-11T17:03:47,WORK,order.completed,Applied,The team finished the work
+CL-2026-001272,10,2026-12-11T17:03:47,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001273,1,2026-12-09T17:03:41,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001273,2,2026-12-09T17:03:41,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001273,3,2026-12-09T17:03:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001273,4,2026-12-09T17:03:41,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001273,5,2026-12-09T17:03:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001273,6,2026-12-09T17:03:42,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001273,7,2026-12-09T17:03:43,WORK,order.started,Applied,The team started work
+CL-2026-001273,8,2026-12-09T17:03:44,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001273,9,2026-12-09T17:03:45,WORK,order.completed,Applied,The team finished the work
+CL-2026-001273,10,2026-12-09T17:03:45,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001274,1,2026-12-10T17:03:42,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001274,2,2026-12-10T17:03:42,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001274,3,2026-12-10T17:03:42,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001274,4,2026-12-10T17:03:42,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001274,5,2026-12-10T17:03:42,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001274,6,2026-12-10T17:03:43,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001274,7,2026-12-10T17:03:44,WORK,order.started,Applied,The team started work
+CL-2026-001274,8,2026-12-10T17:03:45,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001274,9,2026-12-10T17:03:46,WORK,order.completed,Applied,The team finished the work
+CL-2026-001274,10,2026-12-10T17:03:46,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001275,1,2026-12-20T17:03:43,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001275,2,2026-12-20T17:03:43,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001275,3,2026-12-20T17:03:43,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001275,4,2026-12-20T17:03:43,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001275,5,2026-12-20T17:03:43,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001275,6,2026-12-20T17:03:44,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001275,7,2026-12-20T17:03:45,WORK,order.started,Applied,The team started work
+CL-2026-001275,8,2026-12-20T17:03:46,CIVICLOOP,send to CRM: update_case,Retry,"attempt 1, The system asked us to slow down"
+CL-2026-001275,9,2026-12-20T17:03:47,WORK,order.completed,Applied,The team finished the work
+CL-2026-001275,10,2026-12-20T17:03:48,CIVICLOOP,send to CRM: update_case,Sent,attempt 2
+CL-2026-001275,11,2026-12-20T17:03:48,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001276,1,2026-12-12T17:03:43,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001276,2,2026-12-12T17:03:43,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001272, reported earlier"
+CL-2026-001276,3,2026-12-12T17:03:43,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001276,4,2026-12-12T17:03:47,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001272
+CL-2026-001276,5,2026-12-12T17:03:47,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001277,1,2026-12-10T17:03:44,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001277,2,2026-12-10T17:03:44,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, No reply in time (ReadTimeout)"
+CL-2026-001277,3,2026-12-10T17:03:44,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001277,4,2026-12-10T17:03:51,CIVICLOOP,send to WORK: create_order,Sent,attempt 2
+CL-2026-001277,5,2026-12-10T17:03:51,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001277,6,2026-12-10T17:03:51,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001277,7,2026-12-10T17:03:53,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001277,8,2026-12-10T17:03:54,WORK,order.started,Applied,The team started work
+CL-2026-001277,9,2026-12-10T17:03:54,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001277,10,2026-12-10T17:03:55,WORK,order.cancelled,Applied,The team closed the request without doing the work
+CL-2026-001277,11,2026-12-10T17:03:55,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001278,1,2026-12-09T17:03:45,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001278,2,2026-12-09T17:03:45,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001278,3,2026-12-09T17:03:45,CIVICLOOP,send to CRM: update_case,Retry,"attempt 1, The system asked us to slow down"
+CL-2026-001278,4,2026-12-09T17:03:45,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001278,5,2026-12-09T17:03:46,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001278,6,2026-12-09T17:03:47,CIVICLOOP,send to CRM: update_case,Sent,attempt 2
+CL-2026-001278,7,2026-12-09T17:03:47,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001278,8,2026-12-09T17:03:49,WORK,order.started,Applied,The team started work
+CL-2026-001278,9,2026-12-09T17:03:49,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001278,10,2026-12-09T17:03:52,WORK,order.completed,Applied,The team finished the work
+CL-2026-001278,11,2026-12-09T17:03:52,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001279,1,2026-12-17T17:03:46,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001279,2,2026-12-17T17:03:46,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001279,3,2026-12-17T17:03:46,CIVICLOOP,send to CRM: update_case,Parked,"attempt 1, The system refused the data (400): [{""errorCode"":""INVALID_FIELD"",""message"":""No such column 'CivicLoop_Outcome__c' on sobject of type Case""}]"
+CL-2026-001279,4,2026-12-17T17:03:46,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001279,5,2026-12-17T17:03:47,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001279,6,2026-12-17T17:03:49,WORK,order.started,Applied,The team started work
+CL-2026-001279,7,2026-12-17T17:03:50,WORK,order.completed,Applied,The team finished the work
+CL-2026-001280,1,2026-12-18T17:03:47,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001280,2,2026-12-18T17:03:47,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001280,3,2026-12-18T17:03:47,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001280,4,2026-12-18T17:03:47,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001280,5,2026-12-18T17:03:47,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001280,6,2026-12-18T17:03:48,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001280,7,2026-12-18T17:03:50,WORK,order.started,Applied,The team started work
+CL-2026-001280,8,2026-12-18T17:03:50,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001280,9,2026-12-18T17:03:51,WORK,order.completed,Applied,The team finished the work
+CL-2026-001280,10,2026-12-18T17:03:51,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001281,1,2026-12-12T17:03:48,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001281,2,2026-12-12T17:03:48,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001281,3,2026-12-12T17:03:48,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001281,4,2026-12-12T17:03:50,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001281,5,2026-12-12T17:03:54,CIVICLOOP,send to WORK: create_order,Retry,"attempt 3, The system answered 503"
+CL-2026-001281,6,2026-12-12T17:04:02,CIVICLOOP,send to WORK: create_order,Sent,attempt 4
+CL-2026-001281,7,2026-12-12T17:04:02,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001281,8,2026-12-12T17:04:03,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001281,9,2026-12-12T17:04:04,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001281,10,2026-12-12T17:04:05,WORK,order.started,Applied,The team started work
+CL-2026-001281,11,2026-12-12T17:04:05,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001281,12,2026-12-12T17:04:06,WORK,order.completed,Applied,The team finished the work
+CL-2026-001281,13,2026-12-12T17:04:06,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001282,1,2026-12-18T17:03:48,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001282,2,2026-12-18T17:03:48,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001278, reported earlier"
+CL-2026-001282,3,2026-12-18T17:03:48,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001282,4,2026-12-18T17:03:52,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001278
+CL-2026-001282,5,2026-12-18T17:03:52,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001283,1,2026-12-12T17:03:49,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001283,2,2026-12-12T17:03:49,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001283,3,2026-12-12T17:03:49,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001283,4,2026-12-12T17:03:49,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001283,5,2026-12-12T17:03:49,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001283,6,2026-12-12T17:03:50,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001283,7,2026-12-12T17:03:51,WORK,order.started,Applied,The team started work
+CL-2026-001283,8,2026-12-12T17:03:51,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001283,9,2026-12-12T17:03:52,WORK,order.completed,Applied,The team finished the work
+CL-2026-001283,10,2026-12-12T17:03:53,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001284,1,2026-12-19T17:03:50,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001284,2,2026-12-19T17:03:50,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001284,3,2026-12-19T17:03:50,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001284,4,2026-12-19T17:03:50,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001284,5,2026-12-19T17:03:50,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001284,6,2026-12-19T17:03:51,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001284,7,2026-12-19T17:03:52,WORK,order.started,Applied,The team started work
+CL-2026-001284,8,2026-12-19T17:03:52,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001284,9,2026-12-19T17:03:54,WORK,order.completed,Applied,The team finished the work
+CL-2026-001284,10,2026-12-19T17:03:54,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001285,1,2026-12-19T17:03:51,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001285,2,2026-12-19T17:03:51,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001285,3,2026-12-19T17:03:51,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001285,4,2026-12-19T17:03:51,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001285,5,2026-12-19T17:03:51,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001285,6,2026-12-19T17:03:52,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001285,7,2026-12-19T17:03:55,WORK,order.started,Applied,The team started work
+CL-2026-001285,8,2026-12-19T17:03:55,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001285,9,2026-12-19T17:03:58,WORK,order.completed,Applied,The team finished the work
+CL-2026-001285,10,2026-12-19T17:03:58,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001286,1,2026-12-15T17:03:52,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001286,2,2026-12-15T17:03:52,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001286,3,2026-12-15T17:03:52,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001286,4,2026-12-15T17:03:53,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001286,5,2026-12-15T17:03:58,CIVICLOOP,send to WORK: create_order,Retry,"attempt 3, The system answered 503"
+CL-2026-001286,6,2026-12-15T17:04:07,CIVICLOOP,send to WORK: create_order,Sent,attempt 4
+CL-2026-001286,7,2026-12-15T17:04:07,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001286,8,2026-12-15T17:04:07,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001286,9,2026-12-15T17:04:08,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001286,10,2026-12-15T17:04:09,WORK,order.started,Applied,The team started work
+CL-2026-001286,11,2026-12-15T17:04:09,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001286,12,2026-12-15T17:04:10,WORK,order.completed,Applied,The team finished the work
+CL-2026-001286,13,2026-12-15T17:04:11,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001287,1,2026-12-11T17:03:53,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001287,2,2026-12-11T17:03:53,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, No reply in time (ReadTimeout)"
+CL-2026-001287,3,2026-12-11T17:03:53,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001287,4,2026-12-11T17:04:00,CIVICLOOP,send to WORK: create_order,Sent,attempt 2
+CL-2026-001287,5,2026-12-11T17:04:00,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001287,6,2026-12-11T17:04:00,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001287,7,2026-12-11T17:04:02,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001287,8,2026-12-11T17:04:03,WORK,order.started,Applied,The team started work
+CL-2026-001287,9,2026-12-11T17:04:03,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001287,10,2026-12-11T17:04:04,WORK,order.completed,Applied,The team finished the work
+CL-2026-001287,11,2026-12-11T17:04:04,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001288,1,2026-12-10T17:03:54,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001288,2,2026-12-10T17:03:54,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001285, reported earlier"
+CL-2026-001288,3,2026-12-10T17:03:54,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001288,4,2026-12-10T17:03:58,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001285
+CL-2026-001288,5,2026-12-10T17:03:58,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001289,1,2026-12-18T17:03:54,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001289,2,2026-12-18T17:03:54,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001289,3,2026-12-18T17:03:54,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001289,4,2026-12-18T17:03:54,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001289,5,2026-12-18T17:03:54,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001289,6,2026-12-18T17:03:55,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001289,7,2026-12-18T17:03:56,WORK,order.started,Applied,The team started work
+CL-2026-001289,8,2026-12-18T17:03:56,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001289,9,2026-12-18T17:03:58,WORK,order.completed,Applied,The team finished the work
+CL-2026-001289,10,2026-12-18T17:03:58,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001290,1,2026-12-11T17:03:55,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001290,2,2026-12-11T17:03:55,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001290,3,2026-12-11T17:03:55,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001290,4,2026-12-11T17:03:55,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001290,5,2026-12-11T17:03:55,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001290,6,2026-12-11T17:03:56,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001290,7,2026-12-11T17:03:57,WORK,order.started,Applied,The team started work
+CL-2026-001290,8,2026-12-11T17:03:58,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001290,9,2026-12-11T17:03:59,WORK,order.completed,Applied,The team finished the work
+CL-2026-001290,10,2026-12-11T17:03:59,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001291,1,2026-12-13T17:03:56,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001291,2,2026-12-13T17:03:56,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001291,3,2026-12-13T17:03:56,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001291,4,2026-12-13T17:03:56,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001291,5,2026-12-13T17:03:56,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001291,6,2026-12-13T17:03:57,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001291,7,2026-12-13T17:04:00,WORK,order.started,Applied,The team started work
+CL-2026-001291,8,2026-12-13T17:04:00,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001291,9,2026-12-13T17:04:03,WORK,order.completed,Applied,The team finished the work
+CL-2026-001291,10,2026-12-13T17:04:03,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001292,1,2026-12-09T17:03:57,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001292,2,2026-12-09T17:03:57,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001292,3,2026-12-09T17:03:57,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001292,4,2026-12-09T17:03:57,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001292,5,2026-12-09T17:03:57,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001292,6,2026-12-09T17:03:58,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001292,7,2026-12-09T17:03:59,WORK,order.started,Applied,The team started work
+CL-2026-001292,8,2026-12-09T17:03:59,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001292,9,2026-12-09T17:04:01,WORK,order.completed,Applied,The team finished the work
+CL-2026-001292,10,2026-12-09T17:04:01,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001293,1,2026-12-15T17:03:58,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001293,2,2026-12-15T17:03:58,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001293,3,2026-12-15T17:03:58,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001293,4,2026-12-15T17:03:58,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001293,5,2026-12-15T17:03:58,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001293,6,2026-12-15T17:03:59,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001293,7,2026-12-15T17:04:00,WORK,order.started,Applied,The team started work
+CL-2026-001293,8,2026-12-15T17:04:00,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001293,9,2026-12-15T17:04:01,WORK,order.cancelled,Applied,The team closed the request without doing the work
+CL-2026-001293,10,2026-12-15T17:04:02,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001294,1,2026-12-12T17:03:59,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001294,2,2026-12-12T17:03:59,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001291, reported earlier"
+CL-2026-001294,3,2026-12-12T17:03:59,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001294,4,2026-12-12T17:04:03,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001291
+CL-2026-001294,5,2026-12-12T17:04:03,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001295,1,2026-12-18T17:03:59,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001295,2,2026-12-18T17:03:59,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001295,3,2026-12-18T17:03:59,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001295,4,2026-12-18T17:04:01,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001295,5,2026-12-18T17:04:05,CIVICLOOP,send to WORK: create_order,Retry,"attempt 3, The system answered 503"
+CL-2026-001295,6,2026-12-18T17:04:15,CIVICLOOP,send to WORK: create_order,Sent,attempt 4
+CL-2026-001295,7,2026-12-18T17:04:15,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001295,8,2026-12-18T17:04:15,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001295,9,2026-12-18T17:04:16,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001295,10,2026-12-18T17:04:17,WORK,order.started,Applied,The team started work
+CL-2026-001295,11,2026-12-18T17:04:17,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001295,12,2026-12-18T17:04:18,WORK,order.completed,Applied,The team finished the work
+CL-2026-001295,13,2026-12-18T17:04:19,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001296,1,2026-12-12T17:04:00,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001296,2,2026-12-12T17:04:00,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001296,3,2026-12-12T17:04:00,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001296,4,2026-12-12T17:04:00,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001296,5,2026-12-12T17:04:00,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001296,6,2026-12-12T17:04:01,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001296,7,2026-12-12T17:04:02,WORK,order.started,Applied,The team started work
+CL-2026-001296,8,2026-12-12T17:04:02,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001296,9,2026-12-12T17:04:04,WORK,order.completed,Applied,The team finished the work
+CL-2026-001296,10,2026-12-12T17:04:04,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001297,1,2026-12-18T17:04:01,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001297,2,2026-12-18T17:04:01,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001297,3,2026-12-18T17:04:01,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001297,4,2026-12-18T17:04:01,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001297,5,2026-12-18T17:04:01,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001297,6,2026-12-18T17:04:02,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001297,7,2026-12-18T17:04:03,WORK,order.wrong_division,Applied,"Moved to another team: Water on the road, not a missed collection"
+CL-2026-001297,8,2026-12-18T17:04:04,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001297,9,2026-12-18T17:04:04,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001297,10,2026-12-18T17:04:04,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001297,11,2026-12-18T17:04:05,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001297,12,2026-12-18T17:04:05,WORK,order.started,"Kept, not applied",This work order was replaced when the request moved to another team
+CL-2026-001297,13,2026-12-18T17:04:06,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001297,14,2026-12-18T17:04:06,WORK,order.started,Applied,The team started work
+CL-2026-001297,15,2026-12-18T17:04:06,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001297,16,2026-12-18T17:04:07,WORK,order.completed,Applied,The team finished the work
+CL-2026-001297,17,2026-12-18T17:04:07,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001298,1,2026-12-19T17:04:02,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001298,2,2026-12-19T17:04:02,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001298,3,2026-12-19T17:04:02,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001298,4,2026-12-19T17:04:02,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001298,5,2026-12-19T17:04:02,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001298,6,2026-12-19T17:04:03,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001298,7,2026-12-19T17:04:06,WORK,order.started,Applied,The team started work
+CL-2026-001298,8,2026-12-19T17:04:06,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001298,9,2026-12-19T17:04:09,WORK,order.completed,Applied,The team finished the work
+CL-2026-001298,10,2026-12-19T17:04:09,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001299,1,2026-12-13T17:04:03,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001299,2,2026-12-13T17:04:03,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001299,3,2026-12-13T17:04:03,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001299,4,2026-12-13T17:04:03,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001299,5,2026-12-13T17:04:03,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001299,6,2026-12-13T17:04:04,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001299,7,2026-12-13T17:04:07,WORK,order.started,Applied,The team started work
+CL-2026-001299,8,2026-12-13T17:04:07,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001299,9,2026-12-13T17:04:10,WORK,order.completed,Applied,The team finished the work
+CL-2026-001299,10,2026-12-13T17:04:10,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001300,1,2026-12-15T17:04:04,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001300,2,2026-12-15T17:04:04,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001300,3,2026-12-15T17:04:04,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001300,4,2026-12-15T17:04:04,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001300,5,2026-12-15T17:04:04,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001300,6,2026-12-15T17:04:05,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001300,7,2026-12-15T17:04:06,WORK,order.started,Applied,The team started work
+CL-2026-001300,8,2026-12-15T17:04:07,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001300,9,2026-12-15T17:04:08,WORK,order.completed,Applied,The team finished the work
+CL-2026-001300,10,2026-12-15T17:04:08,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001301,1,2026-12-13T17:04:05,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001301,2,2026-12-13T17:04:05,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001298, reported earlier"
+CL-2026-001301,3,2026-12-13T17:04:05,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001301,4,2026-12-13T17:04:09,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001298
+CL-2026-001301,5,2026-12-13T17:04:09,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001302,1,2026-12-11T17:04:05,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001302,2,2026-12-11T17:04:05,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001302,3,2026-12-11T17:04:05,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001302,4,2026-12-11T17:04:05,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001302,5,2026-12-11T17:04:05,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001302,6,2026-12-11T17:04:06,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001302,7,2026-12-11T17:04:07,WORK,order.started,Applied,The team started work
+CL-2026-001302,8,2026-12-11T17:04:08,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001302,9,2026-12-11T17:04:09,WORK,order.cancelled,Applied,The team closed the request without doing the work
+CL-2026-001302,10,2026-12-11T17:04:09,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001303,1,2026-12-15T17:04:06,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001303,2,2026-12-15T17:04:06,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001299, reported earlier"
+CL-2026-001303,3,2026-12-15T17:04:06,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001303,4,2026-12-15T17:04:10,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001299
+CL-2026-001303,5,2026-12-15T17:04:10,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001304,1,2026-12-18T17:04:06,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001304,2,2026-12-18T17:04:06,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001304,3,2026-12-18T17:04:06,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001304,4,2026-12-18T17:04:06,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001304,5,2026-12-18T17:04:06,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001304,6,2026-12-18T17:04:07,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001304,7,2026-12-18T17:04:08,WORK,order.started,Applied,The team started work
+CL-2026-001304,8,2026-12-18T17:04:09,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001304,9,2026-12-18T17:04:10,WORK,order.completed,Applied,The team finished the work
+CL-2026-001304,10,2026-12-18T17:04:10,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001305,1,2026-12-14T17:04:07,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001305,2,2026-12-14T17:04:07,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001305,3,2026-12-14T17:04:07,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001305,4,2026-12-14T17:04:07,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001305,5,2026-12-14T17:04:07,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001305,6,2026-12-14T17:04:08,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001305,7,2026-12-14T17:04:09,WORK,order.started,Applied,The team started work
+CL-2026-001305,8,2026-12-14T17:04:09,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001305,9,2026-12-14T17:04:10,WORK,order.completed,Applied,The team finished the work
+CL-2026-001305,10,2026-12-14T17:04:11,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001306,1,2026-12-08T17:04:08,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001306,2,2026-12-08T17:04:08,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001306,3,2026-12-08T17:04:08,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001306,4,2026-12-08T17:04:08,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001306,5,2026-12-08T17:04:08,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001306,6,2026-12-08T17:04:09,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001306,7,2026-12-08T17:04:10,WORK,order.started,Applied,The team started work
+CL-2026-001306,8,2026-12-08T17:04:10,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001306,9,2026-12-08T17:04:11,WORK,order.completed,Applied,The team finished the work
+CL-2026-001306,10,2026-12-08T17:04:12,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001307,1,2026-12-20T17:04:09,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001307,2,2026-12-20T17:04:09,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001307,3,2026-12-20T17:04:09,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001307,4,2026-12-20T17:04:09,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001307,5,2026-12-20T17:04:09,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001307,6,2026-12-20T17:04:10,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001307,7,2026-12-20T17:04:11,WORK,order.wrong_division,Applied,"Moved to another team: Water on the road, not a missed collection"
+CL-2026-001307,8,2026-12-20T17:04:11,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001307,9,2026-12-20T17:04:11,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001307,10,2026-12-20T17:04:11,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001307,11,2026-12-20T17:04:13,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001307,12,2026-12-20T17:04:13,WORK,order.started,"Kept, not applied",This work order was replaced when the request moved to another team
+CL-2026-001307,13,2026-12-20T17:04:13,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001307,14,2026-12-20T17:04:14,WORK,order.started,Applied,The team started work
+CL-2026-001307,15,2026-12-20T17:04:14,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001307,16,2026-12-20T17:04:15,WORK,order.completed,Applied,The team finished the work
+CL-2026-001307,17,2026-12-20T17:04:15,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001308,1,2026-12-09T17:04:10,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001308,2,2026-12-09T17:04:10,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001308,3,2026-12-09T17:04:10,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001308,4,2026-12-09T17:04:10,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001308,5,2026-12-09T17:04:10,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001308,6,2026-12-09T17:04:11,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001308,7,2026-12-09T17:04:12,WORK,order.started,Applied,The team started work
+CL-2026-001308,8,2026-12-09T17:04:12,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001308,9,2026-12-09T17:04:14,WORK,order.completed,Applied,The team finished the work
+CL-2026-001308,10,2026-12-09T17:04:14,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001309,1,2026-12-15T17:04:11,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001309,2,2026-12-15T17:04:11,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001309,3,2026-12-15T17:04:11,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001309,4,2026-12-15T17:04:11,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001309,5,2026-12-15T17:04:11,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001309,6,2026-12-15T17:04:12,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001309,7,2026-12-15T17:04:13,WORK,order.started,Applied,The team started work
+CL-2026-001309,8,2026-12-15T17:04:13,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001309,9,2026-12-15T17:04:15,WORK,order.completed,Applied,The team finished the work
+CL-2026-001309,10,2026-12-15T17:04:15,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001310,1,2026-12-14T17:04:12,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001310,2,2026-12-14T17:04:12,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 504"
+CL-2026-001310,3,2026-12-14T17:04:12,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001310,4,2026-12-14T17:04:13,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001310,5,2026-12-14T17:04:13,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001310,6,2026-12-14T17:04:14,CIVICLOOP,send to WORK: create_order,Sent,attempt 2
+CL-2026-001310,7,2026-12-14T17:04:14,WORK,order.started,Applied,The team started work
+CL-2026-001310,8,2026-12-14T17:04:14,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001310,9,2026-12-14T17:04:16,WORK,order.completed,Applied,The team finished the work
+CL-2026-001310,10,2026-12-14T17:04:16,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001311,1,2026-12-08T17:04:13,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001311,2,2026-12-08T17:04:13,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001311,3,2026-12-08T17:04:13,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001311,4,2026-12-08T17:04:13,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001311,5,2026-12-08T17:04:13,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001311,6,2026-12-08T17:04:14,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001311,7,2026-12-08T17:04:15,WORK,order.started,Applied,The team started work
+CL-2026-001311,8,2026-12-08T17:04:15,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001311,9,2026-12-08T17:04:17,WORK,order.completed,Applied,The team finished the work
+CL-2026-001311,10,2026-12-08T17:04:17,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001312,1,2026-12-14T17:04:14,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001312,2,2026-12-14T17:04:14,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001312,3,2026-12-14T17:04:14,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001312,4,2026-12-14T17:04:14,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001312,5,2026-12-14T17:04:14,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001312,6,2026-12-14T17:04:15,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001312,7,2026-12-14T17:04:16,WORK,order.started,Applied,The team started work
+CL-2026-001312,8,2026-12-14T17:04:16,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001312,9,2026-12-14T17:04:18,WORK,order.completed,Applied,The team finished the work
+CL-2026-001312,10,2026-12-14T17:04:18,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001313,1,2026-12-10T17:04:15,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001313,2,2026-12-10T17:04:15,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001313,3,2026-12-10T17:04:15,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001313,4,2026-12-10T17:04:15,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001313,5,2026-12-10T17:04:15,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001313,6,2026-12-10T17:04:16,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001313,7,2026-12-10T17:04:17,WORK,order.started,Applied,The team started work
+CL-2026-001313,8,2026-12-10T17:04:18,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001313,9,2026-12-10T17:04:19,WORK,order.completed,Applied,The team finished the work
+CL-2026-001313,10,2026-12-10T17:04:19,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001314,1,2026-12-17T17:04:16,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001314,2,2026-12-17T17:04:16,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001314,3,2026-12-17T17:04:16,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001314,4,2026-12-17T17:04:16,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001314,5,2026-12-17T17:04:16,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001314,6,2026-12-17T17:04:17,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001314,7,2026-12-17T17:04:18,WORK,order.started,Applied,The team started work
+CL-2026-001314,8,2026-12-17T17:04:19,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001314,9,2026-12-17T17:04:20,WORK,order.completed,Applied,The team finished the work
+CL-2026-001314,10,2026-12-17T17:04:20,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001315,1,2026-12-11T17:04:17,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001315,2,2026-12-11T17:04:17,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001315,3,2026-12-11T17:04:17,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001315,4,2026-12-11T17:04:17,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001315,5,2026-12-11T17:04:17,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001315,6,2026-12-11T17:04:18,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001315,7,2026-12-11T17:04:19,WORK,order.started,Applied,The team started work
+CL-2026-001315,8,2026-12-11T17:04:20,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001315,9,2026-12-11T17:04:21,WORK,order.completed,Applied,The team finished the work
+CL-2026-001315,10,2026-12-11T17:04:21,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001316,1,2026-12-19T17:04:18,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001316,2,2026-12-19T17:04:18,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001316,3,2026-12-19T17:04:18,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001316,4,2026-12-19T17:04:18,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001316,5,2026-12-19T17:04:18,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001316,6,2026-12-19T17:04:19,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001316,7,2026-12-19T17:04:20,WORK,order.started,Applied,The team started work
+CL-2026-001316,8,2026-12-19T17:04:21,CIVICLOOP,send to CRM: update_case,Retry,"attempt 1, The system asked us to slow down"
+CL-2026-001316,9,2026-12-19T17:04:22,WORK,order.completed,Applied,The team finished the work
+CL-2026-001316,10,2026-12-19T17:04:23,CIVICLOOP,send to CRM: update_case,Sent,attempt 2
+CL-2026-001316,11,2026-12-19T17:04:23,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001317,1,2026-12-11T17:04:19,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001317,2,2026-12-11T17:04:19,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001317,3,2026-12-11T17:04:19,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001317,4,2026-12-11T17:04:19,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001317,5,2026-12-11T17:04:19,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001317,6,2026-12-11T17:04:20,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001317,7,2026-12-11T17:04:21,WORK,order.started,Applied,The team started work
+CL-2026-001317,8,2026-12-11T17:04:22,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001317,9,2026-12-11T17:04:23,WORK,order.completed,Applied,The team finished the work
+CL-2026-001317,10,2026-12-11T17:04:23,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001318,1,2026-12-20T17:04:20,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001318,2,2026-12-20T17:04:20,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001318,3,2026-12-20T17:04:20,CIVICLOOP,send to CRM: update_case,Retry,"attempt 1, The system asked us to slow down"
+CL-2026-001318,4,2026-12-20T17:04:22,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001318,5,2026-12-20T17:04:22,CIVICLOOP,send to CRM: update_case,Sent,attempt 2
+CL-2026-001318,6,2026-12-20T17:04:25,CIVICLOOP,send to WORK: create_order,Retry,"attempt 3, The system answered 503"
+CL-2026-001318,7,2026-12-20T17:04:35,CIVICLOOP,send to WORK: create_order,Sent,attempt 4
+CL-2026-001318,8,2026-12-20T17:04:35,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001318,9,2026-12-20T17:04:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001318,10,2026-12-20T17:04:36,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001318,11,2026-12-20T17:04:37,WORK,order.started,Applied,The team started work
+CL-2026-001318,12,2026-12-20T17:04:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001318,13,2026-12-20T17:04:38,WORK,order.completed,Applied,The team finished the work
+CL-2026-001318,14,2026-12-20T17:04:39,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001319,1,2026-12-16T17:04:21,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001319,2,2026-12-16T17:04:21,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001319,3,2026-12-16T17:04:21,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001319,4,2026-12-16T17:04:21,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001319,5,2026-12-16T17:04:21,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001319,6,2026-12-16T17:04:22,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001319,7,2026-12-16T17:04:23,WORK,order.started,Applied,The team started work
+CL-2026-001319,8,2026-12-16T17:04:24,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001319,9,2026-12-16T17:04:25,WORK,order.completed,Applied,The team finished the work
+CL-2026-001319,10,2026-12-16T17:04:25,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001320,1,2026-12-17T17:04:22,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001320,2,2026-12-17T17:04:22,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001320,3,2026-12-17T17:04:22,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001320,4,2026-12-17T17:04:22,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001320,5,2026-12-17T17:04:22,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001320,6,2026-12-17T17:04:23,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001320,7,2026-12-17T17:04:24,WORK,order.wrong_division,Applied,"Moved to another team: Water on the road, not a missed collection"
+CL-2026-001320,8,2026-12-17T17:04:25,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001320,9,2026-12-17T17:04:25,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001320,10,2026-12-17T17:04:25,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001320,11,2026-12-17T17:04:26,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001320,12,2026-12-17T17:04:26,WORK,order.started,"Kept, not applied",This work order was replaced when the request moved to another team
+CL-2026-001320,13,2026-12-17T17:04:27,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001320,14,2026-12-17T17:04:27,WORK,order.started,Applied,The team started work
+CL-2026-001320,15,2026-12-17T17:04:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001320,16,2026-12-17T17:04:28,WORK,order.completed,Applied,The team finished the work
+CL-2026-001320,17,2026-12-17T17:04:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001321,1,2026-12-09T17:04:23,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001321,2,2026-12-09T17:04:23,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001321,3,2026-12-09T17:04:23,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001321,4,2026-12-09T17:04:23,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001321,5,2026-12-09T17:04:23,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001321,6,2026-12-09T17:04:24,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001321,7,2026-12-09T17:04:26,WORK,order.started,Applied,The team started work
+CL-2026-001321,8,2026-12-09T17:04:26,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001321,9,2026-12-09T17:04:27,WORK,order.completed,Applied,The team finished the work
+CL-2026-001321,10,2026-12-09T17:04:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001322,1,2026-12-11T17:04:24,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001322,2,2026-12-11T17:04:24,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001322,3,2026-12-11T17:04:24,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001322,4,2026-12-11T17:04:24,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001322,5,2026-12-11T17:04:24,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001322,6,2026-12-11T17:04:25,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001322,7,2026-12-11T17:04:27,WORK,order.started,Applied,The team started work
+CL-2026-001322,8,2026-12-11T17:04:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001322,9,2026-12-11T17:04:28,WORK,order.completed,Applied,The team finished the work
+CL-2026-001322,10,2026-12-11T17:04:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001323,1,2026-12-15T17:04:25,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001323,2,2026-12-15T17:04:25,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001323,3,2026-12-15T17:04:25,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001323,4,2026-12-15T17:04:25,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001323,5,2026-12-15T17:04:25,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001323,6,2026-12-15T17:04:26,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001323,7,2026-12-15T17:04:27,WORK,order.started,Applied,The team started work
+CL-2026-001323,8,2026-12-15T17:04:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001323,9,2026-12-15T17:04:28,WORK,order.completed,Applied,The team finished the work
+CL-2026-001323,10,2026-12-15T17:04:29,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001324,1,2026-12-10T17:04:26,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001324,2,2026-12-10T17:04:26,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001324,3,2026-12-10T17:04:26,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001324,4,2026-12-10T17:04:28,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001324,5,2026-12-10T17:04:31,CIVICLOOP,send to WORK: create_order,Retry,"attempt 3, The system answered 503"
+CL-2026-001324,6,2026-12-10T17:04:39,CIVICLOOP,send to WORK: create_order,Sent,attempt 4
+CL-2026-001324,7,2026-12-10T17:04:39,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001324,8,2026-12-10T17:04:39,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001324,9,2026-12-10T17:04:40,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001324,10,2026-12-10T17:04:41,WORK,order.started,Applied,The team started work
+CL-2026-001324,11,2026-12-10T17:04:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001324,12,2026-12-10T17:04:42,WORK,order.completed,Applied,The team finished the work
+CL-2026-001324,13,2026-12-10T17:04:43,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001325,1,2026-12-12T17:04:27,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001325,2,2026-12-12T17:04:27,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001325,3,2026-12-12T17:04:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001325,4,2026-12-12T17:04:27,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001325,5,2026-12-12T17:04:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001325,6,2026-12-12T17:04:28,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001325,7,2026-12-12T17:04:29,WORK,order.started,Applied,The team started work
+CL-2026-001325,8,2026-12-12T17:04:29,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001325,9,2026-12-12T17:04:31,WORK,order.completed,Applied,The team finished the work
+CL-2026-001325,10,2026-12-12T17:04:31,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001326,1,2026-12-08T17:04:28,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001326,2,2026-12-08T17:04:28,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001326,3,2026-12-08T17:04:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001326,4,2026-12-08T17:04:30,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001326,5,2026-12-08T17:04:33,CIVICLOOP,send to WORK: create_order,Retry,"attempt 3, The system answered 503"
+CL-2026-001326,6,2026-12-08T17:04:40,CIVICLOOP,send to WORK: create_order,Sent,attempt 4
+CL-2026-001326,7,2026-12-08T17:04:40,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001326,8,2026-12-08T17:04:40,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001326,9,2026-12-08T17:04:41,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001326,10,2026-12-08T17:04:42,WORK,order.started,Applied,The team started work
+CL-2026-001326,11,2026-12-08T17:04:42,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001326,12,2026-12-08T17:04:43,WORK,order.completed,Applied,The team finished the work
+CL-2026-001326,13,2026-12-08T17:04:44,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001327,1,2026-12-08T17:04:29,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001327,2,2026-12-08T17:04:29,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001327,3,2026-12-08T17:04:29,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001327,4,2026-12-08T17:04:29,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001327,5,2026-12-08T17:04:29,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001327,6,2026-12-08T17:04:30,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001327,7,2026-12-08T17:04:33,WORK,order.started,Applied,The team started work
+CL-2026-001327,8,2026-12-08T17:04:33,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001327,9,2026-12-08T17:04:36,WORK,order.completed,Applied,The team finished the work
+CL-2026-001327,10,2026-12-08T17:04:36,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001328,1,2026-12-11T17:04:30,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001328,2,2026-12-11T17:04:30,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001328,3,2026-12-11T17:04:30,CIVICLOOP,send to CRM: update_case,Parked,"attempt 1, The system refused the data (400): [{""errorCode"":""INVALID_FIELD"",""message"":""No such column 'CivicLoop_Outcome__c' on sobject of type Case""}]"
+CL-2026-001328,4,2026-12-11T17:04:30,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001328,5,2026-12-11T17:04:31,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001328,6,2026-12-11T17:04:32,WORK,order.started,Applied,The team started work
+CL-2026-001328,7,2026-12-11T17:04:34,WORK,order.completed,Applied,The team finished the work
+CL-2026-001329,1,2026-12-13T17:04:31,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001329,2,2026-12-13T17:04:31,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001329,3,2026-12-13T17:04:31,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001329,4,2026-12-13T17:04:31,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001329,5,2026-12-13T17:04:31,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001329,6,2026-12-13T17:04:32,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001329,7,2026-12-13T17:04:33,WORK,order.wrong_division,Applied,"Moved to another team: Water on the road, not a missed collection"
+CL-2026-001329,8,2026-12-13T17:04:33,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001329,9,2026-12-13T17:04:34,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001329,10,2026-12-13T17:04:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001329,11,2026-12-13T17:04:35,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001329,12,2026-12-13T17:04:35,WORK,order.started,"Kept, not applied",This work order was replaced when the request moved to another team
+CL-2026-001329,13,2026-12-13T17:04:36,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001329,14,2026-12-13T17:04:36,WORK,order.started,Applied,The team started work
+CL-2026-001329,15,2026-12-13T17:04:36,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001329,16,2026-12-13T17:04:37,WORK,order.completed,Applied,The team finished the work
+CL-2026-001329,17,2026-12-13T17:04:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001330,1,2026-12-16T17:04:32,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001330,2,2026-12-16T17:04:32,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001327, reported earlier"
+CL-2026-001330,3,2026-12-16T17:04:32,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001330,4,2026-12-16T17:04:36,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001327
+CL-2026-001330,5,2026-12-16T17:04:36,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001331,1,2026-12-20T17:04:32,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001331,2,2026-12-20T17:04:32,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001331,3,2026-12-20T17:04:32,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001331,4,2026-12-20T17:04:32,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001331,5,2026-12-20T17:04:32,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001331,6,2026-12-20T17:04:33,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001331,7,2026-12-20T17:04:34,WORK,order.started,Applied,The team started work
+CL-2026-001331,8,2026-12-20T17:04:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001331,9,2026-12-20T17:04:36,WORK,order.completed,Applied,The team finished the work
+CL-2026-001331,10,2026-12-20T17:04:36,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001332,1,2026-12-10T17:04:33,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001332,2,2026-12-10T17:04:33,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001332,3,2026-12-10T17:04:33,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001332,4,2026-12-10T17:04:33,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001332,5,2026-12-10T17:04:33,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001332,6,2026-12-10T17:04:34,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001332,7,2026-12-10T17:04:35,WORK,order.started,Applied,The team started work
+CL-2026-001332,8,2026-12-10T17:04:36,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001332,9,2026-12-10T17:04:37,WORK,order.completed,Applied,The team finished the work
+CL-2026-001332,10,2026-12-10T17:04:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001333,1,2026-12-16T17:04:34,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001333,2,2026-12-16T17:04:34,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001333,3,2026-12-16T17:04:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001333,4,2026-12-16T17:04:34,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001333,5,2026-12-16T17:04:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001333,6,2026-12-16T17:04:35,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001333,7,2026-12-16T17:04:36,WORK,order.started,Applied,The team started work
+CL-2026-001333,8,2026-12-16T17:04:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001333,9,2026-12-16T17:04:38,WORK,order.completed,Applied,The team finished the work
+CL-2026-001333,10,2026-12-16T17:04:38,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001334,1,2026-12-09T17:04:35,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001334,2,2026-12-09T17:04:35,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001334,3,2026-12-09T17:04:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001334,4,2026-12-09T17:04:35,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001334,5,2026-12-09T17:04:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001334,6,2026-12-09T17:04:36,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001334,7,2026-12-09T17:04:37,WORK,order.started,Applied,The team started work
+CL-2026-001334,8,2026-12-09T17:04:38,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001334,9,2026-12-09T17:04:39,WORK,order.cancelled,Applied,The team closed the request without doing the work
+CL-2026-001334,10,2026-12-09T17:04:39,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001335,1,2026-12-11T17:04:36,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001335,2,2026-12-11T17:04:36,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001335,3,2026-12-11T17:04:36,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001335,4,2026-12-11T17:04:36,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001335,5,2026-12-11T17:04:36,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001335,6,2026-12-11T17:04:37,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001335,7,2026-12-11T17:04:38,WORK,order.started,Applied,The team started work
+CL-2026-001335,8,2026-12-11T17:04:39,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001335,9,2026-12-11T17:04:40,WORK,order.completed,Applied,The team finished the work
+CL-2026-001335,10,2026-12-11T17:04:40,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001336,1,2026-12-15T17:04:37,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001336,2,2026-12-15T17:04:37,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001336,3,2026-12-15T17:04:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001336,4,2026-12-15T17:04:37,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001336,5,2026-12-15T17:04:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001336,6,2026-12-15T17:04:38,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001336,7,2026-12-15T17:04:39,WORK,order.started,Applied,The team started work
+CL-2026-001336,8,2026-12-15T17:04:40,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001336,9,2026-12-15T17:04:41,WORK,order.cancelled,Applied,The team closed the request without doing the work
+CL-2026-001336,10,2026-12-15T17:04:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001337,1,2026-12-19T17:04:38,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001337,2,2026-12-19T17:04:38,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001337,3,2026-12-19T17:04:38,CIVICLOOP,send to CRM: update_case,Retry,"attempt 1, The system answered 504"
+CL-2026-001337,4,2026-12-19T17:04:38,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001337,5,2026-12-19T17:04:39,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001337,6,2026-12-19T17:04:40,CIVICLOOP,send to CRM: update_case,Sent,attempt 2
+CL-2026-001337,7,2026-12-19T17:04:40,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001337,8,2026-12-19T17:04:40,WORK,order.started,Applied,The team started work
+CL-2026-001337,9,2026-12-19T17:04:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001337,10,2026-12-19T17:04:42,WORK,order.completed,Applied,The team finished the work
+CL-2026-001337,11,2026-12-19T17:04:42,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001338,1,2026-12-08T17:04:39,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001338,2,2026-12-08T17:04:39,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001338,3,2026-12-08T17:04:39,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001338,4,2026-12-08T17:04:39,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001338,5,2026-12-08T17:04:39,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001338,6,2026-12-08T17:04:40,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001338,7,2026-12-08T17:04:41,WORK,order.wrong_division,Applied,"Moved to another team: Water on the road, not a missed collection"
+CL-2026-001338,8,2026-12-08T17:04:41,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001338,9,2026-12-08T17:04:41,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001338,10,2026-12-08T17:04:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001338,11,2026-12-08T17:04:43,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001338,12,2026-12-08T17:04:43,WORK,order.started,"Kept, not applied",This work order was replaced when the request moved to another team
+CL-2026-001338,13,2026-12-08T17:04:43,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001338,14,2026-12-08T17:04:44,WORK,order.started,Applied,The team started work
+CL-2026-001338,15,2026-12-08T17:04:44,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001338,16,2026-12-08T17:04:45,WORK,order.completed,Applied,The team finished the work
+CL-2026-001338,17,2026-12-08T17:04:45,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001339,1,2026-12-12T17:04:40,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001339,2,2026-12-12T17:04:40,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001339,3,2026-12-12T17:04:40,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001339,4,2026-12-12T17:04:40,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001339,5,2026-12-12T17:04:40,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001339,6,2026-12-12T17:04:41,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001339,7,2026-12-12T17:04:44,WORK,order.started,Applied,The team started work
+CL-2026-001339,8,2026-12-12T17:04:44,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001339,9,2026-12-12T17:04:46,WORK,order.completed,Applied,The team finished the work
+CL-2026-001339,10,2026-12-12T17:04:46,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001340,1,2026-12-09T17:04:41,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001340,2,2026-12-09T17:04:41,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001340,3,2026-12-09T17:04:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001340,4,2026-12-09T17:04:41,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001340,5,2026-12-09T17:04:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001340,6,2026-12-09T17:04:42,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001340,7,2026-12-09T17:04:43,WORK,order.started,Applied,The team started work
+CL-2026-001340,8,2026-12-09T17:04:43,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001340,9,2026-12-09T17:04:45,WORK,order.completed,Applied,The team finished the work
+CL-2026-001340,10,2026-12-09T17:04:45,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001341,1,2026-12-15T17:04:42,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001341,2,2026-12-15T17:04:42,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001341,3,2026-12-15T17:04:42,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001341,4,2026-12-15T17:04:42,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001341,5,2026-12-15T17:04:42,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001341,6,2026-12-15T17:04:43,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001341,7,2026-12-15T17:04:44,WORK,order.started,Applied,The team started work
+CL-2026-001341,8,2026-12-15T17:04:44,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001341,9,2026-12-15T17:04:46,WORK,order.completed,Applied,The team finished the work
+CL-2026-001341,10,2026-12-15T17:04:46,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001342,1,2026-12-11T17:04:43,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001342,2,2026-12-11T17:04:43,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001339, reported earlier"
+CL-2026-001342,3,2026-12-11T17:04:43,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001342,4,2026-12-11T17:04:46,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001339
+CL-2026-001342,5,2026-12-11T17:04:46,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001343,1,2026-12-07T17:04:43,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001343,2,2026-12-07T17:04:43,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001343,3,2026-12-07T17:04:43,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001343,4,2026-12-07T17:04:43,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001343,5,2026-12-07T17:04:43,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001343,6,2026-12-07T17:04:44,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001343,7,2026-12-07T17:04:45,WORK,order.started,Applied,The team started work
+CL-2026-001343,8,2026-12-07T17:04:45,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001343,9,2026-12-07T17:04:47,WORK,order.completed,Applied,The team finished the work
+CL-2026-001343,10,2026-12-07T17:04:47,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001344,1,2026-12-14T17:04:44,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001344,2,2026-12-14T17:04:44,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001344,3,2026-12-14T17:04:44,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001344,4,2026-12-14T17:04:44,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001344,5,2026-12-14T17:04:44,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001344,6,2026-12-14T17:04:45,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001344,7,2026-12-14T17:04:46,WORK,order.started,Applied,The team started work
+CL-2026-001344,8,2026-12-14T17:04:46,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001344,9,2026-12-14T17:04:48,WORK,order.completed,Applied,The team finished the work
+CL-2026-001344,10,2026-12-14T17:04:48,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001345,1,2026-12-20T17:04:45,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001345,2,2026-12-20T17:04:45,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001345,3,2026-12-20T17:04:45,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001345,4,2026-12-20T17:04:45,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001345,5,2026-12-20T17:04:45,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001345,6,2026-12-20T17:04:46,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001345,7,2026-12-20T17:04:47,WORK,order.started,Applied,The team started work
+CL-2026-001345,8,2026-12-20T17:04:48,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001345,9,2026-12-20T17:04:49,WORK,order.completed,Applied,The team finished the work
+CL-2026-001345,10,2026-12-20T17:04:49,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001346,1,2026-12-18T17:04:46,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001346,2,2026-12-18T17:04:46,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001346,3,2026-12-18T17:04:46,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001346,4,2026-12-18T17:04:46,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001346,5,2026-12-18T17:04:46,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001346,6,2026-12-18T17:04:47,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001346,7,2026-12-18T17:04:48,WORK,order.started,Applied,The team started work
+CL-2026-001346,8,2026-12-18T17:04:49,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001346,9,2026-12-18T17:04:50,WORK,order.completed,Applied,The team finished the work
+CL-2026-001346,10,2026-12-18T17:04:50,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001347,1,2026-12-20T17:04:47,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001347,2,2026-12-20T17:04:47,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001347,3,2026-12-20T17:04:47,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001347,4,2026-12-20T17:04:47,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001347,5,2026-12-20T17:04:47,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001347,6,2026-12-20T17:04:48,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001347,7,2026-12-20T17:04:49,WORK,order.started,Applied,The team started work
+CL-2026-001347,8,2026-12-20T17:04:50,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001347,9,2026-12-20T17:04:51,WORK,order.cancelled,Applied,The team closed the request without doing the work
+CL-2026-001347,10,2026-12-20T17:04:51,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001348,1,2026-12-15T17:04:48,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001348,2,2026-12-15T17:04:48,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001348,3,2026-12-15T17:04:48,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001348,4,2026-12-15T17:04:48,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001348,5,2026-12-15T17:04:48,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001348,6,2026-12-15T17:04:49,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001348,7,2026-12-15T17:04:50,WORK,order.wrong_division,Applied,"Moved to another team: Water on the road, not a missed collection"
+CL-2026-001348,8,2026-12-15T17:04:51,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001348,9,2026-12-15T17:04:51,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001348,10,2026-12-15T17:04:51,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001348,11,2026-12-15T17:04:52,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001348,12,2026-12-15T17:04:52,WORK,order.started,"Kept, not applied",This work order was replaced when the request moved to another team
+CL-2026-001348,13,2026-12-15T17:04:53,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001348,14,2026-12-15T17:04:53,WORK,order.started,Applied,The team started work
+CL-2026-001348,15,2026-12-15T17:04:53,CIVICLOOP,send to CRM: update_case,Retry,"attempt 1, The system asked us to slow down"
+CL-2026-001348,16,2026-12-15T17:04:54,WORK,order.completed,Applied,The team finished the work
+CL-2026-001348,17,2026-12-15T17:04:55,CIVICLOOP,send to CRM: update_case,Sent,attempt 2
+CL-2026-001348,18,2026-12-15T17:04:55,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001349,1,2026-12-13T17:04:49,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001349,2,2026-12-13T17:04:49,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001349,3,2026-12-13T17:04:49,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001349,4,2026-12-13T17:04:49,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001349,5,2026-12-13T17:04:49,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001349,6,2026-12-13T17:04:50,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001349,7,2026-12-13T17:04:51,WORK,order.wrong_division,Applied,"Moved to another team: Water on the road, not a missed collection"
+CL-2026-001349,8,2026-12-13T17:04:52,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001349,9,2026-12-13T17:04:52,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001349,10,2026-12-13T17:04:52,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001349,11,2026-12-13T17:04:53,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001349,12,2026-12-13T17:04:53,WORK,order.started,"Kept, not applied",This work order was replaced when the request moved to another team
+CL-2026-001349,13,2026-12-13T17:04:54,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001349,14,2026-12-13T17:04:54,WORK,order.started,Applied,The team started work
+CL-2026-001349,15,2026-12-13T17:04:54,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001349,16,2026-12-13T17:04:55,WORK,order.completed,Applied,The team finished the work
+CL-2026-001349,17,2026-12-13T17:04:55,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001350,1,2026-12-12T17:04:50,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001350,2,2026-12-12T17:04:50,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001350,3,2026-12-12T17:04:50,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001350,4,2026-12-12T17:04:50,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001350,5,2026-12-12T17:04:50,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001350,6,2026-12-12T17:04:51,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001350,7,2026-12-12T17:04:52,WORK,order.started,Applied,The team started work
+CL-2026-001350,8,2026-12-12T17:04:53,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001350,9,2026-12-12T17:04:54,WORK,order.completed,Applied,The team finished the work
+CL-2026-001350,10,2026-12-12T17:04:54,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001351,1,2026-12-14T17:04:51,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001351,2,2026-12-14T17:04:51,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001351,3,2026-12-14T17:04:51,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001351,4,2026-12-14T17:04:51,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001351,5,2026-12-14T17:04:51,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001351,6,2026-12-14T17:04:52,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001351,7,2026-12-14T17:04:54,WORK,order.started,Applied,The team started work
+CL-2026-001351,8,2026-12-14T17:04:54,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001351,9,2026-12-14T17:04:55,WORK,order.completed,Applied,The team finished the work
+CL-2026-001351,10,2026-12-14T17:04:55,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001352,1,2026-12-10T17:04:52,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001352,2,2026-12-10T17:04:52,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001352,3,2026-12-10T17:04:52,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001352,4,2026-12-10T17:04:52,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001352,5,2026-12-10T17:04:52,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001352,6,2026-12-10T17:04:53,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001352,7,2026-12-10T17:04:54,WORK,order.started,Applied,The team started work
+CL-2026-001352,8,2026-12-10T17:04:54,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001352,9,2026-12-10T17:04:55,WORK,order.completed,Applied,The team finished the work
+CL-2026-001352,10,2026-12-10T17:04:56,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001353,1,2026-12-12T17:04:53,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001353,2,2026-12-12T17:04:53,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001353,3,2026-12-12T17:04:53,CIVICLOOP,send to CRM: update_case,Retry,"attempt 1, The system asked us to slow down"
+CL-2026-001353,4,2026-12-12T17:04:53,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001353,5,2026-12-12T17:04:54,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001353,6,2026-12-12T17:04:55,CIVICLOOP,send to CRM: update_case,Sent,attempt 2
+CL-2026-001353,7,2026-12-12T17:04:55,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001353,8,2026-12-12T17:04:55,WORK,order.started,Applied,The team started work
+CL-2026-001353,9,2026-12-12T17:04:55,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001353,10,2026-12-12T17:04:56,WORK,order.completed,Applied,The team finished the work
+CL-2026-001353,11,2026-12-12T17:04:57,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001354,1,2026-12-11T17:04:54,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001354,2,2026-12-11T17:04:54,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001354,3,2026-12-11T17:04:54,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001354,4,2026-12-11T17:04:54,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001354,5,2026-12-11T17:04:54,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001354,6,2026-12-11T17:04:55,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001354,7,2026-12-11T17:04:56,WORK,order.started,Applied,The team started work
+CL-2026-001354,8,2026-12-11T17:04:56,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001354,9,2026-12-11T17:04:58,WORK,order.completed,Applied,The team finished the work
+CL-2026-001354,10,2026-12-11T17:04:58,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001355,1,2026-12-15T17:04:55,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001355,2,2026-12-15T17:04:55,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001355,3,2026-12-15T17:04:55,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001355,4,2026-12-15T17:04:55,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001355,5,2026-12-15T17:04:55,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001355,6,2026-12-15T17:04:56,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001355,7,2026-12-15T17:04:57,WORK,order.started,Applied,The team started work
+CL-2026-001355,8,2026-12-15T17:04:57,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001355,9,2026-12-15T17:04:59,WORK,order.cancelled,Applied,The team closed the request without doing the work
+CL-2026-001355,10,2026-12-15T17:04:59,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001356,1,2026-12-17T17:04:56,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001356,2,2026-12-17T17:04:56,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 504"
+CL-2026-001356,3,2026-12-17T17:04:56,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001356,4,2026-12-17T17:04:57,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001356,5,2026-12-17T17:04:57,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001356,6,2026-12-17T17:04:58,WORK,order.started,Applied,The team started work
+CL-2026-001356,7,2026-12-17T17:04:58,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001356,8,2026-12-17T17:04:58,CIVICLOOP,send to WORK: create_order,Sent,attempt 2
+CL-2026-001356,9,2026-12-17T17:05:00,WORK,order.completed,Applied,The team finished the work
+CL-2026-001356,10,2026-12-17T17:05:00,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001357,1,2026-12-13T17:04:57,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001357,2,2026-12-13T17:04:57,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001357,3,2026-12-13T17:04:57,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001357,4,2026-12-13T17:04:57,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001357,5,2026-12-13T17:04:57,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001357,6,2026-12-13T17:04:58,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001357,7,2026-12-13T17:04:59,WORK,order.started,Applied,The team started work
+CL-2026-001357,8,2026-12-13T17:05:00,CIVICLOOP,send to CRM: update_case,Retry,"attempt 1, The system asked us to slow down"
+CL-2026-001357,9,2026-12-13T17:05:01,WORK,order.completed,Applied,The team finished the work
+CL-2026-001357,10,2026-12-13T17:05:02,CIVICLOOP,send to CRM: update_case,Sent,attempt 2
+CL-2026-001357,11,2026-12-13T17:05:02,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001358,1,2026-12-10T17:04:58,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001358,2,2026-12-10T17:04:58,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001358,3,2026-12-10T17:04:58,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001358,4,2026-12-10T17:04:58,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001358,5,2026-12-10T17:04:58,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001358,6,2026-12-10T17:04:59,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001358,7,2026-12-10T17:05:00,WORK,order.wrong_division,Applied,"Moved to another team: Water on the road, not a missed collection"
+CL-2026-001358,8,2026-12-10T17:05:01,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001358,9,2026-12-10T17:05:01,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001358,10,2026-12-10T17:05:01,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001358,11,2026-12-10T17:05:02,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001358,12,2026-12-10T17:05:02,WORK,order.started,"Kept, not applied",This work order was replaced when the request moved to another team
+CL-2026-001358,13,2026-12-10T17:05:03,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001358,14,2026-12-10T17:05:03,WORK,order.started,Applied,The team started work
+CL-2026-001358,15,2026-12-10T17:05:03,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001358,16,2026-12-10T17:05:04,WORK,order.completed,Applied,The team finished the work
+CL-2026-001358,17,2026-12-10T17:05:04,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001359,1,2026-12-12T17:04:59,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001359,2,2026-12-12T17:04:59,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001359,3,2026-12-12T17:04:59,CIVICLOOP,send to CRM: update_case,Retry,"attempt 1, The system asked us to slow down"
+CL-2026-001359,4,2026-12-12T17:04:59,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001359,5,2026-12-12T17:05:00,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001359,6,2026-12-12T17:05:01,CIVICLOOP,send to CRM: update_case,Sent,attempt 2
+CL-2026-001359,7,2026-12-12T17:05:01,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001359,8,2026-12-12T17:05:01,WORK,order.started,Applied,The team started work
+CL-2026-001359,9,2026-12-12T17:05:02,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001359,10,2026-12-12T17:05:03,WORK,order.cancelled,Applied,The team closed the request without doing the work
+CL-2026-001359,11,2026-12-12T17:05:03,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001360,1,2026-12-13T17:05:00,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001360,2,2026-12-13T17:05:00,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001360,3,2026-12-13T17:05:00,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001360,4,2026-12-13T17:05:00,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001360,5,2026-12-13T17:05:00,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001360,6,2026-12-13T17:05:01,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001360,7,2026-12-13T17:05:02,WORK,order.started,Applied,The team started work
+CL-2026-001360,8,2026-12-13T17:05:03,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001360,9,2026-12-13T17:05:04,WORK,order.completed,Applied,The team finished the work
+CL-2026-001360,10,2026-12-13T17:05:04,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001361,1,2026-12-15T17:05:01,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001361,2,2026-12-15T17:05:01,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001361,3,2026-12-15T17:05:01,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001361,4,2026-12-15T17:05:01,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001361,5,2026-12-15T17:05:01,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001361,6,2026-12-15T17:05:02,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001361,7,2026-12-15T17:05:03,WORK,order.started,Applied,The team started work
+CL-2026-001361,8,2026-12-15T17:05:04,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001361,9,2026-12-15T17:05:05,WORK,order.completed,Applied,The team finished the work
+CL-2026-001361,10,2026-12-15T17:05:05,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001362,1,2026-12-13T17:05:02,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001362,2,2026-12-13T17:05:02,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001362,3,2026-12-13T17:05:02,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001362,4,2026-12-13T17:05:02,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001362,5,2026-12-13T17:05:02,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001362,6,2026-12-13T17:05:03,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001362,7,2026-12-13T17:05:04,WORK,order.started,Applied,The team started work
+CL-2026-001362,8,2026-12-13T17:05:05,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001362,9,2026-12-13T17:05:06,WORK,order.completed,Applied,The team finished the work
+CL-2026-001362,10,2026-12-13T17:05:06,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001363,1,2026-12-07T17:05:03,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001363,2,2026-12-07T17:05:03,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001363,3,2026-12-07T17:05:03,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001363,4,2026-12-07T17:05:03,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001363,5,2026-12-07T17:05:03,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001363,6,2026-12-07T17:05:04,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001363,7,2026-12-07T17:05:05,WORK,order.started,Applied,The team started work
+CL-2026-001363,8,2026-12-07T17:05:06,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001363,9,2026-12-07T17:05:07,WORK,order.cancelled,Applied,The team closed the request without doing the work
+CL-2026-001363,10,2026-12-07T17:05:07,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001364,1,2026-12-20T17:05:04,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001364,2,2026-12-20T17:05:04,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001364,3,2026-12-20T17:05:04,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001364,4,2026-12-20T17:05:04,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001364,5,2026-12-20T17:05:04,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001364,6,2026-12-20T17:05:05,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001364,7,2026-12-20T17:05:06,WORK,order.started,Applied,The team started work
+CL-2026-001364,8,2026-12-20T17:05:07,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001364,9,2026-12-20T17:05:08,WORK,order.cancelled,Applied,The team closed the request without doing the work
+CL-2026-001364,10,2026-12-20T17:05:08,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001365,1,2026-12-12T17:05:05,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001365,2,2026-12-12T17:05:05,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001365,3,2026-12-12T17:05:05,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001365,4,2026-12-12T17:05:05,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001365,5,2026-12-12T17:05:05,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001365,6,2026-12-12T17:05:06,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001365,7,2026-12-12T17:05:08,WORK,order.started,Applied,The team started work
+CL-2026-001365,8,2026-12-12T17:05:08,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001365,9,2026-12-12T17:05:09,WORK,order.completed,Applied,The team finished the work
+CL-2026-001365,10,2026-12-12T17:05:09,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001366,1,2026-12-14T17:05:06,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001366,2,2026-12-14T17:05:06,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001366,3,2026-12-14T17:05:06,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001366,4,2026-12-14T17:05:06,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001366,5,2026-12-14T17:05:06,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001366,6,2026-12-14T17:05:07,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001366,7,2026-12-14T17:05:09,WORK,order.wrong_division,Applied,"Moved to another team: Water on the road, not a missed collection"
+CL-2026-001366,8,2026-12-14T17:05:09,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001366,9,2026-12-14T17:05:09,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001366,10,2026-12-14T17:05:09,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001366,11,2026-12-14T17:05:10,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001366,12,2026-12-14T17:05:10,WORK,order.started,"Kept, not applied",This work order was replaced when the request moved to another team
+CL-2026-001366,13,2026-12-14T17:05:11,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001366,14,2026-12-14T17:05:11,WORK,order.started,Applied,The team started work
+CL-2026-001366,15,2026-12-14T17:05:11,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001366,16,2026-12-14T17:05:12,WORK,order.completed,Applied,The team finished the work
+CL-2026-001366,17,2026-12-14T17:05:12,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001367,1,2026-12-10T17:05:07,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001367,2,2026-12-10T17:05:07,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001367,3,2026-12-10T17:05:07,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001367,4,2026-12-10T17:05:07,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001367,5,2026-12-10T17:05:07,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001367,6,2026-12-10T17:05:08,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001367,7,2026-12-10T17:05:09,WORK,order.started,Applied,The team started work
+CL-2026-001367,8,2026-12-10T17:05:09,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001367,9,2026-12-10T17:05:10,WORK,order.completed,Applied,The team finished the work
+CL-2026-001367,10,2026-12-10T17:05:11,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001368,1,2026-12-19T17:05:08,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001368,2,2026-12-19T17:05:08,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001368,3,2026-12-19T17:05:08,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001368,4,2026-12-19T17:05:08,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001368,5,2026-12-19T17:05:08,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001368,6,2026-12-19T17:05:09,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001368,7,2026-12-19T17:05:10,WORK,order.started,Applied,The team started work
+CL-2026-001368,8,2026-12-19T17:05:10,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001368,9,2026-12-19T17:05:11,WORK,order.completed,Applied,The team finished the work
+CL-2026-001368,10,2026-12-19T17:05:12,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001369,1,2026-12-15T17:05:09,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001369,2,2026-12-15T17:05:09,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001369,3,2026-12-15T17:05:09,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001369,4,2026-12-15T17:05:09,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001369,5,2026-12-15T17:05:09,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001369,6,2026-12-15T17:05:10,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001369,7,2026-12-15T17:05:11,WORK,order.started,Applied,The team started work
+CL-2026-001369,8,2026-12-15T17:05:11,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001369,9,2026-12-15T17:05:13,WORK,order.completed,Applied,The team finished the work
+CL-2026-001369,10,2026-12-15T17:05:13,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001370,1,2026-12-16T17:05:10,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001370,2,2026-12-16T17:05:10,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001370,3,2026-12-16T17:05:10,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001370,4,2026-12-16T17:05:10,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001370,5,2026-12-16T17:05:10,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001370,6,2026-12-16T17:05:11,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001370,7,2026-12-16T17:05:14,WORK,order.started,Applied,The team started work
+CL-2026-001370,8,2026-12-16T17:05:14,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001370,9,2026-12-16T17:05:17,WORK,order.completed,Applied,The team finished the work
+CL-2026-001370,10,2026-12-16T17:05:17,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001371,1,2026-12-16T17:05:11,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001371,2,2026-12-16T17:05:11,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001371,3,2026-12-16T17:05:11,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001371,4,2026-12-16T17:05:11,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001371,5,2026-12-16T17:05:11,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001371,6,2026-12-16T17:05:12,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001371,7,2026-12-16T17:05:13,WORK,order.started,Applied,The team started work
+CL-2026-001371,8,2026-12-16T17:05:13,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001371,9,2026-12-16T17:05:15,WORK,order.completed,Applied,The team finished the work
+CL-2026-001371,10,2026-12-16T17:05:15,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001372,1,2026-12-08T17:05:12,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001372,2,2026-12-08T17:05:12,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001372,3,2026-12-08T17:05:12,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001372,4,2026-12-08T17:05:12,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001372,5,2026-12-08T17:05:12,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001372,6,2026-12-08T17:05:13,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001372,7,2026-12-08T17:05:14,WORK,order.started,Applied,The team started work
+CL-2026-001372,8,2026-12-08T17:05:14,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001372,9,2026-12-08T17:05:16,WORK,order.completed,Applied,The team finished the work
+CL-2026-001372,10,2026-12-08T17:05:16,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001373,1,2026-12-18T17:05:13,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001373,2,2026-12-18T17:05:13,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001373,3,2026-12-18T17:05:13,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001373,4,2026-12-18T17:05:15,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001373,5,2026-12-18T17:05:19,CIVICLOOP,send to WORK: create_order,Retry,"attempt 3, The system answered 503"
+CL-2026-001373,6,2026-12-18T17:05:28,CIVICLOOP,send to WORK: create_order,Retry,"attempt 4, The system answered 503"
+CL-2026-001373,7,2026-12-18T17:05:45,CIVICLOOP,send to WORK: create_order,Retry,"attempt 5, The system answered 503"
+CL-2026-001373,8,2026-12-18T17:06:23,CIVICLOOP,send to WORK: create_order,Sent,attempt 6
+CL-2026-001373,9,2026-12-18T17:06:23,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001373,10,2026-12-18T17:06:23,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001373,11,2026-12-18T17:06:24,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001373,12,2026-12-18T17:06:25,WORK,order.started,Applied,The team started work
+CL-2026-001373,13,2026-12-18T17:06:26,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001373,14,2026-12-18T17:06:27,WORK,order.completed,Applied,The team finished the work
+CL-2026-001373,15,2026-12-18T17:06:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001374,1,2026-12-17T17:05:13,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001374,2,2026-12-17T17:05:13,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001370, reported earlier"
+CL-2026-001374,3,2026-12-17T17:05:13,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001374,4,2026-12-17T17:05:17,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001370
+CL-2026-001374,5,2026-12-17T17:05:17,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001375,1,2026-12-09T17:05:14,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001375,2,2026-12-09T17:05:14,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001375,3,2026-12-09T17:05:14,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001375,4,2026-12-09T17:05:16,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001375,5,2026-12-09T17:05:20,CIVICLOOP,send to WORK: create_order,Retry,"attempt 3, The system answered 503"
+CL-2026-001375,6,2026-12-09T17:05:28,CIVICLOOP,send to WORK: create_order,Sent,attempt 4
+CL-2026-001375,7,2026-12-09T17:05:28,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001375,8,2026-12-09T17:05:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001375,9,2026-12-09T17:05:29,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001375,10,2026-12-09T17:05:30,WORK,order.started,Applied,The team started work
+CL-2026-001375,11,2026-12-09T17:05:30,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001375,12,2026-12-09T17:05:32,WORK,order.completed,Applied,The team finished the work
+CL-2026-001375,13,2026-12-09T17:05:32,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001376,1,2026-12-09T17:05:15,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001376,2,2026-12-09T17:05:15,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001376,3,2026-12-09T17:05:15,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001376,4,2026-12-09T17:05:17,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001376,5,2026-12-09T17:05:21,CIVICLOOP,send to WORK: create_order,Retry,"attempt 3, The system answered 503"
+CL-2026-001376,6,2026-12-09T17:05:28,CIVICLOOP,send to WORK: create_order,Sent,attempt 4
+CL-2026-001376,7,2026-12-09T17:05:28,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001376,8,2026-12-09T17:05:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001376,9,2026-12-09T17:05:29,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001376,10,2026-12-09T17:05:30,WORK,order.started,Applied,The team started work
+CL-2026-001376,11,2026-12-09T17:05:30,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001376,12,2026-12-09T17:05:31,WORK,order.completed,Applied,The team finished the work
+CL-2026-001376,13,2026-12-09T17:05:32,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001377,1,2026-12-09T17:05:16,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001377,2,2026-12-09T17:05:16,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001377,3,2026-12-09T17:05:16,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001377,4,2026-12-09T17:05:19,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001377,5,2026-12-09T17:05:22,CIVICLOOP,send to WORK: create_order,Retry,"attempt 3, The system answered 503"
+CL-2026-001377,6,2026-12-09T17:05:28,CIVICLOOP,send to WORK: create_order,Sent,attempt 4
+CL-2026-001377,7,2026-12-09T17:05:28,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001377,8,2026-12-09T17:05:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001377,9,2026-12-09T17:05:30,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001377,10,2026-12-09T17:05:31,WORK,order.started,Applied,The team started work
+CL-2026-001377,11,2026-12-09T17:05:31,CIVICLOOP,send to CRM: update_case,Parked,"attempt 1, The system refused the data (400): [{""errorCode"":""INVALID_FIELD"",""message"":""No such column 'CivicLoop_Outcome__c' on sobject of type Case""}]"
+CL-2026-001377,12,2026-12-09T17:05:32,WORK,order.completed,Applied,The team finished the work
+CL-2026-001378,1,2026-12-14T17:05:17,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001378,2,2026-12-14T17:05:17,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001378,3,2026-12-14T17:05:17,CIVICLOOP,send to CRM: update_case,Retry,"attempt 1, The system answered 504"
+CL-2026-001378,4,2026-12-14T17:05:19,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001378,5,2026-12-14T17:05:20,CIVICLOOP,send to CRM: update_case,Sent,attempt 2
+CL-2026-001378,6,2026-12-14T17:05:23,CIVICLOOP,send to WORK: create_order,Sent,attempt 3
+CL-2026-001378,7,2026-12-14T17:05:23,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001378,8,2026-12-14T17:05:23,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001378,9,2026-12-14T17:05:25,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001378,10,2026-12-14T17:05:26,WORK,order.started,Applied,The team started work
+CL-2026-001378,11,2026-12-14T17:05:26,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001378,12,2026-12-14T17:05:27,WORK,order.completed,Applied,The team finished the work
+CL-2026-001378,13,2026-12-14T17:05:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001379,1,2026-12-12T17:05:18,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001379,2,2026-12-12T17:05:18,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001379,3,2026-12-12T17:05:18,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001379,4,2026-12-12T17:05:21,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001379,5,2026-12-12T17:05:24,CIVICLOOP,send to WORK: create_order,Sent,attempt 3
+CL-2026-001379,6,2026-12-12T17:05:24,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001379,7,2026-12-12T17:05:24,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001379,8,2026-12-12T17:05:25,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001379,9,2026-12-12T17:05:27,WORK,order.started,Applied,The team started work
+CL-2026-001379,10,2026-12-12T17:05:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001379,11,2026-12-12T17:05:28,WORK,order.completed,Applied,The team finished the work
+CL-2026-001379,12,2026-12-12T17:05:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001380,1,2026-12-09T17:05:19,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001380,2,2026-12-09T17:05:19,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001380,3,2026-12-09T17:05:19,CIVICLOOP,send to CRM: update_case,Retry,"attempt 1, The system answered 504"
+CL-2026-001380,4,2026-12-09T17:05:21,CIVICLOOP,send to WORK: create_order,Retry,"attempt 2, The system answered 503"
+CL-2026-001380,5,2026-12-09T17:05:22,CIVICLOOP,send to CRM: update_case,Sent,attempt 2
+CL-2026-001380,6,2026-12-09T17:05:25,CIVICLOOP,send to WORK: create_order,Sent,attempt 3
+CL-2026-001380,7,2026-12-09T17:05:25,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001380,8,2026-12-09T17:05:25,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001380,9,2026-12-09T17:05:26,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001380,10,2026-12-09T17:05:29,WORK,order.started,Applied,The team started work
+CL-2026-001380,11,2026-12-09T17:05:29,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001380,12,2026-12-09T17:05:32,WORK,order.completed,Applied,The team finished the work
+CL-2026-001380,13,2026-12-09T17:05:32,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001381,1,2026-12-13T17:05:20,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001381,2,2026-12-13T17:05:20,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001381,3,2026-12-13T17:05:20,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001381,4,2026-12-13T17:05:23,CIVICLOOP,send to WORK: create_order,Sent,attempt 2
+CL-2026-001381,5,2026-12-13T17:05:23,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001381,6,2026-12-13T17:05:23,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001381,7,2026-12-13T17:05:24,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001381,8,2026-12-13T17:05:25,WORK,order.started,Applied,The team started work
+CL-2026-001381,9,2026-12-13T17:05:25,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001381,10,2026-12-13T17:05:26,WORK,order.completed,Applied,The team finished the work
+CL-2026-001381,11,2026-12-13T17:05:26,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001382,1,2026-12-13T17:05:21,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001382,2,2026-12-13T17:05:21,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, The system answered 503"
+CL-2026-001382,3,2026-12-13T17:05:21,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001382,4,2026-12-13T17:05:23,CIVICLOOP,send to WORK: create_order,Sent,attempt 2
+CL-2026-001382,5,2026-12-13T17:05:23,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001382,6,2026-12-13T17:05:23,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001382,7,2026-12-13T17:05:24,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001382,8,2026-12-13T17:05:25,WORK,order.started,Applied,The team started work
+CL-2026-001382,9,2026-12-13T17:05:25,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001382,10,2026-12-13T17:05:26,WORK,order.completed,Applied,The team finished the work
+CL-2026-001382,11,2026-12-13T17:05:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001383,1,2026-12-19T17:05:22,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001383,2,2026-12-19T17:05:22,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001380, reported earlier"
+CL-2026-001383,3,2026-12-19T17:05:22,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001383,4,2026-12-19T17:05:32,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001380
+CL-2026-001383,5,2026-12-19T17:05:32,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001384,1,2026-12-08T17:05:22,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001384,2,2026-12-08T17:05:22,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001384,3,2026-12-08T17:05:22,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001384,4,2026-12-08T17:05:22,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001384,5,2026-12-08T17:05:22,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001384,6,2026-12-08T17:05:23,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001384,7,2026-12-08T17:05:24,WORK,order.started,Applied,The team started work
+CL-2026-001384,8,2026-12-08T17:05:25,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001384,9,2026-12-08T17:05:26,WORK,order.cancelled,Applied,The team closed the request without doing the work
+CL-2026-001384,10,2026-12-08T17:05:26,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001385,1,2026-12-16T17:05:23,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001385,2,2026-12-16T17:05:23,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001385,3,2026-12-16T17:05:23,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001385,4,2026-12-16T17:05:23,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001385,5,2026-12-16T17:05:23,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001385,6,2026-12-16T17:05:24,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001385,7,2026-12-16T17:05:25,WORK,order.wrong_division,Applied,"Moved to another team: Water on the road, not a missed collection"
+CL-2026-001385,8,2026-12-16T17:05:26,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001385,9,2026-12-16T17:05:26,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001385,10,2026-12-16T17:05:26,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001385,11,2026-12-16T17:05:27,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001385,12,2026-12-16T17:05:27,WORK,order.started,"Kept, not applied",This work order was replaced when the request moved to another team
+CL-2026-001385,13,2026-12-16T17:05:28,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001385,14,2026-12-16T17:05:28,WORK,order.started,Applied,The team started work
+CL-2026-001385,15,2026-12-16T17:05:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001385,16,2026-12-16T17:05:29,WORK,order.completed,Applied,The team finished the work
+CL-2026-001385,17,2026-12-16T17:05:29,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001386,1,2026-12-10T17:05:24,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001386,2,2026-12-10T17:05:24,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001386,3,2026-12-10T17:05:24,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001386,4,2026-12-10T17:05:24,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001386,5,2026-12-10T17:05:24,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001386,6,2026-12-10T17:05:25,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001386,7,2026-12-10T17:05:26,WORK,order.started,Applied,The team started work
+CL-2026-001386,8,2026-12-10T17:05:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001386,9,2026-12-10T17:05:28,WORK,order.completed,Applied,The team finished the work
+CL-2026-001386,10,2026-12-10T17:05:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001387,1,2026-12-16T17:05:25,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001387,2,2026-12-16T17:05:25,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001387,3,2026-12-16T17:05:25,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001387,4,2026-12-16T17:05:25,CIVICLOOP,send to CRM: update_case,Parked,"attempt 1, The system refused the data (400): [{""errorCode"":""INVALID_FIELD"",""message"":""No such column 'CivicLoop_Outcome__c' on sobject of type Case""}]"
+CL-2026-001387,5,2026-12-16T17:05:26,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001387,6,2026-12-16T17:05:27,WORK,order.started,Applied,The team started work
+CL-2026-001387,7,2026-12-16T17:05:28,WORK,order.completed,Applied,The team finished the work
+CL-2026-001388,1,2026-12-17T17:05:26,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001388,2,2026-12-17T17:05:26,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001388,3,2026-12-17T17:05:26,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001388,4,2026-12-17T17:05:26,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001388,5,2026-12-17T17:05:26,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001388,6,2026-12-17T17:05:27,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001388,7,2026-12-17T17:05:28,WORK,order.started,Applied,The team started work
+CL-2026-001388,8,2026-12-17T17:05:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001388,9,2026-12-17T17:05:29,WORK,order.completed,Applied,The team finished the work
+CL-2026-001388,10,2026-12-17T17:05:30,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001389,1,2026-12-07T17:05:27,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001389,2,2026-12-07T17:05:27,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001389,3,2026-12-07T17:05:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001389,4,2026-12-07T17:05:27,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001389,5,2026-12-07T17:05:27,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001389,6,2026-12-07T17:05:28,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001389,7,2026-12-07T17:05:31,WORK,order.started,Applied,The team started work
+CL-2026-001389,8,2026-12-07T17:05:31,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001389,9,2026-12-07T17:05:34,WORK,order.completed,Applied,The team finished the work
+CL-2026-001389,10,2026-12-07T17:05:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001390,1,2026-12-14T17:05:28,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001390,2,2026-12-14T17:05:28,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001390,3,2026-12-14T17:05:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001390,4,2026-12-14T17:05:28,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001390,5,2026-12-14T17:05:28,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001390,6,2026-12-14T17:05:29,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001390,7,2026-12-14T17:05:32,WORK,order.started,Applied,The team started work
+CL-2026-001390,8,2026-12-14T17:05:32,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001390,9,2026-12-14T17:05:35,WORK,order.completed,Applied,The team finished the work
+CL-2026-001390,10,2026-12-14T17:05:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001391,1,2026-12-20T17:05:29,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001391,2,2026-12-20T17:05:29,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001391,3,2026-12-20T17:05:29,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001391,4,2026-12-20T17:05:29,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001391,5,2026-12-20T17:05:29,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001391,6,2026-12-20T17:05:30,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001391,7,2026-12-20T17:05:31,WORK,order.wrong_division,Applied,"Moved to another team: Water on the road, not a missed collection"
+CL-2026-001391,8,2026-12-20T17:05:32,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001391,9,2026-12-20T17:05:32,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001391,10,2026-12-20T17:05:32,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001391,11,2026-12-20T17:05:33,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001391,12,2026-12-20T17:05:33,WORK,order.started,"Kept, not applied",This work order was replaced when the request moved to another team
+CL-2026-001391,13,2026-12-20T17:05:34,CIVICLOOP,send to WORK: cancel_order,Sent,attempt 1
+CL-2026-001391,14,2026-12-20T17:05:34,WORK,order.started,Applied,The team started work
+CL-2026-001391,15,2026-12-20T17:05:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001391,16,2026-12-20T17:05:35,WORK,order.completed,Applied,The team finished the work
+CL-2026-001391,17,2026-12-20T17:05:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001392,1,2026-12-20T17:05:30,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001392,2,2026-12-20T17:05:30,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001389, reported earlier"
+CL-2026-001392,3,2026-12-20T17:05:30,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001392,4,2026-12-20T17:05:34,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001389
+CL-2026-001392,5,2026-12-20T17:05:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001393,1,2026-12-10T17:05:30,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001393,2,2026-12-10T17:05:30,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001393,3,2026-12-10T17:05:30,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001393,4,2026-12-10T17:05:30,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001393,5,2026-12-10T17:05:30,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001393,6,2026-12-10T17:05:31,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001393,7,2026-12-10T17:05:32,WORK,order.started,Applied,The team started work
+CL-2026-001393,8,2026-12-10T17:05:33,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001393,9,2026-12-10T17:05:34,WORK,order.completed,Applied,The team finished the work
+CL-2026-001393,10,2026-12-10T17:05:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001394,1,2026-12-13T17:05:31,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001394,2,2026-12-13T17:05:31,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001390, reported earlier"
+CL-2026-001394,3,2026-12-13T17:05:31,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001394,4,2026-12-13T17:05:35,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001390
+CL-2026-001394,5,2026-12-13T17:05:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001395,1,2026-12-13T17:05:31,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001395,2,2026-12-13T17:05:31,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001395,3,2026-12-13T17:05:31,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001395,4,2026-12-13T17:05:31,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001395,5,2026-12-13T17:05:31,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001395,6,2026-12-13T17:05:32,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001395,7,2026-12-13T17:05:35,WORK,order.started,Applied,The team started work
+CL-2026-001395,8,2026-12-13T17:05:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001395,9,2026-12-13T17:05:38,WORK,order.completed,Applied,The team finished the work
+CL-2026-001395,10,2026-12-13T17:05:38,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001396,1,2026-12-09T17:05:32,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001396,2,2026-12-09T17:05:32,CIVICLOOP,send to WORK: create_order,Retry,"attempt 1, No reply in time (ReadTimeout)"
+CL-2026-001396,3,2026-12-09T17:05:32,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001396,4,2026-12-09T17:05:40,CIVICLOOP,send to WORK: create_order,Sent,attempt 2
+CL-2026-001396,5,2026-12-09T17:05:40,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001396,6,2026-12-09T17:05:40,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001396,7,2026-12-09T17:05:41,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001396,8,2026-12-09T17:05:42,WORK,order.started,Applied,The team started work
+CL-2026-001396,9,2026-12-09T17:05:42,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001396,10,2026-12-09T17:05:43,WORK,order.completed,Applied,The team finished the work
+CL-2026-001396,11,2026-12-09T17:05:43,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001397,1,2026-12-17T17:05:33,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001397,2,2026-12-17T17:05:33,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001397,3,2026-12-17T17:05:33,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001397,4,2026-12-17T17:05:33,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001397,5,2026-12-17T17:05:33,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001397,6,2026-12-17T17:05:34,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001397,7,2026-12-17T17:05:35,WORK,order.started,Applied,The team started work
+CL-2026-001397,8,2026-12-17T17:05:36,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001397,9,2026-12-17T17:05:37,WORK,order.completed,Applied,The team finished the work
+CL-2026-001397,10,2026-12-17T17:05:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001398,1,2026-12-08T17:05:34,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001398,2,2026-12-08T17:05:34,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001395, reported earlier"
+CL-2026-001398,3,2026-12-08T17:05:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001398,4,2026-12-08T17:05:38,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001395
+CL-2026-001398,5,2026-12-08T17:05:38,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001399,1,2026-12-10T17:05:34,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001399,2,2026-12-10T17:05:34,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001399,3,2026-12-10T17:05:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001399,4,2026-12-10T17:05:34,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001399,5,2026-12-10T17:05:34,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001399,6,2026-12-10T17:05:35,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001399,7,2026-12-10T17:05:38,WORK,order.started,Applied,The team started work
+CL-2026-001399,8,2026-12-10T17:05:38,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001399,9,2026-12-10T17:05:41,WORK,order.completed,Applied,The team finished the work
+CL-2026-001399,10,2026-12-10T17:05:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001400,1,2026-12-14T17:05:35,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001400,2,2026-12-14T17:05:35,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001400,3,2026-12-14T17:05:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001400,4,2026-12-14T17:05:35,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001400,5,2026-12-14T17:05:35,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001400,6,2026-12-14T17:05:36,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001400,7,2026-12-14T17:05:39,WORK,order.started,Applied,The team started work
+CL-2026-001400,8,2026-12-14T17:05:39,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001400,9,2026-12-14T17:05:42,WORK,order.completed,Applied,The team finished the work
+CL-2026-001400,10,2026-12-14T17:05:42,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001401,1,2026-12-16T17:05:36,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001401,2,2026-12-16T17:05:36,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001401,3,2026-12-16T17:05:36,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001401,4,2026-12-16T17:05:36,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001401,5,2026-12-16T17:05:36,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001401,6,2026-12-16T17:05:37,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001401,7,2026-12-16T17:05:38,WORK,order.started,Applied,The team started work
+CL-2026-001401,8,2026-12-16T17:05:38,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001401,9,2026-12-16T17:05:39,WORK,order.completed,Applied,The team finished the work
+CL-2026-001401,10,2026-12-16T17:05:40,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001402,1,2026-12-10T17:05:37,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001402,2,2026-12-10T17:05:37,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001399, reported earlier"
+CL-2026-001402,3,2026-12-10T17:05:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001402,4,2026-12-10T17:05:41,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001399
+CL-2026-001402,5,2026-12-10T17:05:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001403,1,2026-12-10T17:05:37,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001403,2,2026-12-10T17:05:37,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001403,3,2026-12-10T17:05:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001403,4,2026-12-10T17:05:37,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001403,5,2026-12-10T17:05:37,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001403,6,2026-12-10T17:05:38,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001403,7,2026-12-10T17:05:39,WORK,order.started,Applied,The team started work
+CL-2026-001403,8,2026-12-10T17:05:39,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001403,9,2026-12-10T17:05:40,WORK,order.completed,Applied,The team finished the work
+CL-2026-001403,10,2026-12-10T17:05:41,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001404,1,2026-12-15T17:05:38,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001404,2,2026-12-15T17:05:38,CIVICLOOP,request.linked,Applied,"Same problem as CL-2026-001400, reported earlier"
+CL-2026-001404,3,2026-12-15T17:05:38,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001404,4,2026-12-15T17:05:42,CIVICLOOP,linked.closed,Applied,Closed with CL-2026-001400
+CL-2026-001404,5,2026-12-15T17:05:42,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001405,1,2026-12-19T17:05:38,CRM,case.created,Applied,A resident reported a problem
+CL-2026-001405,2,2026-12-19T17:05:38,CIVICLOOP,send to WORK: create_order,Sent,attempt 1
+CL-2026-001405,3,2026-12-19T17:05:38,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001405,4,2026-12-19T17:05:38,CIVICLOOP,order.confirmed,Applied,The team's system received the work order
+CL-2026-001405,5,2026-12-19T17:05:38,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001405,6,2026-12-19T17:05:39,WORK,order.accepted,Applied,The team accepted the work order
+CL-2026-001405,7,2026-12-19T17:05:40,WORK,order.started,Applied,The team started work
+CL-2026-001405,8,2026-12-19T17:05:40,CIVICLOOP,send to CRM: update_case,Sent,attempt 1
+CL-2026-001405,9,2026-12-19T17:05:42,WORK,order.completed,Applied,The team finished the work
+CL-2026-001405,10,2026-12-19T17:05:42,CIVICLOOP,send to CRM: update_case,Sent,attempt 1

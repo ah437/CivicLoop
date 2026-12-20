@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works: CivicLoop 311</title>
+<meta name="description" content="Architecture, promises and limits of the project.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="notice" role="region" aria-label="About this site"><div class="wrap"><p>Independent student project. Not a City of Toronto service. Every request here is simulated.</p></div></div>
+<div class="wrap">
+<header class="top"><a class="brand" href="index.html">CivicLoop 311</a><nav aria-label="Pages"><a href="index.html">Demo</a><a href="outcomes.html">Real outcomes</a><a href="how-it-works.html" aria-current="page">How it works</a><a href="operations.html">Operations</a></nav></header>
+<main id="main">
+<h1>How it works</h1>
+<p class="lede">CivicLoop sits between the system that takes the report and the system that sends the crew. It keeps one reference number and one history while they exchange messages.</p>
+<figure class="diagram"><img src="assets/architecture.svg" alt="A resident’s report goes from Salesforce to the CivicLoop API, into PostgreSQL, through a worker to ServiceNow, and the outcome comes back the same way. Power BI reads reporting views."></figure>
+<div class="prose">
+<h2>What the service promises</h2>
+<ul>
+<li>One reference number, even when the request moves to another team.</li>
+<li>No request closes without a reason the resident can read.</li>
+<li>A message that arrives twice, late or out of order does no harm.</li>
+<li>If a system is down, the message waits and is sent again. After six tries a person is asked to look.</li>
+</ul>
+<h2>What was tested</h2>
+<p>In the main test, 2,000 invented requests went through the service three times. Messages arrived twice and out of order, and 3 in 10 calls failed. No request ended in the wrong state and no work order was created twice. A simple design given the same messages got 419 to 452 requests wrong and created 365 to 403 extra work orders.</p>
+<h2>What is real and what is not</h2>
+<ul>
+<li>Real: the service, its database, its rules, the messages you see, and the city data on the outcomes page.</li>
+<li>Simulated: every request, and the Salesforce and ServiceNow systems. They are stand-ins that copy the calls the service makes.</li>
+<li>Proposed: the business rules. They are this project’s suggestion, not City policy.</li>
+</ul>
+<h2>Read more</h2>
+<p><a href="https://github.com/ah437/CivicLoop">Code, documents and test results on GitHub</a></p>
+</div>
+</main>
+<footer>
+<p>To report a real problem in Toronto, call 311 or use the City’s own website. City data on this site contains information licensed under the Open Government Licence – Toronto and the Open Government Licence – Vancouver.</p>
+</footer>
+</div>
+
+</body>
+</html>

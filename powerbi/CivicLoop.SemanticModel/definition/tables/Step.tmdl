@@ -1,0 +1,52 @@
+/// One row for each step of a request, for the drill-through page
+table Step
+	lineageTag: 6e33600b-ef5c-52d1-84ee-2a2a6def6364
+
+	column Reference
+		dataType: string
+		isHidden
+		lineageTag: 46542bae-397d-515e-a371-40f95912bc94
+		summarizeBy: none
+		sourceColumn: Reference
+
+	column 'Step no'
+		dataType: int64
+		formatString: 0
+		lineageTag: 80835444-f5b2-5f3f-9c05-635cfae78d61
+		summarizeBy: none
+		sourceColumn: Step no
+
+	column At
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn:ss
+		lineageTag: 84d69908-677d-5ba6-8aa4-eb8918aa0501
+		summarizeBy: none
+		sourceColumn: At
+
+	column Source
+		dataType: string
+		lineageTag: a87c3f49-72a6-535f-94a4-127231457cc6
+		summarizeBy: none
+		sourceColumn: Source
+
+	column Step
+		dataType: string
+		lineageTag: df3312d4-0001-52b3-8e18-a1b545ef135d
+		summarizeBy: none
+		sourceColumn: Step
+
+	column Result
+		dataType: string
+		lineageTag: b44d23d7-0cac-5b48-b0bf-633a4503b094
+		summarizeBy: none
+		sourceColumn: Result
+
+	column Detail
+		dataType: string
+		lineageTag: 70ddbe69-9622-53ca-9729-f2251b391c03
+		summarizeBy: none
+		sourceColumn: Detail
+
+	partition Step = m
+		mode: import
+		source = Load("fact_step", {{"reference", type text, "Reference"}, {"step_no", Int64.Type, "Step no"}, {"at", type datetime, "At"}, {"source", type text, "Source"}, {"step", type text, "Step"}, {"result", type text, "Result"}, {"detail", type text, "Detail"}})

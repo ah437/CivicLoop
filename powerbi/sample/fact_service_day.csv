@@ -1,0 +1,4 @@
+date,component,checks,healthy_checks,average_ms
+2026-12-20,Database,12,12,1.3
+2026-12-20,ServiceNow,12,11,3.5
+2026-12-20,Salesforce,12,11,2.3

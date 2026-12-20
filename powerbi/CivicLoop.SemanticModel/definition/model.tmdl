@@ -1,0 +1,30 @@
+model Model
+	culture: en-CA
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-CA
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref expression Source
+ref expression SampleUrl
+ref expression Server
+ref expression Database
+ref expression Load
+
+ref table Measures
+ref table 'Calendar'
+ref table 'System'
+ref table Scenario
+ref table Request
+ref table Message
+ref table Attempt
+ref table Step
+ref table Health
+ref table Incident
+ref table 'Process case'
+ref table 'Test answer'
+ref table 'Page count'
+ref table Decision

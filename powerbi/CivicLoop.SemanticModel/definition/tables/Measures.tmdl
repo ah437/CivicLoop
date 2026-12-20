@@ -1,0 +1,125 @@
+/// All measures, in one place
+table Measures
+	lineageTag: 64987d55-9f6d-5c77-8cbb-e8fe7f09c844
+
+	/// Messages sent to Salesforce or ServiceNow
+	measure 'Messages' = COUNTROWS(Message)
+		formatString: #,0
+		displayFolder: Operations
+		lineageTag: f3c927e7-8cf6-559d-ac5d-c17d218a8982
+
+	/// Sent within 60 seconds of being queued
+	measure 'Sent on time' = SUM(Message[Within target])
+		formatString: #,0
+		displayFolder: Operations
+		lineageTag: ab1dd9c9-9f55-5149-bf63-f158b144157a
+
+	/// Target: 95%. A message that is still waiting or stopped counts as late
+	measure 'On time share' = DIVIDE([Sent on time], [Messages])
+		formatString: 0.0%
+		displayFolder: Operations
+		lineageTag: 94edcc02-d09a-54dc-ab9b-98218235372a
+
+	/// Need a person to look. See the runbook
+	measure 'Stopped messages' = COALESCE([Stopped in a list], 0)
+		formatString: #,0
+		displayFolder: Operations
+		lineageTag: 3f44bdc7-3dd0-59fb-a7e5-f97a41d7d927
+
+	/// Same count, blank instead of zero, so a table shows stopped messages only
+	measure 'Stopped in a list' = CALCULATE([Messages], Message[State] = "PARKED")
+		formatString: #,0
+		displayFolder: Operations
+		lineageTag: 6d7fbd88-82b5-5774-8dbe-6d1fe24b6822
+
+	/// Failed at least once, then arrived without help
+	measure 'Recovered messages' = COALESCE(CALCULATE([Messages], Message[State] = "SENT", Message[Attempts] > 1), 0)
+		formatString: #,0
+		displayFolder: Operations
+		lineageTag: 4394f50b-71b2-52cc-a982-500aa733747b
+
+	/// Tries that did not work, including those that were tried again
+	measure 'Failed attempts' = CALCULATE(COUNTROWS(Attempt), Attempt[Result] <> "SENT")
+		formatString: #,0
+		displayFolder: Operations
+		lineageTag: 9c8bb55f-5384-57e3-882a-4d239f71612d
+
+	/// 95% of sent messages took this many seconds or fewer
+	measure '95 percent sent within (s)' = PERCENTILEX.INC(FILTER(Message, NOT ISBLANK(Message[Seconds to send])), Message[Seconds to send], 0.95)
+		formatString: 0.0
+		displayFolder: Operations
+		lineageTag: 61887821-ac20-5a97-b169-80d9a6515ce6
+
+	/// Share of health checks that passed
+	measure 'Uptime share' = DIVIDE(SUM(Health[Healthy checks]), SUM(Health[Checks]))
+		formatString: 0.0%
+		displayFolder: Operations
+		lineageTag: d915021d-9cca-5f07-93ab-fbc4087cf024
+
+	/// Answers given in usability sessions
+	measure 'Answers' = COALESCE(COUNTROWS('Test answer'), 0)
+		formatString: #,0
+		displayFolder: Product
+		lineageTag: c590db89-0894-517d-8ef9-d53ee7af00aa
+
+	/// Main measure: the person could say what happened and what to do next
+	measure 'Understood' = CALCULATE([Answers], 'Test answer'[Answer] = "CORRECT")
+		formatString: #,0
+		displayFolder: Product
+		lineageTag: b0fc9a39-072d-52e6-91a8-ea33a7a186b9
+
+	/// Warning measure: worse than not knowing
+	measure 'Confident but wrong' = CALCULATE([Answers], 'Test answer'[Answer] = "CONFIDENT_WRONG")
+		formatString: #,0
+		displayFolder: Product
+		lineageTag: b46aeaec-4277-5973-8720-7407d54a4d53
+
+	/// Shown as a count because the groups are small
+	measure 'Understood, of all answers' = [Understood] & " of " & [Answers]
+		displayFolder: Product
+		lineageTag: 5bde9ee4-946b-5e29-9130-9bac4eccc8ba
+
+	/// Shown as a count because the groups are small
+	measure 'Confident but wrong, of all answers' = [Confident but wrong] & " of " & [Answers]
+		displayFolder: Product
+		lineageTag: 931d7ac9-acd1-56af-ae53-7bf893740498
+
+	/// Turns to Real sessions only when no SAMPLE rows are in view
+	measure 'Where the answers come from' = IF(CALCULATE([Answers], 'Test answer'[Data class] = "SAMPLE") > 0, "SAMPLE", IF([Answers] = 0, "No sessions yet", "Real sessions"))
+		displayFolder: Product
+		lineageTag: 1eb0cee1-f3cd-56e6-bed1-c82d5c00ab36
+
+	/// From the website. Counts only
+	measure 'Demos finished' = COALESCE(CALCULATE(SUM('Page count'[N]), 'Page count'[Event] = "DEMO_FINISHED"), 0)
+		formatString: #,0
+		displayFolder: Product
+		lineageTag: 02b4112e-b627-59d5-9085-46325b76d3a7
+
+	/// Invented cases
+	measure 'Cases' = COUNTROWS('Process case')
+		formatString: #,0
+		displayFolder: Process
+		lineageTag: b725f020-9692-5f20-ae9d-a41b03771962
+
+	/// The resident could follow one number from start to end
+	measure 'Kept one reference' = SUM('Process case'[Reference kept])
+		formatString: #,0
+		displayFolder: Process
+		lineageTag: 11c5a774-8156-59d9-850f-32ace70b21e5
+
+	/// The resident was told why the request closed
+	measure 'Told the reason' = SUM('Process case'[Reason given])
+		formatString: #,0
+		displayFolder: Process
+		lineageTag: 27ab256c-d20f-5c52-8d98-6f9743e438f9
+
+	column Placeholder
+		dataType: int64
+		isHidden
+		lineageTag: 457b19b6-41a3-5fd5-9178-729f744c6afa
+		summarizeBy: none
+		sourceColumn: Placeholder
+
+	partition Measures = m
+		mode: import
+		source = #table(type table [Placeholder = Int64.Type], {})

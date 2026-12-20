@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CivicLoop_Outcome_Required</fullName>
+    <active>true</active>
+    <description>BR-02: a CivicLoop case cannot close without an outcome</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(CivicLoop_Reference__c)), ISPICKVAL(Status, "Closed"), ISBLANK(CivicLoop_Outcome__c))</errorConditionFormula>
+    <errorMessage>A closed case needs an outcome</errorMessage>
+</ValidationRule>

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "CivicLoop"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "27ed09c7-3281-5ac4-92f1-7713f81e848d"
+  }
+}

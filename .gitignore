@@ -1,0 +1,16 @@
+__pycache__/
+*.egg-info/
+.venv/
+.env
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+/simulators.db*
+/data/raw/
+/backups/
+node_modules/
+/test-results/
+*.pbi/
+.DS_Store

@@ -1,0 +1,52 @@
+/// Answers from usability sessions. SAMPLE rows are invented
+table 'Test answer'
+	lineageTag: 6cbae348-f912-50a9-bf58-3d93189abb1c
+
+	column Round
+		dataType: int64
+		formatString: 0
+		lineageTag: 88f21f39-d352-5367-b83f-b61e98947ea3
+		summarizeBy: none
+		sourceColumn: Round
+
+	column Participant
+		dataType: string
+		lineageTag: 11d9ee1d-71ef-5c9c-8adb-61b74777a8a2
+		summarizeBy: none
+		sourceColumn: Participant
+
+	column 'Scenario key'
+		dataType: string
+		isHidden
+		lineageTag: 5cba3fa8-6b3a-5eb5-921d-8cfd470df82f
+		summarizeBy: none
+		sourceColumn: Scenario key
+
+	column 'Wording version'
+		dataType: string
+		lineageTag: 47e63bb2-941e-5cb4-b083-b07792076679
+		summarizeBy: none
+		sourceColumn: Wording version
+
+	column Answer
+		dataType: string
+		lineageTag: a620ddc1-ad5f-543a-83e2-ee3464501565
+		summarizeBy: none
+		sourceColumn: Answer
+
+	column Seconds
+		dataType: int64
+		formatString: 0
+		lineageTag: 66c982b6-d4c4-530d-b578-771930c91199
+		summarizeBy: none
+		sourceColumn: Seconds
+
+	column 'Data class'
+		dataType: string
+		lineageTag: df943424-dd25-514c-a310-91e4c685cd95
+		summarizeBy: none
+		sourceColumn: Data class
+
+	partition 'Test answer' = m
+		mode: import
+		source = Load("fact_test_answer", {{"round", Int64.Type, "Round"}, {"participant", type text, "Participant"}, {"scenario_key", type text, "Scenario key"}, {"wording_version", type text, "Wording version"}, {"answer", type text, "Answer"}, {"seconds", Int64.Type, "Seconds"}, {"data_class", type text, "Data class"}})
