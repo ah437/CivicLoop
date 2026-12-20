@@ -2,14 +2,12 @@
 import io
 import json
 import pathlib
-import sys
 import tempfile
 import unittest
 import zipfile
 
-sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / "pipeline"))
-import clean
-import snapshot
+from civicloop.opendata import toronto_clean as clean
+from civicloop.opendata import toronto_snapshot as snapshot
 
 HEAD = ("Creation Date,Status,First 3 Chars of Postal Code,Intersection Street 1,"
         "Intersection Street 2,Ward,Service Request Type,Division,Section\r\n")
@@ -89,7 +87,7 @@ class Snapshot(unittest.TestCase):
                 {"name": "311 Service Requests 2026", "format": "ZIP", "url": (d / "sr2026.zip").as_uri()},
                 {"name": "readme", "format": "XLSX", "url": "unused"}]}}
             (d / "api.json").write_text(json.dumps(api))
-            args = dict(years={2026}, out=d / "out", api=(d / "api.json").as_uri())
+            args = {"years": {2026}, "out": d / "out", "api": (d / "api.json").as_uri()}
             self.assertEqual(snapshot.run(today="2026-02-12", **args), ["sr2026_2026-02-12.zip"])
             self.assertEqual(snapshot.run(today="2026-03-12", **args), [])
             good, bad = clean.run(d / "out" / "sr2026_2026-02-12.zip", d / "c.csv", max_rejected=0.5)

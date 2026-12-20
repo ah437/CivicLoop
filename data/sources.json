@@ -1,0 +1,26 @@
+[
+ {
+  "city": "Toronto",
+  "file": "toronto_2025.csv",
+  "original_file": "SR2025.csv (City of Toronto, file state of February 2026)",
+  "original_sha256": "cfe7d6b18bc9036aa48b8bb8275f161638fd1ca61abae18870a10d9f65648fe6",
+  "rows": 500269,
+  "rejected": 0,
+  "sha256": "34f6e62f9746c57c2dcac46194f89067cd80a4572068a9f3b12a3b69fb61021b",
+  "dataset": "https://open.toronto.ca/dataset/311-service-requests-customer-initiated/",
+  "licence": "Contains information licensed under the Open Government Licence - Toronto",
+  "provenance": "Real public data: every 2025 row of the City's customer-initiated request file. The file came from two independent public copies on GitHub with identical bytes, not straight from the City's site."
+ },
+ {
+  "city": "Vancouver",
+  "file": "vancouver_sample.csv",
+  "original_file": "raw_311.csv (10,000-row extract, requests opened Nov 2023 to Jul 2024)",
+  "original_sha256": "b5034392f400e850e3c8c79770960a13bb07e33b33aa86cedadc42f43b13ffec",
+  "rows": 10000,
+  "rejected": 0,
+  "sha256": "5af7f945141eb4563239730f975b5237a98d191ea720a5c0c243a1c84b44dd4c",
+  "dataset": "https://opendata.vancouver.ca/explore/dataset/3-1-1-service-requests/",
+  "licence": "Contains information licensed under the Open Government Licence - Vancouver",
+  "provenance": "Real public data, but only a 10,000-row extract published in a student repository on GitHub. Use it to see which closing reasons Vancouver publishes, not to measure how common they are."
+ }
+]

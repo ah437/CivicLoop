@@ -65,7 +65,10 @@ def clean_rows(text, snapshot_date):
 
 def run(zip_path, out_path, max_rejected=MAX_REJECTED):
     zip_path = pathlib.Path(zip_path)
-    snapshot_date = re.search(r"(\d{4}-\d{2}-\d{2})", zip_path.name)[1]
+    found = re.search(r"(\d{4}-\d{2}-\d{2})", zip_path.name)
+    if not found:
+        raise ValueError(f"{zip_path.name} has no date in its name")
+    snapshot_date = found[1]
     with zipfile.ZipFile(zip_path) as z:
         member = next(n for n in z.namelist() if n.lower().endswith(".csv"))
         text = z.read(member).decode("cp1252")

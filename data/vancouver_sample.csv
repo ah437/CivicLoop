@@ -1,0 +1,616 @@
+division,request_type,status,closure_reason,requests
+311 Contact Centre,City Services Feedback Case,Close,Alternate Service Required,4
+311 Contact Centre,City Services Feedback Case,Close,Assigned to inspector,4
+311 Contact Centre,City Services Feedback Case,Close,Closed automatically and sent to service group,39
+311 Contact Centre,City Services Feedback Case,Close,Further action has been planned,9
+311 Contact Centre,City Services Feedback Case,Close,Insufficient info,3
+311 Contact Centre,City Services Feedback Case,Close,Issue not found or inaccessible,3
+311 Contact Centre,City Services Feedback Case,Close,Not a city provided service / jurisdiction,2
+311 Contact Centre,City Services Feedback Case,Close,Referred to another service group,17
+311 Contact Centre,City Services Feedback Case,Close,Reviewed and no action planned,41
+311 Contact Centre,City Services Feedback Case,Close,Service provided,135
+311 Contact Centre,City Services Feedback Case,Open,N/A,7
+311 Contact Centre,Emergency Referral Tracking Report Case,Close,Closed automatically and sent to service group,70
+311 Contact Centre,Employee Feedback Case,Close,Closed automatically and sent to service group,27
+311 Contact Centre,Employee Feedback Case,Close,Referred to another service group,2
+311 Contact Centre,Employee Feedback Case,Close,Reviewed and no action planned,1
+311 Contact Centre,Employee Feedback Case,Close,Service provided,3
+311 Contact Centre,General Feedback Case,Close,Alternate Service Required,15
+311 Contact Centre,General Feedback Case,Close,Assigned to inspector,2
+311 Contact Centre,General Feedback Case,Close,Closed automatically and sent to service group,4
+311 Contact Centre,General Feedback Case,Close,Customer unreachable,2
+311 Contact Centre,General Feedback Case,Close,Further action has been planned,12
+311 Contact Centre,General Feedback Case,Close,Insufficient info,18
+311 Contact Centre,General Feedback Case,Close,Not a city provided service / jurisdiction,13
+311 Contact Centre,General Feedback Case,Close,Outside of Parameters (Sanitation),1
+311 Contact Centre,General Feedback Case,Close,Referred to another service group,43
+311 Contact Centre,General Feedback Case,Close,Reviewed and no action planned,9
+311 Contact Centre,General Feedback Case,Close,Service provided,64
+311 Contact Centre,General Feedback Case,Open,Alternate Service Required,1
+311 Contact Centre,General Feedback Case,Open,N/A,1
+311 Contact Centre,Van311 Feedback Case,Close,Alternate Service Required,1
+311 Contact Centre,Van311 Feedback Case,Close,Reviewed and no action planned,7
+311 Contact Centre,Van311 Feedback Case,Close,Service provided,13
+311 Contact Centre,Van311 Feedback Case,Open,N/A,2
+311 Contact Centre,Website Feedback Case,Close,Insufficient info,2
+311 Contact Centre,Website Feedback Case,Close,Referred to another service group,2
+311 Contact Centre,Website Feedback Case,Close,Reviewed and no action planned,1
+311 Contact Centre,Website Feedback Case,Close,Service provided,1
+ACCS - Social Policy,Accessibility Feedback Case,Close,Alternate Service Required,1
+ACCS - Social Policy,Accessibility Feedback Case,Close,Closed automatically and sent to service group,1
+ACCS - Social Policy,Accessibility Feedback Case,Close,Not a city provided service / jurisdiction,1
+ACCS - Social Policy,Accessibility Feedback Case,Close,Referred to another service group,4
+ACCS - Social Policy,Accessibility Feedback Case,Close,Reviewed and no action planned,2
+ACCS - Social Policy,Accessibility Feedback Case,Close,Service provided,1
+ACCS - Social Policy,Accessibility Feedback Case,Open,N/A,2
+ACCS - Social Policy,Needle Clean Up Case,Close,Closed automatically and sent to service group,24
+CMO - Business and Election Services,Election Inquiry Case,Close,Service provided,1
+CMO - Business and Election Services,Mayor and Council Feedback Case,Close,Alternate Service Required,3
+CMO - Business and Election Services,Mayor and Council Feedback Case,Close,Closed automatically and sent to service group,1
+CMO - Business and Election Services,Mayor and Council Feedback Case,Close,Further action has been planned,3
+CMO - Business and Election Services,Mayor and Council Feedback Case,Close,Referred to another service group,2
+CMO - Business and Election Services,Mayor and Council Feedback Case,Close,Reviewed and no action planned,373
+CMO - Business and Election Services,Mayor and Council Feedback Case,Close,Service provided,262
+CMO - City Manager's Office,City Manager Feedback Case,Close,Service provided,1
+CMO - Council Operations,Public Hearing Feedback Case,Close,Alternate Service Required,7
+CMO - Council Operations,Public Hearing Feedback Case,Close,Insufficient info,1
+CMO - Council Operations,Public Hearing Feedback Case,Close,Referred to another service group,1
+CMO - Council Operations,Public Hearing Feedback Case,Close,Service provided,86
+DBL - Animal Services,Animal Concern Case,Close,Alternate Service Required,4
+DBL - Animal Services,Animal Concern Case,Close,Dispatched to Crew,84
+DBL - Animal Services,Animal Concern Case,Close,Further action has been planned,37
+DBL - Animal Services,Animal Concern Case,Close,Not a city provided service / jurisdiction,1
+DBL - Animal Services,Animal Concern Case,Close,Referred to another service group,1
+DBL - Animal Services,Animal Concern Case,Close,Service provided,14
+DBL - Animal Services,Animal Services Inquiry Case,Close,Alternate Service Required,1
+DBL - Animal Services,Animal Services Inquiry Case,Close,Closed automatically and sent to service group,2
+DBL - Animal Services,Animal Services Inquiry Case,Close,Dispatched to Crew,3
+DBL - Animal Services,Animal Services Inquiry Case,Close,Further action has been planned,4
+DBL - Animal Services,Animal Services Inquiry Case,Close,Insufficient info,1
+DBL - Animal Services,Animal Services Inquiry Case,Close,Not a city provided service / jurisdiction,2
+DBL - Animal Services,Animal Services Inquiry Case,Close,Service provided,18
+DBL - Animal Services,Dog Licence Case,Close,Service provided,103
+DBL - Animal Services,Feeding Wildlife Case,Close,Dispatched to Crew,2
+DBL - Animal Services,Feeding Wildlife Case,Close,Service provided,1
+DBL - Animal Services,Lost Pets Case,Close,Dispatched to Crew,2
+DBL - Animal Services,Lost Pets Case,Close,Issue not found or inaccessible,1
+DBL - Animal Services,Lost Pets Case,Close,Service provided,19
+DBL - Arboriculture Inspection,Private Property Tree Removal Concern Case,Close,Assigned to inspector,9
+DBL - Arboriculture Inspection,Private Property Tree Removal Concern Case,Close,Reviewed and no action planned,1
+DBL - Building Review Branch,Vancouver Building Bylaw Inquiry Case,Close,Alternate Service Required,1
+DBL - Building Review Branch,Vancouver Building Bylaw Inquiry Case,Close,Assigned to inspector,1
+DBL - Building Review Branch,Vancouver Building Bylaw Inquiry Case,Close,Service provided,9
+DBL - Building and Trades Inspections Clerks,Private Property Construction Concern Case,Close,Assigned to inspector,48
+DBL - Building and Trades Inspections Clerks,Private Property Construction Concern Case,Close,Insufficient info,3
+DBL - Building and Trades Inspections Clerks,Private Property Construction Concern Case,Close,Not a city provided service / jurisdiction,2
+DBL - Building and Trades Inspections Clerks,Private Property Construction Concern Case,Close,Referred to another service group,1
+DBL - Building and Trades Inspections Clerks,Private Property Construction Concern Case,Close,Service provided,1
+DBL - Building and Trades Inspections Clerks,Private Property Construction Noise Case,Close,Alternate Service Required,1
+DBL - Building and Trades Inspections Clerks,Private Property Construction Noise Case,Close,Assigned to inspector,40
+DBL - Building and Trades Inspections Clerks,Private Property Construction Noise Case,Close,Insufficient info,8
+DBL - Building and Trades Inspections Clerks,Private Property Construction Noise Case,Close,Referred to another service group,1
+DBL - Bylaw Administration,Bylaw Compliance and Property Admin Request Case,Close,Assigned to inspector,1
+DBL - Bylaw Administration,Bylaw Compliance and Property Admin Request Case,Close,Customer unreachable,1
+DBL - Bylaw Administration,Bylaw Compliance and Property Admin Request Case,Close,Service provided,4
+DBL - Development Review Branch,Business Patio Inquiry Case,Close,Service provided,4
+DBL - Inspections,On-Duty Inspector Inquiry Case,Close,Alternate Service Required,1
+DBL - Inspections,On-Duty Inspector Inquiry Case,Close,Assigned to inspector,1
+DBL - Inspections,On-Duty Inspector Inquiry Case,Close,Service provided,14
+DBL - Inspections,On-Duty Inspector Inquiry Case,Open,N/A,1
+DBL - Licence Office,Business Licence Change of Use (Five Uses) Case,Close,Insufficient info,1
+DBL - Licence Office,Business Licence Change of Use (Five Uses) Case,Close,Service provided,6
+DBL - Licence Office,Business Licence Request Case,Close,Alternate Service Required,23
+DBL - Licence Office,Business Licence Request Case,Close,Assigned to inspector,5
+DBL - Licence Office,Business Licence Request Case,Close,Further action has been planned,123
+DBL - Licence Office,Business Licence Request Case,Close,Insufficient info,79
+DBL - Licence Office,Business Licence Request Case,Close,Issue not found or inaccessible,6
+DBL - Licence Office,Business Licence Request Case,Close,Reviewed and no action planned,16
+DBL - Licence Office,Business Licence Request Case,Close,Service provided,591
+DBL - Licence Office,Business Licence Request Case,Open,Further action has been planned,1
+DBL - Licence Office,Business Licence Request Case,Open,N/A,1
+DBL - Proactive Enforcement,Short-Term Rental Concern Case,Close,Assigned to inspector,32
+DBL - Proactive Enforcement,Short-Term Rental Concern Case,Close,Service provided,5
+DBL - Proactive Enforcement,Short-Term Rental Request Case,Close,Assigned to inspector,6
+DBL - Proactive Enforcement,Short-Term Rental Request Case,Close,Service provided,25
+DBL - Property Use Inspections,Graffiti Removal - Private Property Case,Close,Assigned to inspector,32
+DBL - Property Use Inspections,Noise on Private Property Case,Close,Alternate Service Required,10
+DBL - Property Use Inspections,Noise on Private Property Case,Close,Assigned to inspector,85
+DBL - Property Use Inspections,Noise on Private Property Case,Close,Insufficient info,14
+DBL - Property Use Inspections,Noise on Private Property Case,Close,Not a city provided service / jurisdiction,5
+DBL - Property Use Inspections,Noise on Private Property Case,Close,Reviewed and no action planned,1
+DBL - Property Use Inspections,Noise on Private Property Case,Close,Service provided,3
+DBL - Property Use Inspections,Private Property Concern Case,Close,Alternate Service Required,9
+DBL - Property Use Inspections,Private Property Concern Case,Close,Assigned to inspector,117
+DBL - Property Use Inspections,Private Property Concern Case,Close,Dispatched to Crew,1
+DBL - Property Use Inspections,Private Property Concern Case,Close,Further action has been planned,1
+DBL - Property Use Inspections,Private Property Concern Case,Close,Not a city provided service / jurisdiction,2
+DBL - Property Use Inspections,Private Property Concern Case,Close,Referred to another service group,10
+DBL - Property Use Inspections,Private Property Concern Case,Close,Service provided,3
+DBL - Property Use Inspections,Private Property Inquiry Case,Close,Assigned to inspector,10
+DBL - Property Use Inspections,Private Property Inquiry Case,Close,Dispatched to Crew,1
+DBL - Property Use Inspections,Private Property Inquiry Case,Close,Further action has been planned,1
+DBL - Property Use Inspections,Private Property Inquiry Case,Close,Not a city provided service / jurisdiction,2
+DBL - Property Use Inspections,Private Property Inquiry Case,Close,Referred to another service group,1
+DBL - Property Use Inspections,Private Property Inquiry Case,Close,Service provided,3
+DBL - Property Use Inspections,Private Property Inquiry Case,Open,N/A,1
+DBL - Services Centre,Building and Development Inquiry Case,Close,Alternate Service Required,12
+DBL - Services Centre,Building and Development Inquiry Case,Close,Assigned to inspector,12
+DBL - Services Centre,Building and Development Inquiry Case,Close,Closed automatically and sent to service group,2
+DBL - Services Centre,Building and Development Inquiry Case,Close,Further action has been planned,23
+DBL - Services Centre,Building and Development Inquiry Case,Close,Insufficient info,33
+DBL - Services Centre,Building and Development Inquiry Case,Close,Issue not found or inaccessible,1
+DBL - Services Centre,Building and Development Inquiry Case,Close,Not a city provided service / jurisdiction,2
+DBL - Services Centre,Building and Development Inquiry Case,Close,Referred to another service group,9
+DBL - Services Centre,Building and Development Inquiry Case,Close,Reviewed and no action planned,3
+DBL - Services Centre,Building and Development Inquiry Case,Close,Service provided,889
+DBL - Services Centre,Building and Development Inquiry Case,Open,N/A,2
+DBL - Services Centre,Tenant Improvement Program Request Case,Close,Service provided,1
+ENG - Community Transportation Branch,Gastown Public Space Plan Request Case,Close,Further action has been planned,1
+ENG - Community Transportation Branch,School Traffic Concern Case,Close,Further action has been planned,2
+ENG - Community Transportation Branch,School Traffic Concern Case,Close,Reviewed and no action planned,2
+ENG - Community Transportation Branch,Traffic Calming Case,Close,Further action has been planned,2
+ENG - Community Transportation Branch,Traffic Calming Case,Close,Referred to another service group,1
+ENG - Community Transportation Branch,Traffic Calming Case,Close,Reviewed and no action planned,5
+ENG - Community Transportation Branch,Traffic Calming Case,Close,Service provided,7
+ENG - Development and Major Projects Branch,Engineering Client Services Request Case,Close,Alternate Service Required,2
+ENG - Development and Major Projects Branch,Engineering Client Services Request Case,Close,Assigned to inspector,4
+ENG - Development and Major Projects Branch,Engineering Client Services Request Case,Close,Closed automatically and sent to service group,3
+ENG - Development and Major Projects Branch,Engineering Client Services Request Case,Close,Insufficient info,1
+ENG - Development and Major Projects Branch,Engineering Client Services Request Case,Close,Issue not found or inaccessible,2
+ENG - Development and Major Projects Branch,Engineering Client Services Request Case,Close,Referred to another service group,1
+ENG - Development and Major Projects Branch,Engineering Client Services Request Case,Close,Reviewed and no action planned,1
+ENG - Development and Major Projects Branch,Engineering Client Services Request Case,Close,Service provided,2
+ENG - Development and Major Projects Branch,Unpermitted Construction Container Concern Case,Close,Assigned to inspector,1
+ENG - Film and Special Events Office,Filming Inquiry Case,Close,Service provided,3
+ENG - Film and Special Events Office,Filming Office Request Case,Close,Referred to another service group,1
+ENG - Film and Special Events Office,Special Events Inquiry Case,Close,Referred to another service group,2
+ENG - Film and Special Events Office,Special Events Inquiry Case,Close,Service provided,4
+ENG - Film and Special Events Office,Special Events Office Request Case,Close,Customer unreachable,2
+ENG - Film and Special Events Office,Special Events Office Request Case,Close,Insufficient info,2
+ENG - Film and Special Events Office,Special Events Office Request Case,Close,Not a city provided service / jurisdiction,1
+ENG - Film and Special Events Office,Special Events Office Request Case,Close,Referred to another service group,2
+ENG - Film and Special Events Office,Special Events Office Request Case,Close,Service provided,3
+ENG - Integrated Graffiti Management,Free Paint Voucher Request Case,Close,Closed automatically and sent to service group,4
+ENG - Integrated Graffiti Management,Graffiti Management Program Case,Close,Referred to another service group,1
+ENG - Integrated Graffiti Management,Graffiti Management Program Case,Close,Service provided,1
+ENG - Integrated Graffiti Management,Graffiti Removal - City Property Case,Close,Alternate Service Required,2
+ENG - Integrated Graffiti Management,Graffiti Removal - City Property Case,Close,Assigned to inspector,1
+ENG - Integrated Graffiti Management,Graffiti Removal - City Property Case,Close,Dispatched to Crew,10
+ENG - Integrated Graffiti Management,Graffiti Removal - City Property Case,Close,Issue not found or inaccessible,2
+ENG - Integrated Graffiti Management,Graffiti Removal - City Property Case,Close,Referred to another service group,8
+ENG - Integrated Graffiti Management,Graffiti Removal - City Property Case,Close,Service provided,54
+ENG - Integrated Graffiti Management,Graffiti Removal - City Property Case,Open,N/A,2
+ENG - Integrated Graffiti Management,Graffiti Removal - External Organization Case,Close,Closed automatically and sent to service group,19
+ENG - Kent Construction Supplies and Services,Sidewalk Snow and Ice Removal Bylaw Inquiry Case,Close,Service provided,5
+ENG - Kent Construction Supplies and Services,Sidewalk Snow and Ice Removal Bylaw Violation Case,Close,Service provided,58
+ENG - Neighbourhood Energy Branch,Neighbourhood Energy Utility Issue Case,Close,Service provided,1
+ENG - Parking Enforcement and Operations,Abandoned or Uninsured Vehicle Case,Close,Insufficient info,22
+ENG - Parking Enforcement and Operations,Abandoned or Uninsured Vehicle Case,Close,Service provided,149
+ENG - Parking Enforcement and Operations,Abandoned or Uninsured Vehicle Case,Open,N/A,1
+ENG - Parking Enforcement and Operations,Credit Card Reversal Request Case,Close,Closed automatically and sent to service group,6
+ENG - Parking Enforcement and Operations,Meter Out of Order Internal Audit Case,Close,Closed automatically and sent to service group,133
+ENG - Parking Enforcement and Operations,Parking Enforcement Request Case,Close,Further action has been planned,6
+ENG - Parking Enforcement and Operations,Parking Enforcement Request Case,Close,Insufficient info,4
+ENG - Parking Enforcement and Operations,Parking Enforcement Request Case,Close,Issue not found or inaccessible,2
+ENG - Parking Enforcement and Operations,Parking Enforcement Request Case,Close,Not a city provided service / jurisdiction,1
+ENG - Parking Enforcement and Operations,Parking Enforcement Request Case,Close,Referred to another service group,5
+ENG - Parking Enforcement and Operations,Parking Enforcement Request Case,Close,Reviewed and no action planned,10
+ENG - Parking Enforcement and Operations,Parking Enforcement Request Case,Close,Service provided,82
+ENG - Parking Enforcement and Operations,Parking Enforcement Request Case,Open,N/A,3
+ENG - Parking Enforcement and Operations,Parking Enforcement Transfer Case,Close,Unknown,221
+ENG - Parking Management,Commercial Street Curbside Sign Request Case,Close,Reviewed and no action planned,2
+ENG - Parking Management,Commercial Street Curbside Sign Request Case,Close,Service provided,2
+ENG - Parking Management,Parking Management Inquiry Case,Close,Reviewed and no action planned,3
+ENG - Parking Management,Parking Management Inquiry Case,Close,Service provided,4
+ENG - Parking Management,Parking Management Inquiry Case,Open,N/A,1
+ENG - Parking Management,Parking Meter Request Case,Close,Service provided,1
+ENG - Parking Management,Residential Parking Permit Request Case,Close,Customer unreachable,1
+ENG - Parking Management,Residential Parking Permit Request Case,Close,Insufficient info,1
+ENG - Parking Management,Residential Parking Permit Request Case,Close,Not a city provided service / jurisdiction,1
+ENG - Parking Management,Residential Parking Permit Request Case,Close,Referred to another service group,4
+ENG - Parking Management,Residential Parking Permit Request Case,Close,Reviewed and no action planned,2
+ENG - Parking Management,Residential Parking Permit Request Case,Close,Service provided,29
+ENG - Parking Management,Residential Street Curbside Sign Request Case,Close,Customer unreachable,1
+ENG - Parking Management,Residential Street Curbside Sign Request Case,Close,Insufficient info,1
+ENG - Parking Management,Residential Street Curbside Sign Request Case,Close,Referred to another service group,1
+ENG - Parking Management,Residential Street Curbside Sign Request Case,Close,Reviewed and no action planned,2
+ENG - Parking Management,Residential Street Curbside Sign Request Case,Close,Service provided,1
+ENG - Parking Management,Residential Street Curbside Sign Request Case,Close,Unknown,1
+ENG - Sanitation Services,Abandoned Mattress Case,Close,Issue not found or inaccessible,32
+ENG - Sanitation Services,Abandoned Mattress Case,Close,Reviewed and no action planned,2
+ENG - Sanitation Services,Abandoned Mattress Case,Close,Service provided,45
+ENG - Sanitation Services,Abandoned Non-Recyclables-Large Case,Close,Insufficient info,1
+ENG - Sanitation Services,Abandoned Non-Recyclables-Large Case,Close,Issue not found or inaccessible,15
+ENG - Sanitation Services,Abandoned Non-Recyclables-Large Case,Close,Not a city provided service / jurisdiction,8
+ENG - Sanitation Services,Abandoned Non-Recyclables-Large Case,Close,Referred to another service group,5
+ENG - Sanitation Services,Abandoned Non-Recyclables-Large Case,Close,Reviewed and no action planned,1
+ENG - Sanitation Services,Abandoned Non-Recyclables-Large Case,Close,Service provided,79
+ENG - Sanitation Services,Abandoned Non-Recyclables-Small Case,Close,Further action has been planned,1
+ENG - Sanitation Services,Abandoned Non-Recyclables-Small Case,Close,Insufficient info,1
+ENG - Sanitation Services,Abandoned Non-Recyclables-Small Case,Close,Issue not found or inaccessible,34
+ENG - Sanitation Services,Abandoned Non-Recyclables-Small Case,Close,Not a city provided service / jurisdiction,28
+ENG - Sanitation Services,Abandoned Non-Recyclables-Small Case,Close,Referred to another service group,14
+ENG - Sanitation Services,Abandoned Non-Recyclables-Small Case,Close,Reviewed and no action planned,12
+ENG - Sanitation Services,Abandoned Non-Recyclables-Small Case,Close,Service provided,181
+ENG - Sanitation Services,Abandoned Recyclables Case,Close,Issue not found or inaccessible,13
+ENG - Sanitation Services,Abandoned Recyclables Case,Close,Not a city provided service / jurisdiction,7
+ENG - Sanitation Services,Abandoned Recyclables Case,Close,Referred to another service group,6
+ENG - Sanitation Services,Abandoned Recyclables Case,Close,Reviewed and no action planned,2
+ENG - Sanitation Services,Abandoned Recyclables Case,Close,Service provided,89
+ENG - Sanitation Services,Dead Animal Pick Up Case,Close,Dispatched to Crew,1
+ENG - Sanitation Services,Dead Animal Pick Up Case,Close,Further action has been planned,1
+ENG - Sanitation Services,Dead Animal Pick Up Case,Close,Issue not found or inaccessible,15
+ENG - Sanitation Services,Dead Animal Pick Up Case,Close,Not a city provided service / jurisdiction,3
+ENG - Sanitation Services,Dead Animal Pick Up Case,Close,Referred to another service group,1
+ENG - Sanitation Services,Dead Animal Pick Up Case,Close,Service provided,40
+ENG - Sanitation Services,Feces Clean Up Case,Close,Closed automatically and sent to service group,21
+ENG - Sanitation Services,Garbage Bin Request Case,Close,Reviewed and no action planned,13
+ENG - Sanitation Services,Garbage Bin Request Case,Close,Service provided,267
+ENG - Sanitation Services,Garbage Bin Request Case,Close,Unknown,219
+ENG - Sanitation Services,Garbage Bin Request Case,Open,N/A,1
+ENG - Sanitation Services,Green Bin Request Case,Close,Reviewed and no action planned,10
+ENG - Sanitation Services,Green Bin Request Case,Close,Service provided,223
+ENG - Sanitation Services,Loose Litter Clean Up Case,Close,Closed automatically and sent to service group,4
+ENG - Sanitation Services,Missed Garbage Bin Pickup Case,Close,Further action has been planned,1
+ENG - Sanitation Services,Missed Garbage Bin Pickup Case,Close,Insufficient info,4
+ENG - Sanitation Services,Missed Garbage Bin Pickup Case,Close,Issue not found or inaccessible,14
+ENG - Sanitation Services,Missed Garbage Bin Pickup Case,Close,Not a city provided service / jurisdiction,1
+ENG - Sanitation Services,Missed Garbage Bin Pickup Case,Close,Reviewed and no action planned,59
+ENG - Sanitation Services,Missed Garbage Bin Pickup Case,Close,Service provided,327
+ENG - Sanitation Services,Missed Green Bin Pickup Case,Close,Further action has been planned,39
+ENG - Sanitation Services,Missed Green Bin Pickup Case,Close,Insufficient info,1
+ENG - Sanitation Services,Missed Green Bin Pickup Case,Close,Issue not found or inaccessible,19
+ENG - Sanitation Services,Missed Green Bin Pickup Case,Close,Reviewed and no action planned,43
+ENG - Sanitation Services,Missed Green Bin Pickup Case,Close,Service provided,267
+ENG - Sanitation Services,New Litter Can Request Case,Close,Closed automatically and sent to service group,10
+ENG - Sanitation Services,Park Litter Can Case,Close,Issue not found or inaccessible,1
+ENG - Sanitation Services,Park Litter Can Case,Close,Reviewed and no action planned,1
+ENG - Sanitation Services,Park Litter Can Case,Close,Service provided,12
+ENG - Sanitation Services,Sanitation Operations Inquiry Case,Close,Further action has been planned,1
+ENG - Sanitation Services,Sanitation Operations Inquiry Case,Close,Issue not found or inaccessible,2
+ENG - Sanitation Services,Sanitation Operations Inquiry Case,Close,Referred to another service group,1
+ENG - Sanitation Services,Sanitation Operations Inquiry Case,Close,Reviewed and no action planned,5
+ENG - Sanitation Services,Sanitation Operations Inquiry Case,Close,Service provided,60
+ENG - Sanitation Services,Sanitation Operations Inquiry Case,Open,N/A,3
+ENG - Sanitation Services,Start or Stop Collection Service Case,Close,Service provided,20
+ENG - Sanitation Services,Start or Stop Collection Service Case,Open,N/A,1
+ENG - Sanitation Services,Street Cleaning and Debris Pick Up Case,Close,Further action has been planned,6
+ENG - Sanitation Services,Street Cleaning and Debris Pick Up Case,Close,Issue not found or inaccessible,16
+ENG - Sanitation Services,Street Cleaning and Debris Pick Up Case,Close,Not a city provided service / jurisdiction,3
+ENG - Sanitation Services,Street Cleaning and Debris Pick Up Case,Close,Referred to another service group,2
+ENG - Sanitation Services,Street Cleaning and Debris Pick Up Case,Close,Reviewed and no action planned,7
+ENG - Sanitation Services,Street Cleaning and Debris Pick Up Case,Close,Service provided,45
+ENG - Sanitation Services,Street Litter Can Case,Close,Issue not found or inaccessible,1
+ENG - Sanitation Services,Street Litter Can Case,Close,Not a city provided service / jurisdiction,1
+ENG - Sanitation Services,Street Litter Can Case,Close,Reviewed and no action planned,4
+ENG - Sanitation Services,Street Litter Can Case,Close,Service provided,13
+ENG - Sewer Operations,Catch Basin Concern Case,Close,Further action has been planned,5
+ENG - Sewer Operations,Catch Basin Concern Case,Close,Issue not found or inaccessible,1
+ENG - Sewer Operations,Catch Basin Concern Case,Close,Reviewed and no action planned,1
+ENG - Sewer Operations,Catch Basin Concern Case,Close,Service provided,7
+ENG - Sewer Operations,Preventative Maintenance Program Case,Close,Service provided,25
+ENG - Sewer Operations,Sewer Backup Case,Close,Customer unreachable,2
+ENG - Sewer Operations,Sewer Backup Case,Close,Issue not found or inaccessible,1
+ENG - Sewer Operations,Sewer Backup Case,Close,Service provided,50
+ENG - Sewer Operations,Sewer Construction Concern Case,Close,Referred to another service group,1
+ENG - Sewer Operations,Sewer Construction Concern Case,Close,Service provided,4
+ENG - Sewer Operations,Sewer Maintenance Hole Concern Case,Close,Further action has been planned,2
+ENG - Sewer Operations,Sewer Maintenance Hole Concern Case,Close,Insufficient info,1
+ENG - Sewer Operations,Sewer Maintenance Hole Concern Case,Close,Not a city provided service / jurisdiction,1
+ENG - Sewer Operations,Sewer Maintenance Hole Concern Case,Close,Reviewed and no action planned,1
+ENG - Sewer Operations,Sewer Maintenance Hole Concern Case,Close,Service provided,8
+ENG - Sewer Operations,Sewer Odour Case,Close,Service provided,1
+ENG - Sewer Operations,Sewer Operations Inquiry Case,Close,Insufficient info,1
+ENG - Sewer Operations,Sewer Operations Inquiry Case,Close,Reviewed and no action planned,2
+ENG - Sewer Operations,Sewer Operations Inquiry Case,Close,Service provided,7
+ENG - Sewer Operations,Sewer Utility Damage Case,Close,Insufficient info,1
+ENG - Sewers and Drainage Design,Adopt a Catch Basin Program Inquiry Case,Close,Referred to another service group,1
+ENG - Sewers and Drainage Design,Sewer Drainage and Design Inquiry Case,Close,Further action has been planned,1
+ENG - Sewers and Drainage Design,Sewer Drainage and Design Inquiry Case,Close,Issue not found or inaccessible,1
+ENG - Sewers and Drainage Design,Sewer Drainage and Design Inquiry Case,Close,Referred to another service group,4
+ENG - Sewers and Drainage Design,Sewer Drainage and Design Inquiry Case,Close,Service provided,12
+ENG - Solid Waste Programs,Commercial Waste Container Concern Case,Close,Not a city provided service / jurisdiction,1
+ENG - Solid Waste Programs,Commercial Waste Container Concern Case,Close,Referred to another service group,1
+ENG - Solid Waste Programs,Commercial Waste Container Concern Case,Close,Reviewed and no action planned,1
+ENG - Solid Waste Programs,Commercial Waste Container Concern Case,Close,Service provided,17
+ENG - Solid Waste Programs,Graffiti Removal - Commercial Waste Container Case,Close,Closed automatically and sent to service group,3
+ENG - Solid Waste Programs,Illegal Dumping Case,Close,Referred to another service group,1
+ENG - Solid Waste Programs,Illegal Dumping Case,Close,Service provided,12
+ENG - Solid Waste Programs,Residential Cart Concern Case,Close,Referred to another service group,1
+ENG - Solid Waste Programs,Residential Cart Concern Case,Close,Service provided,22
+ENG - Solid Waste Programs,Single-Use Item Bylaw Request Case,Close,Further action has been planned,1
+ENG - Solid Waste Programs,Solid Waste Programs Inquiry Case,Close,Referred to another service group,2
+ENG - Solid Waste Programs,Solid Waste Programs Inquiry Case,Close,Service provided,2
+ENG - Solid Waste Programs,Solid Waste Programs Inquiry Case,Open,N/A,1
+ENG - Street Use Management,Newspaper Box Concern Case,Close,Closed automatically and sent to service group,1
+ENG - Street Use Management,Street and Sidewalk Use Request Case,Close,Alternate Service Required,2
+ENG - Street Use Management,Street and Sidewalk Use Request Case,Close,Further action has been planned,11
+ENG - Street Use Management,Street and Sidewalk Use Request Case,Close,Issue not found or inaccessible,1
+ENG - Street Use Management,Street and Sidewalk Use Request Case,Close,Not a city provided service / jurisdiction,1
+ENG - Street Use Management,Street and Sidewalk Use Request Case,Close,Referred to another service group,4
+ENG - Street Use Management,Street and Sidewalk Use Request Case,Close,Reviewed and no action planned,2
+ENG - Street Use Management,Street and Sidewalk Use Request Case,Close,Service provided,6
+ENG - Streets Design Branch,Local Improvement Program Case,Close,Not a city provided service / jurisdiction,1
+ENG - Streets Design Branch,Local Improvement Program Case,Close,Referred to another service group,3
+ENG - Streets Design Branch,Local Improvement Program Case,Close,Service provided,3
+ENG - Streets Design Branch,Local Improvement Program Case,Open,N/A,5
+ENG - Streets Furniture,Street Furniture Maintenance Case,Close,Not a city provided service / jurisdiction,1
+ENG - Streets Furniture,Street Furniture Maintenance Case,Close,Referred to another service group,1
+ENG - Streets Furniture,Street Furniture Maintenance Case,Close,Reviewed and no action planned,1
+ENG - Streets Furniture,Street Furniture Maintenance Case,Close,Service provided,43
+ENG - Streets Furniture,Street Furniture Request Case,Close,Further action has been planned,6
+ENG - Streets Furniture,Street Furniture Request Case,Close,Referred to another service group,1
+ENG - Streets Furniture,Street Furniture Request Case,Close,Service provided,1
+ENG - Streets Horticulture,Streets Horticulture Program Inquiry Case,Close,Not a city provided service / jurisdiction,1
+ENG - Streets Horticulture,Vegetation Maintenance Case,Close,Further action has been planned,1
+ENG - Streets Horticulture,Vegetation Maintenance Case,Close,Referred to another service group,1
+ENG - Streets Horticulture,Vegetation Maintenance Case,Close,Service provided,1
+ENG - Streets Operations,Boulevard Maintenance Case,Close,Further action has been planned,3
+ENG - Streets Operations,Boulevard Maintenance Case,Close,Referred to another service group,4
+ENG - Streets Operations,Boulevard Maintenance Case,Close,Service provided,3
+ENG - Streets Operations,Boulevard Maintenance Case,Open,N/A,1
+ENG - Streets Operations,Bridge and Structures Maintenance Case,Close,Further action has been planned,4
+ENG - Streets Operations,Bridge and Structures Maintenance Case,Close,Referred to another service group,1
+ENG - Streets Operations,Bridge and Structures Maintenance Case,Close,Reviewed and no action planned,1
+ENG - Streets Operations,Bridge and Structures Maintenance Case,Close,Service provided,10
+ENG - Streets Operations,Bridge and Structures Maintenance Case,Open,N/A,2
+ENG - Streets Operations,General Street Issues Case,Close,Further action has been planned,1
+ENG - Streets Operations,General Street Issues Case,Close,Issue not found or inaccessible,1
+ENG - Streets Operations,General Street Issues Case,Close,Referred to another service group,3
+ENG - Streets Operations,General Street Issues Case,Close,Service provided,13
+ENG - Streets Operations,Pothole Case,Close,Further action has been planned,28
+ENG - Streets Operations,Pothole Case,Close,Issue not found or inaccessible,2
+ENG - Streets Operations,Pothole Case,Close,Not a city provided service / jurisdiction,1
+ENG - Streets Operations,Pothole Case,Close,Referred to another service group,10
+ENG - Streets Operations,Pothole Case,Close,Reviewed and no action planned,1
+ENG - Streets Operations,Pothole Case,Close,Service provided,139
+ENG - Streets Operations,Pothole Case,Open,N/A,1
+ENG - Streets Operations,Sidewalk Repair Case,Close,Further action has been planned,18
+ENG - Streets Operations,Sidewalk Repair Case,Close,Not a city provided service / jurisdiction,3
+ENG - Streets Operations,Sidewalk Repair Case,Close,Referred to another service group,4
+ENG - Streets Operations,Sidewalk Repair Case,Close,Reviewed and no action planned,1
+ENG - Streets Operations,Sidewalk Repair Case,Close,Service provided,32
+ENG - Streets Operations,Snow Angel Program Request Case,Close,Alternate Service Required,4
+ENG - Streets Operations,Snow Angel Program Request Case,Close,Referred to another service group,9
+ENG - Streets Operations,Snow and Ice Removal From City Property Case,Close,Referred to another service group,2
+ENG - Streets Operations,Snow and Ice Removal From City Property Case,Close,Reviewed and no action planned,4
+ENG - Streets Operations,Snow and Ice Removal From City Property Case,Close,Service provided,19
+ENG - Streets Operations,Street Construction Concern Case,Close,Referred to another service group,6
+ENG - Streets Operations,Street Construction Concern Case,Close,Reviewed and no action planned,1
+ENG - Streets Operations,Street Construction Concern Case,Close,Service provided,14
+ENG - Streets Operations,Street Repair Case,Close,Further action has been planned,23
+ENG - Streets Operations,Street Repair Case,Close,Insufficient info,1
+ENG - Streets Operations,Street Repair Case,Close,Issue not found or inaccessible,1
+ENG - Streets Operations,Street Repair Case,Close,Not a city provided service / jurisdiction,4
+ENG - Streets Operations,Street Repair Case,Close,Referred to another service group,3
+ENG - Streets Operations,Street Repair Case,Close,Reviewed and no action planned,4
+ENG - Streets Operations,Street Repair Case,Close,Service provided,30
+ENG - Streets Operations,Street Repair Case,Open,N/A,3
+ENG - Streets Operations,Street Surface Water Flooding Case,Close,Further action has been planned,49
+ENG - Streets Operations,Street Surface Water Flooding Case,Close,Insufficient info,1
+ENG - Streets Operations,Street Surface Water Flooding Case,Close,Issue not found or inaccessible,9
+ENG - Streets Operations,Street Surface Water Flooding Case,Close,Not a city provided service / jurisdiction,4
+ENG - Streets Operations,Street Surface Water Flooding Case,Close,Referred to another service group,15
+ENG - Streets Operations,Street Surface Water Flooding Case,Close,Reviewed and no action planned,4
+ENG - Streets Operations,Street Surface Water Flooding Case,Close,Service provided,149
+ENG - Streets Operations,Vegetation Encroachment of City Property Case,Close,Further action has been planned,2
+ENG - Streets Operations,Vegetation Encroachment of City Property Case,Close,Issue not found or inaccessible,1
+ENG - Streets Operations,Vegetation Encroachment of City Property Case,Close,Not a city provided service / jurisdiction,1
+ENG - Streets Operations,Vegetation Encroachment of City Property Case,Close,Referred to another service group,5
+ENG - Streets Operations,Vegetation Encroachment of City Property Case,Close,Reviewed and no action planned,5
+ENG - Streets Operations,Vegetation Encroachment of City Property Case,Close,Service provided,30
+ENG - Streets Operations,ZZ OLD - Urban Issues on City Property Case,Close,Further action has been planned,1
+ENG - Streets Operations,ZZ OLD - Urban Issues on City Property Case,Close,Not a city provided service / jurisdiction,10
+ENG - Streets Operations,ZZ OLD - Urban Issues on City Property Case,Close,Referred to another service group,7
+ENG - Streets Operations,ZZ OLD - Urban Issues on City Property Case,Close,Service provided,70
+ENG - Streets Operations,ZZ OLD - Urban Issues on City Property Case,Open,N/A,1
+ENG - Traffic and Data Management,Arterial St. Curbside Sign - Modify Request Case,Close,Reviewed and no action planned,1
+ENG - Traffic and Data Management,Arterial St. Curbside Sign - Modify Request Case,Close,Service provided,2
+ENG - Traffic and Data Management,Arterial St. Curbside Sign - New Request Case,Close,Referred to another service group,1
+ENG - Traffic and Data Management,Arterial St. Curbside Sign - New Request Case,Close,Reviewed and no action planned,1
+ENG - Traffic and Data Management,City Construction Project Concern Case,Open,N/A,4
+ENG - Traffic and Data Management,Construction Related Concerns Case,Close,Not a city provided service / jurisdiction,1
+ENG - Traffic and Data Management,Construction Related Concerns Case,Close,Referred to another service group,2
+ENG - Traffic and Data Management,Construction Related Concerns Case,Close,Reviewed and no action planned,2
+ENG - Traffic and Data Management,New Crosswalk Marking Case,Close,Not a city provided service / jurisdiction,1
+ENG - Traffic and Data Management,New Crosswalk Marking Case,Close,Reviewed and no action planned,1
+ENG - Traffic and Data Management,Pavement Markings Case,Close,Issue not found or inaccessible,1
+ENG - Traffic and Data Management,Pavement Markings Case,Close,Service provided,3
+ENG - Traffic and Data Management,Traffic Management Inquiry Case,Close,Further action has been planned,2
+ENG - Traffic and Data Management,Traffic Management Inquiry Case,Close,Not a city provided service / jurisdiction,1
+ENG - Traffic and Data Management,Traffic Management Inquiry Case,Close,Reviewed and no action planned,1
+ENG - Traffic and Data Management,Traffic Management Inquiry Case,Close,Service provided,4
+ENG - Traffic and Data Management,Traffic Sign - Modify Request Case,Close,Further action has been planned,3
+ENG - Traffic and Data Management,Traffic Sign - Modify Request Case,Close,Reviewed and no action planned,1
+ENG - Traffic and Data Management,Traffic Sign - Modify Request Case,Close,Service provided,2
+ENG - Traffic and Data Management,Traffic Sign - New Request Case,Close,Further action has been planned,1
+ENG - Traffic and Data Management,Traffic Sign - New Request Case,Close,Reviewed and no action planned,5
+ENG - Traffic and Data Management,Traffic Sign - New Request Case,Close,Service provided,1
+ENG - Traffic and Data Management,Traffic and Pedestrian Signal -Modify Request Case,Close,Further action has been planned,2
+ENG - Traffic and Data Management,Traffic and Pedestrian Signal -Modify Request Case,Close,Not a city provided service / jurisdiction,1
+ENG - Traffic and Data Management,Traffic and Pedestrian Signal -Modify Request Case,Close,Reviewed and no action planned,6
+ENG - Traffic and Data Management,Traffic and Pedestrian Signal -Modify Request Case,Close,Service provided,4
+ENG - Traffic and Data Management,Traffic and Pedestrian Signal -New Request Case,Close,Further action has been planned,8
+ENG - Traffic and Data Management,Traffic and Pedestrian Signal -New Request Case,Close,Referred to another service group,1
+ENG - Traffic and Data Management,Traffic and Pedestrian Signal -New Request Case,Close,Reviewed and no action planned,1
+ENG - Traffic and Data Management,Traffic and Pedestrian Signal -New Request Case,Close,Service provided,3
+ENG - Traffic and Data Management,Truck Violation Concern Case,Close,Issue not found or inaccessible,1
+ENG - Traffic and Electrical Operations and Design,New or Relocate Street Light Pole Case,Close,Customer unreachable,1
+ENG - Traffic and Electrical Operations and Design,New or Relocate Street Light Pole Case,Close,Further action has been planned,5
+ENG - Traffic and Electrical Operations and Design,New or Relocate Street Light Pole Case,Close,Reviewed and no action planned,2
+ENG - Traffic and Electrical Operations and Design,Pavement Marking Maintenance Case,Close,Further action has been planned,6
+ENG - Traffic and Electrical Operations and Design,Pavement Marking Maintenance Case,Close,Referred to another service group,2
+ENG - Traffic and Electrical Operations and Design,Sign Cleaning Case,Close,Further action has been planned,4
+ENG - Traffic and Electrical Operations and Design,Sign Cleaning Case,Close,Issue not found or inaccessible,1
+ENG - Traffic and Electrical Operations and Design,Sign Cleaning Case,Close,Referred to another service group,6
+ENG - Traffic and Electrical Operations and Design,Sign Repair Case,Close,Further action has been planned,5
+ENG - Traffic and Electrical Operations and Design,Sign Repair Case,Close,Referred to another service group,1
+ENG - Traffic and Electrical Operations and Design,Sign Repair Case,Close,Reviewed and no action planned,1
+ENG - Traffic and Electrical Operations and Design,Sign Repair Case,Close,Service provided,28
+ENG - Traffic and Electrical Operations and Design,Street Light Out Case,Close,Further action has been planned,5
+ENG - Traffic and Electrical Operations and Design,Street Light Out Case,Close,Issue not found or inaccessible,21
+ENG - Traffic and Electrical Operations and Design,Street Light Out Case,Close,Not a city provided service / jurisdiction,1
+ENG - Traffic and Electrical Operations and Design,Street Light Out Case,Close,Referred to another service group,2
+ENG - Traffic and Electrical Operations and Design,Street Light Out Case,Close,Reviewed and no action planned,2
+ENG - Traffic and Electrical Operations and Design,Street Light Out Case,Close,Service provided,129
+ENG - Traffic and Electrical Operations and Design,Street Light Pole Maintenance Case,Close,Further action has been planned,6
+ENG - Traffic and Electrical Operations and Design,Street Light Pole Maintenance Case,Close,Insufficient info,1
+ENG - Traffic and Electrical Operations and Design,Street Light Pole Maintenance Case,Close,Issue not found or inaccessible,1
+ENG - Traffic and Electrical Operations and Design,Street Light Pole Maintenance Case,Close,Not a city provided service / jurisdiction,2
+ENG - Traffic and Electrical Operations and Design,Street Light Pole Maintenance Case,Close,Referred to another service group,2
+ENG - Traffic and Electrical Operations and Design,Street Light Pole Maintenance Case,Close,Service provided,7
+ENG - Traffic and Electrical Operations and Design,Street or Traffic Light Utility Damage Case,Close,Customer unreachable,1
+ENG - Traffic and Electrical Operations and Design,Street or Traffic Light Utility Damage Case,Close,Not a city provided service / jurisdiction,1
+ENG - Traffic and Electrical Operations and Design,Street or Traffic Light Utility Damage Case,Close,Referred to another service group,1
+ENG - Traffic and Electrical Operations and Design,Street or Traffic Light Utility Damage Case,Close,Service provided,6
+ENG - Traffic and Electrical Operations and Design,Traffic Operations Construction Concern Case,Close,Further action has been planned,1
+ENG - Traffic and Electrical Operations and Design,Traffic Operations Construction Concern Case,Close,Reviewed and no action planned,1
+ENG - Traffic and Electrical Operations and Design,Traffic Signal Repair Case,Close,Customer unreachable,1
+ENG - Traffic and Electrical Operations and Design,Traffic Signal Repair Case,Close,Issue not found or inaccessible,4
+ENG - Traffic and Electrical Operations and Design,Traffic Signal Repair Case,Close,Not a city provided service / jurisdiction,2
+ENG - Traffic and Electrical Operations and Design,Traffic Signal Repair Case,Close,Referred to another service group,5
+ENG - Traffic and Electrical Operations and Design,Traffic Signal Repair Case,Close,Reviewed and no action planned,1
+ENG - Traffic and Electrical Operations and Design,Traffic Signal Repair Case,Close,Service provided,18
+ENG - Traffic and Electrical Operations and Design,Traffic Signal Timing Concern Case,Close,Issue not found or inaccessible,1
+ENG - Traffic and Electrical Operations and Design,Traffic Signal Timing Concern Case,Close,Reviewed and no action planned,1
+ENG - Traffic and Electrical Operations and Design,Traffic and Electrical Inquiry Case,Close,Issue not found or inaccessible,1
+ENG - Traffic and Electrical Operations and Design,Traffic and Electrical Inquiry Case,Close,Referred to another service group,1
+ENG - Transfer and Landfill Operations,Disposal Facility - Landfill Inquiry Case,Close,Service provided,5
+ENG - Transfer and Landfill Operations,Disposal Facility - Landfill Inquiry Case,Open,N/A,1
+ENG - Transfer and Landfill Operations,Disposal Facility - Transfer Station Inquiry Case,Close,Service provided,5
+ENG - Transit Integrations and Projects,Transit Related Request Case,Close,Closed automatically and sent to service group,1
+ENG - Transportation Design,Curb Ramp Request Case,Close,Referred to another service group,1
+ENG - Transportation Design,Curb Ramp Request Case,Close,Service provided,1
+ENG - Transportation Design,Transportation Design Project Inquiry Case,Close,Alternate Service Required,1
+ENG - Transportation Design,Transportation Design Project Inquiry Case,Close,Referred to another service group,3
+ENG - Transportation Design,Transportation Design Project Inquiry Case,Close,Service provided,3
+ENG - Transportation Design,Transportation Design Project Inquiry Case,Open,N/A,1
+ENG - Transportation Planning,Transportation Planning Inquiry Case,Close,Referred to another service group,2
+ENG - Transportation Planning,Transportation Planning Inquiry Case,Close,Reviewed and no action planned,1
+ENG - Transportation Planning,Transportation Planning Inquiry Case,Close,Service provided,1
+ENG - Utilities Management,External Utility Concern Case,Close,Issue not found or inaccessible,1
+ENG - Utilities Management,External Utility Concern Case,Close,Not a city provided service / jurisdiction,1
+ENG - Utilities Management,External Utility Concern Case,Close,Referred to another service group,3
+ENG - Utilities Management,External Utility Concern Case,Close,Service provided,1
+ENG - Utilities Management,External Utility Concern Case,Open,N/A,6
+ENG - Utilities Management,Non-Vegetative Encroachment Case,Close,Further action has been planned,1
+ENG - Utilities Management,Non-Vegetative Encroachment Case,Close,Referred to another service group,1
+ENG - Utilities Management,Non-Vegetative Encroachment Case,Open,N/A,3
+ENG - Waterworks Design,High Water Consumption Concern Case,Close,Issue not found or inaccessible,1
+ENG - Waterworks Design,High Water Consumption Concern Case,Close,Service provided,10
+ENG - Waterworks Design,Water Conservation Violation Case,Close,Reviewed and no action planned,2
+ENG - Waterworks Design,Water Conservation Violation Case,Close,Service provided,7
+ENG - Waterworks Design,Water Design Inquiry Case,Close,Service provided,6
+ENG - Waterworks Design,Water Exemption Permit Request Case,Close,Service provided,12
+ENG - Waterworks Operations,Damage to Water System Case,Close,Service provided,2
+ENG - Waterworks Operations,Locate Water Service Line or Valve Case,Close,Service provided,17
+ENG - Waterworks Operations,Water Hydrant Concern Case,Close,Service provided,10
+ENG - Waterworks Operations,Water Leak Case,Close,Further action has been planned,1
+ENG - Waterworks Operations,Water Leak Case,Close,Referred to another service group,3
+ENG - Waterworks Operations,Water Leak Case,Close,Reviewed and no action planned,1
+ENG - Waterworks Operations,Water Leak Case,Close,Service provided,56
+ENG - Waterworks Operations,Water Meter Reading Request Case,Close,Insufficient info,1
+ENG - Waterworks Operations,Water Meter Reading Request Case,Close,Service provided,25
+ENG - Waterworks Operations,Water Meter Request Case,Close,Service provided,2
+ENG - Waterworks Operations,Water Pressure Concern Case,Close,Reviewed and no action planned,2
+ENG - Waterworks Operations,Water Pressure Concern Case,Close,Service provided,5
+ENG - Waterworks Operations,Water Quality Concern Case,Close,Further action has been planned,1
+ENG - Waterworks Operations,Water Quality Concern Case,Close,Service provided,5
+ENG - Waterworks Operations,Water Service Line Turn On or Off Request Case,Close,Reviewed and no action planned,1
+ENG - Waterworks Operations,Water Service Line Turn On or Off Request Case,Close,Service provided,21
+ENG - Waterworks Operations,Waterworks General Work Request Case,Close,Service provided,5
+ENG - Waterworks Operations,Waterworks Operations Construction Concern Case,Close,Further action has been planned,1
+ENG - Waterworks Operations,Waterworks Operations Construction Concern Case,Close,Issue not found or inaccessible,1
+ENG - Waterworks Operations,Waterworks Operations Construction Concern Case,Close,Referred to another service group,1
+ENG - Waterworks Operations,Waterworks Operations Construction Concern Case,Close,Service provided,5
+ENG - Waterworks Operations,Waterworks Request Case,Close,Service provided,4
+FSC - Bylaw Fines,Bylaw Fines Request Case,Close,Service provided,10
+FSC - Collections and Customer Service,Parking Meter Refund Request Case,Close,Closed automatically and sent to service group,2
+FSC - Property Tax,Property Tax Request Case,Close,Alternate Service Required,2
+FSC - Property Tax,Property Tax Request Case,Close,Not a city provided service / jurisdiction,1
+FSC - Property Tax,Property Tax Request Case,Close,Reviewed and no action planned,2
+FSC - Property Tax,Property Tax Request Case,Close,Service provided,28
+FSC - Utility Billing,Utility Billing Request Case,Close,Alternate Service Required,3
+FSC - Utility Billing,Utility Billing Request Case,Close,Service provided,8
+FSC - Vacancy Tax,Empty Homes Enforcement Tip Case,Close,Further action has been planned,12
+FSC - Vacancy Tax,Empty Homes Enforcement Tip Case,Close,Service provided,1
+FSC - Vacancy Tax,Empty Homes Tax Request Case,Close,Further action has been planned,1
+FSC - Vacancy Tax,Empty Homes Tax Request Case,Close,Reviewed and no action planned,1
+FSC - Vacancy Tax,Empty Homes Tax Request Case,Close,Service provided,108
+PDS - Landscape,Landscape Request Case,Close,Service provided,3
+PDS - Planning,Business Support Request Case,Close,Alternate Service Required,5
+PDS - Planning,Character Merit Assessment Request Case,Close,Insufficient info,1
+PDS - Planning,Character Merit Assessment Request Case,Close,Service provided,8
+PDS - Planning,Planner Appointment Request Case,Close,Service provided,6
+PDS - Planning,Urban Planning Request Case,Close,Service provided,2
+PDS - Sustainability,Sustainability Inquiry Case,Close,Service provided,4
+PR - Corporate Services,Park Board Commissioner Feedback Case,Close,Referred to another service group,1
+PR - Corporate Services,Park Board Commissioner Feedback Case,Close,Reviewed and no action planned,3
+PR - Corporate Services,Park Board Commissioner Feedback Case,Close,Service provided,16
+PR - Corporate Services,Parks Feedback Case,Close,Closed automatically and sent to service group,26
+PR - Corporate Services,Parks Feedback Case,Close,Customer unreachable,1
+PR - Corporate Services,Parks Feedback Case,Close,Further action has been planned,3
+PR - Corporate Services,Parks Feedback Case,Close,Referred to another service group,2
+PR - Corporate Services,Parks Feedback Case,Close,Reviewed and no action planned,1
+PR - Corporate Services,Parks Feedback Case,Close,Service provided,11
+PR - Corporate Services,Parks Feedback Case,Open,N/A,1
+PR - Corporate Services,Recreation Feedback Case,Close,Closed automatically and sent to service group,4
+PR - Corporate Services,Recreation Feedback Case,Close,Further action has been planned,3
+PR - Corporate Services,Recreation Feedback Case,Close,Referred to another service group,8
+PR - Corporate Services,Recreation Feedback Case,Close,Reviewed and no action planned,4
+PR - Corporate Services,Recreation Feedback Case,Close,Service provided,1
+PR - Corporate Services,Recreation Feedback Case,Open,N/A,5
+PR - Park Operations,Graffiti Removal - Park Property Case,Close,Closed automatically and sent to service group,7
+PR - Park Operations,Park Facility Maintenance Request,Close,Closed automatically and sent to service group,16
+PR - Park Operations,Parks Operations and Maintenance Case,Close,Further action has been planned,9
+PR - Park Operations,Parks Operations and Maintenance Case,Close,Issue not found or inaccessible,1
+PR - Park Operations,Parks Operations and Maintenance Case,Close,Referred to another service group,3
+PR - Park Operations,Parks Operations and Maintenance Case,Close,Reviewed and no action planned,1
+PR - Park Operations,Parks Operations and Maintenance Case,Close,Service provided,8
+PR - Park Rangers,Park Ranger Request Case,Close,Insufficient info,1
+PR - Park Rangers,Park Ranger Request Case,Close,Not a city provided service / jurisdiction,2
+PR - Park Rangers,Park Ranger Request Case,Close,Referred to another service group,7
+PR - Park Rangers,Park Ranger Request Case,Close,Reviewed and no action planned,9
+PR - Park Rangers,Park Ranger Request Case,Close,Service provided,43
+PR - Park Rangers,Parks Washroom Servicing Case,Close,Service provided,2
+PR - Park Rangers,Urban Issues in Parks Case,Close,Reviewed and no action planned,2
+PR - Park Rangers,Urban Issues in Parks Case,Close,Service provided,32
+PR - Planning and Development,Park Improvement Case,Close,Closed automatically and sent to service group,15
+PR - Planning and Development,Park Improvement Case,Close,Further action has been planned,2
+PR - Planning and Development,Park Improvement Case,Close,Insufficient info,1
+PR - Planning and Development,Park Improvement Case,Close,Referred to another service group,3
+PR - Urban Forestry,Canada Geese Nests Case,Close,Closed automatically and sent to service group,1
+PR - Urban Forestry,City and Park Trees Maintenance Case,Close,Alternate Service Required,1
+PR - Urban Forestry,City and Park Trees Maintenance Case,Close,Further action has been planned,292
+PR - Urban Forestry,City and Park Trees Maintenance Case,Close,Referred to another service group,1
+PR - Urban Forestry,City and Park Trees Maintenance Case,Close,Service provided,20
+PR - Urban Forestry,Pest Management Inquiry Case,Close,Assigned to inspector,1
+PR - Urban Forestry,Pest Management Inquiry Case,Close,Not a city provided service / jurisdiction,1
+PR - Urban Forestry,Rats and Rodents Case,Close,Assigned to inspector,1
+PR - Urban Forestry,Rats and Rodents Case,Close,Closed automatically and sent to service group,2
+PR - Urban Forestry,Rats and Rodents Case,Close,Referred to another service group,2
+PR - Urban Forestry,Rats and Rodents Case,Close,Reviewed and no action planned,1
+PR - Urban Forestry,Rats and Rodents Case,Close,Service provided,3
+REFM - Environmental Protection,Environmental Contamination Concern Case,Close,Assigned to inspector,4
+REFM - Environmental Protection,Environmental Contamination Concern Case,Close,Referred to another service group,1
+REFM - Environmental Protection,Environmental Protection Inquiry Case,Close,Assigned to inspector,9
+VFRS - Community Safety and Risk Reduction,Fire Inspection Concern Case,Close,Service provided,3
+VFRS - Community Safety and Risk Reduction,Fire Inspection Request Case,Close,Assigned to inspector,2
+VFRS - Community Safety and Risk Reduction,Fire Inspection Request Case,Close,Service provided,1
+VFRS - Community Safety and Risk Reduction,Fire Prevention Inquiry Case,Close,Assigned to inspector,8
+VFRS - Community Safety and Risk Reduction,Fire Prevention Inquiry Case,Close,Referred to another service group,1
+VFRS - Community Safety and Risk Reduction,Fire Prevention Inquiry Case,Close,Service provided,24
+VFRS - Community Safety and Risk Reduction,Fire Safety Hazards Case,Close,Assigned to inspector,13
+VFRS - Community Safety and Risk Reduction,Fire Safety Hazards Case,Close,Insufficient info,4
+VFRS - Community Safety and Risk Reduction,Fire Safety Hazards Case,Close,Service provided,12
+VFRS - Community Safety and Risk Reduction,Fireworks Request Case,Close,Insufficient info,1
+VFRS - Community Safety and Risk Reduction,Hoarding Request Case,Close,Assigned to inspector,13
+VFRS - Community Safety and Risk Reduction,Home Safety Check Request Case,Close,Assigned to inspector,1
+VFRS - Community Safety and Risk Reduction,Request Fire Reinspection (Inspector) Case,Close,Assigned to inspector,2
+VFRS - Operations - Emergency Services,High Angle Rescue Inquiry Case,Close,Service provided,1
+VFRS - Operations - Emergency Services,Request Fire Reinspection (Firehall) Case,Close,Assigned to inspector,8
+VFRS - Operations - Emergency Services,Request Fire Reinspection (Firehall) Case,Close,Reviewed and no action planned,3
+VFRS - Operations - Emergency Services,Request Fire Reinspection (Firehall) Case,Close,Service provided,11
+VFRS - Operations - Emergency Services,ZZ OLD - Tower Crane Site Survey Case,Close,Service provided,3
+VPD - False Alarm Reduction Program,Security Alarm Permit (Revenue Services) Case,Close,Service provided,52
+VPD - False Alarm Reduction Program,Security Alarm Permit (Revenue Services) Case,Open,N/A,1
