@@ -5,11 +5,11 @@
 > [!IMPORTANT]
 > Tested against the simulator, not a real org yet.
 
-Salesforce is where the resident's case lives. An Apex trigger tells CivicLoop when a case is created or withdrawn. CivicLoop writes back the reference number, status and outcome through the REST API.
+Salesforce is where the resident's case lives. An Apex trigger lets CivicLoop know when a case is created or withdrawn, and CivicLoop writes the reference number, status and outcome back through the REST API.
 
 ## Field mapping
 
-CivicLoop sends every one of its fields on every update, so an update that's sent twice doesn't do any harm.
+CivicLoop sends all of its fields on every update, so if an update gets sent twice it doesn't hurt anything.
 
 | Case field | Comes from | Direction | Notes |
 |---|---|---|---|
@@ -38,7 +38,7 @@ CivicLoop sends every one of its fields on every update, so an update that's sen
 | Answer | Meaning | Action |
 |---|---|---|
 | 401 `INVALID_SESSION_ID` | Token ended | Get a new token once, then stop |
-| 400 `INVALID_FIELD` | A field was renamed or removed | Stop. A person must fix the field |
+| 400 `INVALID_FIELD` | A field was renamed or removed | Stop. Someone has to fix the field |
 | 400 `FIELD_CUSTOM_VALIDATION_EXCEPTION` | A validation rule refused the update | Stop |
 | 400 `UNABLE_TO_LOCK_ROW` | Someone else is saving the same case | Try again |
 | 403 `REQUEST_LIMIT_EXCEEDED` | The daily API limit is used up | Try again in 15 minutes |
@@ -56,9 +56,9 @@ You'll need a free Developer Edition org and the Salesforce CLI. The metadata is
 5. In `.env`, set `CRM_BASE_URL` to `https://<your-domain>.my.salesforce.com`, and `CRM_CLIENT_ID` and `CRM_CLIENT_SECRET` from step 1. Restart the worker. The public demo keeps using the simulators.
 6. Create a case with a request type and a location. Check that a reference number appears on it.
 
-**No ServiceNow yet?** Set `SIM_AUTOPLAY=true`, and a simulated crew finishes work orders that come from real cases. Use `7 Placeholder Crescent` as the location to get a crew that finds nothing.
+**Don't have ServiceNow set up yet?** Set `SIM_AUTOPLAY=true` and a simulated crew will finish work orders that come from real cases. Use `7 Placeholder Crescent` as the location to get a crew that finds nothing.
 
-**Check these first**, because the simulator can't prove them: the Apex compiles, the trigger fires on insert, the integration user can write every field, and the picklist accepts all five statuses.
+**Check these first**, since the simulator can't test them: the Apex compiles, the trigger fires on insert, the integration user can write every field, and the picklist accepts all five statuses.
 
 ---
 

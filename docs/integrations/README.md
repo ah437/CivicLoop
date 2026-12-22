@@ -2,7 +2,7 @@
 
 <img src="../images/section-integrations.svg" alt="Integrations" width="100%">
 
-Two enterprise systems, two very different APIs, and one set of guarantees on top.
+CivicLoop connects to two enterprise systems with pretty different APIs, and gives the same guarantees for both.
 
 | | Salesforce | ServiceNow |
 |---|---|---|
@@ -16,21 +16,21 @@ Two enterprise systems, two very different APIs, and one set of guarantees on to
 
 ## What both clients share
 
-Everything common lives in [`clients/base.py`](../../src/civicloop/clients/base.py): token handling, timeouts, and the decision that matters most, which is whether a failure is worth retrying.
+Shared code lives in [`clients/base.py`](../../src/civicloop/clients/base.py): token handling, timeouts, and the most important part, deciding whether a failure is worth retrying.
 
 | Answer | Retry? | Why |
 |---|---|---|
 | Timeout, connection error, 5xx | Yes | Might work in a minute |
 | 429 | Yes, after `Retry-After` | They asked us to slow down |
-| 401 | Once, with a fresh token | Tokens expire. A second 401 means something's actually wrong |
-| Any other 4xx | No | The data or the config is wrong, so a person has to look |
+| 401 | Once, with a fresh token | Tokens expire. A second 401 means something's actually broken |
+| Any other 4xx | No | The data or config is wrong, so someone needs to look at it |
 
 ## No accounts? No problem
 
-By default CivicLoop talks to [simulators](simulators.md) that run alongside it. The client code is exactly the same, and only the base URL changes. So you can clone the repo and see everything work, including the failures.
+By default CivicLoop talks to [simulators](simulators.md) that run next to it. The client code is exactly the same, only the base URL is different. That way you can clone the repo and see everything working, failures included.
 
 > [!IMPORTANT]
-> The real Salesforce and ServiceNow setup is written but hasn't been tried against live accounts yet. Each page lists what to check first.
+> The setup for the real Salesforce and ServiceNow is written, but I haven't tried it against live accounts yet. Each page lists what to check first.
 
 ---
 
