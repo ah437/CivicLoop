@@ -4,7 +4,7 @@
 
 ## What got picked, and why
 
-Scored with RICE: reach x impact x confidence / effort. Reach only counts requests that involve *our* user, meaning someone whose request closed or stalled without a clear answer.
+I scored these with RICE: reach x impact x confidence / effort. Reach only counts requests that involve *our* user, meaning someone whose request closed or stalled without a clear answer.
 
 | Idea | Reach | Impact | Confidence | Effort (weeks) | Score | Decision |
 |---|---|---|---|---|---|---|
@@ -15,34 +15,34 @@ Scored with RICE: reach x impact x confidence / effort. Reach only counts reques
 | Expected date, and a warning when it passes | 38,863 | 2 | 50% | 5 | 7,773 | Next |
 | Another status tracker | 58,586 | 0.25 | 50% | 4 | 1,831 | Stopped |
 
-The real numbers come from Toronto's 2025 file: 51,669 cancelled, 38,863 still open, 58,586 cancelled or unknown. **\* are guesses:** 8% and 10% of all requests, because nobody publishes those figures. That's why their confidence is only 30%.
+The real numbers come from Toronto's 2025 file: 51,669 cancelled, 38,863 still open, 58,586 cancelled or unknown. **The \* ones are guesses:** 8% and 10% of all requests, since nobody publishes those figures. That's why their confidence is only 30%.
 
-RICE didn't make the decision by itself. If those guesses are high, the two starred rows drop down the list. They got built anyway, because the City's own report names both problems, and because a good closing reason is no use if the request got lost on the way there.
+RICE wasn't the only thing that decided it. If those guesses are too high, the two starred rows would drop down the list. I built them anyway because the City's own report mentions both problems, and a good closing reason doesn't help much if the request got lost along the way.
 
 ## Releases
 
-| Release | What it proves | Leave it when |
+| Release | What it proves | Done when |
 |---|---|---|
 | **1.0** (20 December 2026) | The idea works from start to end, with simulated systems | Done |
 | **1.1 Wording** | Real people understand the answers | Two rounds with 6 people each. 5 of 6 understand each scenario |
 | **1.2 Real systems** | The design survives contact with real products | Both developer accounts connected. All five scenarios run. Differences from the simulators written down |
-| **1.3 Cloud** | Someone other than the author can run it | Deployed, one drill done in Azure, restored from a backup by following the runbook |
+| **1.3 Cloud** | Someone other than me can run it | Deployed, one drill done in Azure, restored from a backup by following the runbook |
 | **2.0 Expected dates** | Waiting is as clear as closing | Story 6. Only if round two shows that people want it |
 
-1.1 comes first because it's cheap, and it could change everything after it.
+1.1 is first because it's cheap, and the results could change everything after it.
 
 ## Maybe later
 
 - **Delays with a date**, from [change request 01](../business/change-request-01.md).
-- **Splitting two reports** that were linked by mistake. Build it the first time it comes up in testing.
+- **Splitting two reports** that were linked by mistake. Worth building the first time it comes up in testing.
 - **Entra ID sign-in**, before any real staff use it.
-- **French and other languages.** All the wording is in one file and one table, so it's doable. It needs a translator, not a tool.
+- **French and other languages.** All the wording is in one file and one table, so it's doable. It really needs a translator, not a tool.
 
 ## Stopped
 
-- **Another tracker.** The City has one. So does SolveTO.
-- **Predicting how long a request will take.** The public file has no closing date, so there's nothing to learn from.
-- **A chatbot.** It'd have to make up the reason nobody recorded.
+- **Another tracker.** The City already has one, and so does SolveTO.
+- **Predicting how long a request will take.** The public file doesn't have a closing date, so there's nothing to train on.
+- **A chatbot.** It would just have to make up the reason that nobody recorded.
 
 ---
 
