@@ -1,6 +1,8 @@
 <img src="images/section-docs.svg" alt="CivicLoop documentation" width="100%">
 
-New here? Read [Architecture](architecture/README.md), then [Incidents and drills](operations/incidents.md). Those two cover most of the design. Otherwise, the docs follow the folders.
+New here? Read [Architecture](architecture/README.md), then [Incidents and drills](operations/incidents.md). Those two explain most of how CivicLoop thinks.
+
+Otherwise, the docs follow the folders. Open any folder on GitHub and its landing page shows up by itself.
 
 ### Start
 - **[Getting started](getting-started.md)**: run it with or without Docker, put it online, or deploy it

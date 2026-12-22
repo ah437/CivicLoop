@@ -4,7 +4,7 @@
 
 Abid picked the problem, the audience and the priorities, and directed the work. Claude, an AI assistant from Anthropic, wrote most of the code, tests and docs from that direction. The commit history shows it.
 
-What the project can still show is the thinking: why this problem, why this design, what got left out, and what the tests do and don't prove.
+Better to say that up front than have someone wonder. What the project can still show is the thinking: why this problem, why this design, what got left out, and what the tests do and don't prove.
 
 ## Before presenting it
 
@@ -18,9 +18,9 @@ Anyone presenting CivicLoop should be able to do these without help:
 6. Write the SQL for "which messages took more than 60 seconds yesterday, and why?"
 7. Pick one decision they disagree with, and say what they'd do instead.
 
-## What's left
+## What's left is the human part
 
-Connecting a real Salesforce org and ServiceNow instance, and getting real people through the wording test. [Project status](status.md) has the steps.
+Connecting the real products, deploying to Azure, and watching six people try to make sense of the answers. [Project status](status.md) has the steps.
 
 ---
 
