@@ -2,7 +2,7 @@
 
 # Database
 
-PostgreSQL 16, built from the numbered SQL files in [`db/migrations`](../../db/migrations). No ORM. Once a migration has run it can't be edited: the runner checks its hash and stops if it changed.
+PostgreSQL 16, built from the numbered SQL files in [`db/migrations`](../../db/migrations). No ORM. Once a migration has run you can't edit it, because the runner checks its hash and stops if anything changed.
 
 ```mermaid
 %%{init: {"theme": "base", "themeVariables": {"fontFamily": "Segoe UI, Arial, sans-serif", "primaryColor": "#ffffff", "primaryBorderColor": "#1d2758", "primaryTextColor": "#1d2758", "lineColor": "#56608a", "secondaryColor": "#fff1b3", "tertiaryColor": "#f4f6fb", "clusterBkg": "#f4f6fb", "clusterBorder": "#c9d0e6", "edgeLabelBackground": "#ffffff", "actorBkg": "#ffffff", "actorBorder": "#1d2758", "signalColor": "#1d2758", "noteBkgColor": "#fff1b3", "noteBorderColor": "#e2c65a", "activationBkgColor": "#e6eaf6"}}}%%
@@ -55,7 +55,7 @@ erDiagram
     }
 ```
 
-Each schema has one job, and the service's own login can only do what it needs to:
+Each schema has one job, and the service's DB login can only do what it actually needs to:
 
 | Schema | What's in it | Who can write |
 |---|---|---|
@@ -69,7 +69,7 @@ Each schema has one job, and the service's own login can only do what it needs t
 
 ## Rules the DB enforces itself
 
-These hold even if the Python is wrong or someone runs SQL by hand:
+These hold even if there's a bug in the Python or someone runs SQL by hand:
 
 - A closed request has an outcome and a closing time. An open one has neither.
 - Status changes have to be listed in `ref.status_transition`.
@@ -78,7 +78,7 @@ These hold even if the Python is wrong or someone runs SQL by hand:
 - "Another reason" needs a note.
 - History and the audit log can't be updated or deleted.
 
-[`test_requests.py`](../../tests/test_requests.py) tries to break each of these directly in SQL.
+[`test_requests.py`](../../tests/test_requests.py) tries to break each one of these directly in SQL.
 
 ## Handy queries
 
@@ -110,7 +110,7 @@ GROUP BY o.id, r.reference ORDER BY o.id;
 
 ## Tuning the hottest query
 
-The worker asks "what's due next?" about 12 times a second, so that query needs to be cheap. Measured with 220,000 messages in the table, 20,000 of them waiting:
+The worker asks "what's due next?" about 12 times a second, so that query has to be fast. I measured it with 220,000 messages in the table, 20,000 of them waiting:
 
 | Version | Time | Reads |
 |---|---|---|
@@ -118,9 +118,9 @@ The worker asks "what's due next?" about 12 times a second, so that query needs 
 | Partial index, compared with `clock_timestamp()` | 2.6 ms | All 20,000 waiting rows |
 | Partial index, compared with `now()` | **0.02 to 0.03 ms** | **2 pages** |
 
-The last step is a one-word change. `clock_timestamp()` can return a different value for each row, so Postgres can't use it to pick a starting point in the index. `now()` is fixed for the transaction, so it can.
+That last improvement was a one-word change. `clock_timestamp()` can return a different value for each row, so Postgres can't use it to pick a starting point in the index. `now()` stays the same for the whole transaction, so it can.
 
-This came out of [a drill](../operations/incidents.md#practice-an-index-disappears) that dropped the indexes on purpose. The partial indexes only cover waiting messages, so they stay small as the table grows.
+I found this during [a drill](../operations/incidents.md#practice-an-index-disappears) where I dropped the indexes on purpose. The partial indexes only cover waiting messages, so they stay small even as the table grows.
 
 ---
 

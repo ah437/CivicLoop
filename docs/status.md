@@ -2,7 +2,7 @@
 
 # Project status
 
-What works, what's been proven, and what still needs an account, a machine or a person.
+What works, what's actually been tested, and what still needs an account, a machine or a real person.
 
 ## Proven
 
@@ -28,9 +28,9 @@ What works, what's been proven, and what still needs an account, a machine or a 
 
 | What | Why it matters |
 |---|---|
-| Testing the wording with real people | The whole idea is that people *understand* the answer, and nobody's checked that. [The online test is built](product/wording-test.md) and needs people. A [review](product/wording-review.md) fixed four messages first |
-| Interviews with residents or 311 staff | The process maps rely on public documents |
-| Acceptance tests with someone playing the business | They pass as automated tests, but no one else has judged them |
+| Testing the wording with real people | The whole point is that people *understand* the answer, and nobody's checked that yet. [The online test is built](product/wording-test.md), it just needs people. A [review](product/wording-review.md) already fixed four messages |
+| Interviews with residents or 311 staff | The process maps are based on public documents only |
+| Acceptance tests with someone playing the business | They pass as automated tests, but nobody else has reviewed them |
 
 ## What's real, what's simulated
 

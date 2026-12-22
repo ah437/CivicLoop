@@ -2,28 +2,28 @@
 
 <img src="../images/section-architecture.svg" alt="Architecture" width="100%">
 
-CivicLoop sits between two systems that don't know about each other. Salesforce owns the conversation with the resident. ServiceNow owns the crew's work. CivicLoop owns the bits in between: the reference number, the rules and the history.
+CivicLoop sits in the middle of two systems that don't know about each other. Salesforce handles everything to do with the resident, and ServiceNow handles the crew's work. CivicLoop takes care of what's in between: the reference number, the business rules and the history.
 
 <img src="../../web/assets/architecture.svg" alt="Architecture diagram" width="100%">
 
 | Component | What it does | Code |
 |---|---|---|
-| **API** | Authenticates the caller, validates the event, applies the rules and saves everything in one transaction | [`api/`](../../src/civicloop/api), [`service.py`](../../src/civicloop/service.py) |
-| **Worker** | Drains the outbox in order, retries, runs health checks and compares records | [`worker.py`](../../src/civicloop/worker.py), [`outbox.py`](../../src/civicloop/outbox.py), [`reconcile.py`](../../src/civicloop/reconcile.py) |
-| **PostgreSQL** | Requests, history, inbox and outbox. Also enforces the rules that must never break | [`db/migrations`](../../db/migrations) |
+| **API** | Checks who's calling, validates the event, applies the rules and saves everything in one transaction | [`api/`](../../src/civicloop/api), [`service.py`](../../src/civicloop/service.py) |
+| **Worker** | Works through the outbox in order, retries failures, runs health checks and compares records | [`worker.py`](../../src/civicloop/worker.py), [`outbox.py`](../../src/civicloop/outbox.py), [`reconcile.py`](../../src/civicloop/reconcile.py) |
+| **PostgreSQL** | Requests, history, inbox and outbox. It also enforces the rules that should never be broken | [`db/migrations`](../../db/migrations) |
 | **Web UI** | The demo, the real-data page and the operations console | [`web/`](../../web) |
-| **Simulators** | Stand in for Salesforce and ServiceNow over real HTTP | [`src/simulators`](../../src/simulators) |
-| **Nginx** | The only thing with a public port. TLS, size limits, rate limits | [`infra/nginx`](../../infra/nginx) |
+| **Simulators** | Fake Salesforce and ServiceNow, but over real HTTP | [`src/simulators`](../../src/simulators) |
+| **Nginx** | The only thing with a public port. Handles TLS, size limits and rate limits | [`infra/nginx`](../../infra/nginx) |
 
-The API and the worker are the same codebase started with two different commands. They share a DB but scale separately.
+The API and the worker are the same codebase, just started with two different commands. They share a DB but can be scaled separately.
 
 ## Why an inbox and an outbox
 
-Picture the obvious version: an event comes in, you update the DB, then you call ServiceNow. If the process dies between those two steps, the DB says one thing and ServiceNow never heard about it. Flip the order and you get the opposite problem.
+The obvious way to do this is: an event comes in, you update the DB, then you call ServiceNow. But if the process crashes between those two steps, the DB has the change and ServiceNow never hears about it. Doing it the other way around just gives you the opposite problem.
 
-The outbox gets rid of that gap. "Tell ServiceNow" becomes a row in the same DB, written in the same transaction as the change itself. The worker picks it up afterwards and keeps trying until it's delivered.
+The outbox fixes that. "Tell ServiceNow" is saved as a row in the same DB, in the same transaction as the change itself. The worker picks it up afterwards and keeps trying until it goes through.
 
-The inbox does the same job in the other direction. Every event ID is recorded, so when a sender retries (and they do), the second copy gets the original answer back and nothing is applied twice.
+The inbox does the same thing for incoming events. Every event ID gets recorded, so if a sender retries (which happens a lot), the second copy just gets the original answer back and nothing is applied twice.
 
 ## Following one request
 
@@ -56,26 +56,26 @@ sequenceDiagram
 
 | Failure | What happens |
 |---|---|
-| The sender never got our reply, so it sends the event again | The inbox already has that ID. It gets the first answer back |
-| Events arrive out of order | Each work order counts its changes. Anything older than the last one applied is kept in the history but not applied |
+| The sender never got our reply, so it sends the event again | The inbox already has that ID, so it gets the first answer back |
+| Events arrive out of order | Each work order numbers its changes. Anything older than the last one applied goes into the history but isn't applied |
 | ServiceNow creates the order but its reply is lost | The next try searches for our key first, finds the order and moves on |
-| The other system is down, slow or rate-limiting us | Waits of about 2, 4, 8, 16 and 32 seconds, with some jitter. After six tries the message parks for an operator |
-| Our secret is wrong, or someone renamed a field | Parks straight away. Waiting won't fix it |
-| The worker dies mid-delivery | Its row lock is released, another worker picks the message up, and sending it again is safe |
+| The other system is down, slow or rate-limiting us | Retries after about 2, 4, 8, 16 and 32 seconds, with some jitter. After six tries the message is parked for an operator |
+| Our secret is wrong, or someone renamed a field | Parks right away, since retrying won't fix it |
+| The worker dies mid-delivery | Its row lock gets released, another worker picks up the message, and resending it is safe |
 | Both systems look healthy but disagree | Reconciliation catches it within 15 minutes |
 
-A parked message holds back later ones **for the same case or work order**, and nothing else. Sending the newer status first and replaying the older one later would undo the newer one.
+A parked message only holds back later messages **for the same case or work order**. Everything else keeps flowing. If the newer status went out first and the older one got replayed later, it would overwrite the newer one.
 
-This is what an outage looks like in the app. Three tries fail, the fourth gets through:
+Here's what an outage looks like in the app. The first three tries fail and the fourth gets through:
 
 <img src="../images/copies-system-down.png" alt="The three copies of a request that ran into an outage" width="100%">
 
 ## Known limits
 
-- **One region, one server, one DB.** Losing the server means a restore, not a failover. That's fine for a demo and wrong for a city.
-- **The worker keeps a DB connection open while it waits on HTTP.** With three senders that's three connections, so it doesn't matter yet. Around 50 senders it would, and leases would be the fix.
-- **Rate limits live in memory**, so two API instances would each allow the full rate. Nginx limits per address as well.
-- **Demo requests are never deleted.** History is append-only, so a busy public instance would need a retention policy.
+- **One region, one server, one DB.** If the server dies, you restore from backup. There's no failover. Fine for a demo, not for an actual city.
+- **The worker holds a DB connection open while it waits on HTTP.** With three senders that's only three connections, so it's not a problem yet. At around 50 senders it would be, and leases would fix it.
+- **Rate limits are kept in memory**, so two API instances would each allow the full rate. Nginx also limits per IP address.
+- **Demo requests never get deleted.** History is append-only, so a busy public instance would need a retention policy.
 
 ---
 

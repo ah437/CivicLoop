@@ -2,7 +2,7 @@
 
 # API
 
-There's an interactive version at `/api-docs` when the app is running, and an OpenAPI spec at `/openapi.json`. This page covers what you'd want to know before connecting a system to it.
+There's an interactive version at `/api-docs` when the app is running, and an OpenAPI spec at `/openapi.json`. This page covers what you'd need to know before hooking another system up to it.
 
 ## Authentication
 
@@ -20,7 +20,7 @@ curl -s http://localhost:8080/oauth/token \
 | `requests:read` | Read a request |
 | `metrics:read` | Read daily figures |
 
-Create a client with `civicloop create-client <name> --scope <scope>`. The secret is printed once. Only a hash is stored.
+Create a client with `civicloop create-client <name> --scope <scope>`. The secret is only printed once, and just a hash is stored.
 
 ## Sending events
 
@@ -55,18 +55,18 @@ The response tells you what happened:
 { "result": "APPLIED", "detail": "The team closed the request without doing the work", "reference": "CL-2026-001001", "repeat": false }
 ```
 
-`IGNORED` isn't an error. It means the event was understood and stored, but it was late or didn't change anything.
+`IGNORED` isn't an error. It just means the event was understood and stored, but it was either late or didn't change anything.
 
 ## Rules for senders
 
 1. **Give every event a unique `message_id`, and reuse it when you retry.** A repeat gets the original answer back with `"repeat": true`.
-2. **Increment `sequence` on every change to a work order.** That's how late events get spotted.
-3. **Retry on timeouts, 401, 404, 429 and 5xx, with backoff.** A 404 can just mean your event overtook ours.
-4. **Don't retry a 422.** The data is wrong. Fix it, then send it again with the same `message_id`.
+2. **Increment `sequence` on every change to a work order.** That's how late events get caught.
+3. **Retry on timeouts, 401, 404, 429 and 5xx, with backoff.** A 404 might just mean your event got here before ours did.
+4. **Don't retry a 422.** It means the data is wrong. Fix it, then resend with the same `message_id`.
 
 ## Errors
 
-Errors use `application/problem+json` (RFC 9457). Match on `code`. The text might change.
+Errors use `application/problem+json` (RFC 9457). Match on `code`, not the text, since the text might change.
 
 ```json
 {
