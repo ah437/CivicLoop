@@ -30,7 +30,7 @@ docs(readme): explain Toronto 311 before the problem
 ```
 
 - **One commit, one change.** Code goes in with its tests and docs. Fold typo fixes and follow-ups into the commit they belong to before you merge.
-- **Be specific.** If "update files" or "small fixes" would describe it, the message needs more.
+- **Be specific.** If "update files" or "small fixes" would describe it, the message needs more detail.
 - **Start with a verb, lowercase, no full stop**, in about 70 characters. Use the body for the reason, if it isn't obvious.
 - **Merge with "Rebase and merge"** when the commits stand on their own, or "Squash and merge" when they don't. That keeps "Merge pull request" commits out of `main`.
 - **Don't rewrite `main`.** Earlier commits don't follow this format, and they stay as they are.
@@ -41,4 +41,4 @@ docs(readme): explain Toronto 311 before the problem
 - Don't send test requests to a real 311 service.
 - Don't use the City's logo or imply the City is involved. [Here's why](docs/brand.md#why-theres-no-city-logo).
 - Say what's simulated, and don't claim something works until it's been tested.
-- Write for someone who just landed here: plain words, short sentences.
+- Write for someone who just found the repo: plain words, short sentences.

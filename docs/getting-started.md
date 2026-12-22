@@ -2,7 +2,7 @@
 
 # Getting started
 
-Pick the route that fits. The first one is what CI tests on every push.
+Pick whichever option fits what you want to do. The first one is what CI tests on every push.
 
 | You want to | Go to | You'll need |
 |---|---|---|
@@ -31,7 +31,7 @@ Open <http://localhost:8080>. The operations password is the `CONSOLE_PASSWORD` 
 
 ## Without Docker
 
-Use a DB you don't mind throwing away.
+Use a DB you don't mind wiping.
 
 ```bash
 python3 -m venv .venv && . .venv/bin/activate      # Windows: .venv\Scripts\activate
@@ -42,11 +42,11 @@ export ADMIN_DATABASE_URL=postgresql://postgres:<password>@localhost:5432/civicl
 python scripts/run_local.py
 ```
 
-Open <http://localhost:8000>. That one command runs the migrations, then starts the API, the worker and both simulators.
+Open <http://localhost:8000>. That one command runs the migrations and then starts the API, the worker and both simulators.
 
 ## The demo on GitHub Pages
 
-The site can run without a backend by replaying saved runs, and it says so on the page.
+The site can also run without a backend by replaying saved runs. It tells you on the page when it's doing that.
 
 1. On GitHub: **Settings**, **Pages**, **Source: GitHub Actions**.
 2. **Actions**, **Website**, **Run workflow**.
@@ -55,7 +55,7 @@ To record fresh runs, start the app and run `python scripts/record_demos.py http
 
 ## Azure
 
-Deployed and running since 20 December 2026. From [Azure Cloud Shell](https://shell.azure.com), with nothing to install:
+This has been deployed and running since 20 December 2026. You can do it from [Azure Cloud Shell](https://shell.azure.com) without installing anything:
 
 ```bash
 git clone https://github.com/ah437/CivicLoop.git && cd CivicLoop
@@ -63,13 +63,13 @@ git clone https://github.com/ah437/CivicLoop.git && cd CivicLoop
 ./scripts/azure_up.sh apply northcentralus you@example.com    # about 10 minutes, then it checks itself
 ```
 
-`apply` creates the resources from [`main.bicep`](../infra/azure/main.bicep), sets up the server through `az vm run-command` (so SSH stays closed), gets a certificate, and starts everything. Then it checks from outside that HTTPS works, the demo finishes, only ports 80 and 443 answer, and the database has no public address. `./scripts/azure_up.sh check` repeats those checks, and `server` sets up the server again without touching anything else.
+`apply` creates the resources from [`main.bicep`](../infra/azure/main.bicep), sets up the server through `az vm run-command` (so SSH can stay closed), gets a TLS certificate and starts everything. Then it checks from outside that HTTPS works, the demo runs to the end, only ports 80 and 443 respond, and the DB has no public address. `./scripts/azure_up.sh check` re-runs those checks, and `server` sets up the server again without touching anything else.
 
 | Good to know | |
 |---|---|
-| **Region** | Student subscriptions allow only some regions. `az policy assignment list` shows which. CivicLoop runs in North Central US |
-| **Cost** | About US$35 to 40 a month at list prices, before any free-tier allowance. Server, DB and disk are most of it |
-| **Memory** | The server has 1 GB. It runs fine, and swap covers the image build |
+| **Region** | Student subscriptions only allow certain regions, and `az policy assignment list` shows which ones. CivicLoop runs in North Central US |
+| **Cost** | About US$35 to 40 a month at list prices, before any free tier. The server, DB and disk make up most of it |
+| **Memory** | The server only has 1 GB. It runs fine, and swap covers the image build |
 | **Monthly** | `./scripts/restore_check.sh` on the server proves the newest backup restores. `./scripts/access-review.ps1` lists who has access |
 
 ```bash
@@ -78,7 +78,7 @@ az group delete -n civicloop      # removes everything and stops the bill
 
 ## Refreshing the city data
 
-**Actions**, **City data**, **Run workflow** downloads Toronto's file and counts it. Drop the result in `data/`, then update the hash and row count in [`data/sources.json`](../data/sources.json). The loader refuses any file that doesn't match.
+**Actions**, **City data**, **Run workflow** downloads Toronto's file and counts it. Put the result in `data/`, then update the hash and row count in [`data/sources.json`](../data/sources.json). The loader rejects any file that doesn't match.
 
 ---
 
