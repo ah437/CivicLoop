@@ -2,25 +2,25 @@
 
 # User stories
 
-What each story needs, how to tell it's done, and what was left out on purpose. [Traceability](../business/traceability.md) links each requirement to its tests.
+What each story needs, how to tell when it's done, and what I left out on purpose. [Traceability](../business/traceability.md) links each requirement to its tests.
 
 ## 1. I know why it closed
 
 **As** a resident whose request was closed without work, **I want** to know why, **so that** I can decide what to do.
 
-- Given a crew closes a request without doing the work, when they give no reason, then the system refuses and says what is missing.
+- Given a crew closes a request without doing the work, when they give no reason, then the system refuses and says what's missing.
 - Given they choose *Not found*, then I read what that means, the crew's note if there is one, and what to do next.
 - The answer never uses *cancelled*, *work order* or *division*.
 
-**Left out:** a place to argue with the decision. Someone would have to read and answer those, which makes it a service, not a screen.
+**Left out:** a way to dispute the decision. Someone would have to read and reply to those, which turns it into a whole service rather than a screen.
 **Size:** 3 points. **Built.** FR-04, FR-05, FR-11
 
 ## 2. I only report it once
 
-**As** someone reporting a problem others have seen, **I want** to hear the result too, **so that** I do not have to report it again.
+**As** someone reporting a problem others have already reported, **I want** to hear the result too, **so that** I don't have to report it again.
 
 - Given an open request for the same problem and place in the last 14 days, when I report it, then my report is joined, not cancelled.
-- I get my own reference number, and I am told about the first one.
+- I get my own reference number, and I'm told about the first one.
 - When the first report closes, mine closes with the same answer.
 - If the first person withdraws while I still need it, the request stays open.
 
@@ -29,11 +29,11 @@ What each story needs, how to tell it's done, and what was left out on purpose. 
 
 ## 3. My number keeps working
 
-**As** a resident whose request went to the wrong team, **I want** my number to stay the same, **so that** I am not lost between teams.
+**As** a resident whose request went to the wrong team, **I want** my number to stay the same, **so that** I don't get lost between teams.
 
-- Given a team says the work belongs to another team, then the request moves and my number does not change.
+- Given a team says the work belongs to another team, then the request moves and my number doesn't change.
 - I can see that it moved and who has it now.
-- Given it has moved twice, then a supervisor decides, and I am told that this is happening.
+- Given it has moved twice, then a supervisor decides, and I'm told that's happening.
 
 **Left out:** a deadline for the supervisor.
 **Size:** 5 points. **Built.** FR-06, FR-09
@@ -52,11 +52,11 @@ What each story needs, how to tell it's done, and what was left out on purpose. 
 
 **As** the operator, **I want** to see failures with their cause and fix them, **so that** nobody waits for an update that will never come.
 
-- A stopped message shows the request, the reason and how many others wait behind it.
+- A stopped message shows the request, the reason and how many others are waiting behind it.
 - I can send it again, or skip it with a reason. Either is recorded with my name.
 - I can find everything about one request from any of its numbers.
 
-**Left out:** alerts to a phone. There's a script that can call a webhook.
+**Left out:** phone alerts. There is a script that can call a webhook, though.
 **Size:** 5 points. **Built.** FR-12, FR-13
 
 ## 6. I know when to expect it
@@ -64,9 +64,9 @@ What each story needs, how to tell it's done, and what was left out on purpose. 
 **As** a resident who is waiting, **I want** an expected date, **so that** I know when to worry.
 
 - Given a team sets or changes a date, then I see the new date and why it changed.
-- Given the date passes, then I am told, and so is the team.
+- Given the date passes, then I'm told, and so is the team.
 
-**Not built.** It needs dates that teams actually trust, and a wrong date is worse than none.
+**Not built.** It needs dates that teams actually trust, and a wrong date is worse than no date.
 **Size:** 8 points. On the [roadmap](roadmap.md)
 
 ---

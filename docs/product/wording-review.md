@@ -2,7 +2,7 @@
 
 # Wording review
 
-Every message a resident can get, read one by one against five questions. This is a review by the project, with AI help. It is **not user testing**: nobody outside the project took part. It exists so the [first real test](wording-test.md) isn't spent finding obvious mistakes.
+I went through every message a resident can get, one by one, against five questions. This was a review done within the project, with AI help. It's **not user testing**, since nobody outside the project took part. The point was to catch the obvious mistakes so the [first real test](wording-test.md) isn't wasted on them.
 
 1. Is it true at the moment it's shown?
 2. Does it say what happened, in words a resident uses?
@@ -14,12 +14,12 @@ Every message a resident can get, read one by one against five questions. This i
 
 | Message | Problem | Now |
 |---|---|---|
-| **With the right team** | Not known yet. The team hasn't accepted it, and one demo moves it straight after | **A team has your request** |
-| **Moved to the right team** | Same thing. A request can move twice | **Moved to a different team** |
+| **With the right team** | We don't know that yet. The team hasn't accepted it, and one demo moves it right after | **A team has your request** |
+| **Moved to the right team** | Same issue. A request can move twice | **Moved to a different team** |
 | *Read the note from the team below* | The note is shown above this line, and reading it isn't a next step | *Read the note from the team. If you still need help, contact us and give your reference number.* |
-| *Contact 311 and give your reference number* | Someone could call the real 311 with a number from this demo | *Contact us and give your reference number* |
+| *Contact 311 and give your reference number* | Someone might call the real 311 with a number from this demo | *Contact us and give your reference number* |
 
-These make up wording version C.
+Together these are wording version C.
 
 ## What held up
 
@@ -31,9 +31,9 @@ These make up wording version C.
 
 | Where | Problem | Fixed |
 |---|---|---|
-| Website | A reply with no content was treated as an error. Page counts hid it. Walking through the new test exposed it | Yes, with a browser test |
+| Website | An empty reply was treated as an error. Page counts hid it, and walking through the new test is what exposed it | Yes, with a browser test |
 | Connecting real products | The public demo would have sent made-up cases to the real Salesforce org, where every update fails | Demo traffic always stays on the simulators |
-| Salesforce errors | Two errors that clear up by themselves were treated as permanent, so a person would've been called for nothing | Retried, with a test for each |
+| Salesforce errors | Two errors that clear up on their own were treated as permanent, so someone would have been called in for nothing | Now retried, with a test for each |
 
 ## Still a guess
 
@@ -41,7 +41,7 @@ These make up wording version C.
 - Whether *Already reported. We joined the two reports* sounds like a brush-off.
 - Whether *The work was not done* sounds like blame.
 
-Only real people can answer those.
+Only testing with real people can answer those.
 
 ---
 
