@@ -2,7 +2,7 @@
 
 # Functional specification
 
-What each part does, in enough detail to build or test it. The rules themselves are in the [decision tables](decision-tables.md), and message formats are in the [API docs](../architecture/api.md).
+What each part does, in enough detail that you could build or test it. The rules themselves are in the [decision tables](decision-tables.md), and message formats are in the [API docs](../architecture/api.md).
 
 ## Status
 
@@ -45,8 +45,8 @@ The mapping is data (`ref.external_status`), so renaming a status in Salesforce 
 
 1. Check the sender, then the message.
 2. If the message number is known, give the first answer again and stop.
-3. Look for an open request with the same type and place from the last 14 days. Reports of the same place wait for each other, so ten at once still make one job.
-4. **Found:** save the report as linked. Do not create a work order.
+3. Look for an open request with the same type and place from the last 14 days. Reports for the same place wait for each other, so ten arriving at once still end up as one job.
+4. **Found:** save the report as linked. Don't create a work order.
    **Not found:** give it to the team for that type, or the team the agent chose, and queue a work order.
 5. Queue an update to Salesforce with the reference number.
 
@@ -57,13 +57,13 @@ The mapping is data (`ref.external_status`), so renaming a status in Salesforce 
 **Starts when** ServiceNow sends an `order.*` event.
 
 1. Check the sender, the message and the message number.
-2. Find the work order by our key. If it is unknown, answer 404 so that the sender tries again.
-3. Lock the request, so that two updates take turns.
+2. Find the work order by our key. If it's unknown, return 404 so the sender tries again.
+3. Lock the request, so two updates can't run at the same time.
 4. Decide with BR-01 to BR-08.
 5. Save the history line whether or not the update was applied.
 6. Queue an update to Salesforce if the resident's answer changed. If the request closed, close linked reports too.
 
-**If a rule is broken:** answer 422 with the rule and the field. Keep the message so that an operator can see it.
+**If a rule is broken:** return 422 with the rule and the field. Keep the message so an operator can see it.
 
 ## F3. Answer the resident
 
@@ -86,7 +86,7 @@ Every change is in the audit log with a name and a time.
 
 ## F5. Compare records
 
-Every 15 minutes, read both systems and compare: status, outcome and team in Salesforce, and open or closed and the number of copies in ServiceNow. A difference is *on the way* if a message about it is waiting or was sent in the last two minutes. Anything else is a fault.
+Every 15 minutes, read both systems and compare: status, outcome and team in Salesforce, and open or closed and the number of copies in ServiceNow. A difference counts as *on the way* if a message about it is waiting or was sent in the last two minutes. Anything else is treated as a fault.
 
 ---
 

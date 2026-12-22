@@ -2,7 +2,7 @@
 
 # Fit-gap
 
-Could Salesforce and ServiceNow just do this themselves? Partly. This compares what they do out of the box with what the [requirements](requirements.md) need. It's based on product documentation, not on a vendor's input or a live system.
+Could Salesforce and ServiceNow just do this on their own? Partly. This page compares what they do out of the box with what the [requirements](requirements.md) need. It's based on the product docs, not on input from the vendors or a live system.
 
 | Need | Salesforce | ServiceNow | Gap | Filled by |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ Could Salesforce and ServiceNow just do this themselves? Partly. This compares w
 | **B. An integration platform**, such as MuleSoft or Azure Logic Apps | Ready-made connectors and monitoring | Licence cost. Business rules end up in diagrams that are hard to test |
 | **C. A small service in the middle** (chosen) | Rules in one place with tests. One history. A new system is a new connector | Someone must run it. It can fail too, so it needs a runbook |
 
-**Option C won here because the point of the project is to understand the problem**, and C puts every part of it in the open. A city that already pays for an integration platform should take a hard look at B first. The rules, the outcome list and the tests would still carry over.
+**I went with option C because the point of this project is to understand the problem**, and C keeps every part of it visible. A city that already pays for an integration platform should seriously look at B first. The rules, the outcome list and the tests would all still carry over.
 
 ## What needs a release, and what doesn't
 
