@@ -2,7 +2,7 @@
 
 # Power BI report
 
-A four-page report on top of the same DB, for whoever runs the service or decides what to change next.
+A four-page report built on the same DB, for whoever runs the service or decides what to change next.
 
 | Page | Question it answers | Who it's for |
 |---|---|---|
@@ -30,7 +30,7 @@ You'll need Windows and [Power BI Desktop](https://www.microsoft.com/power-platf
 1. Download the repo and open `powerbi/CivicLoop.pbip`.
 2. When it asks how to connect to the sample files, pick **Anonymous**. If it asks about privacy levels, pick **Public**. The files are simulated and already public.
 3. Click **Refresh now** in the yellow bar. The report opens empty until you do.
-4. Check the numbers below. They were worked out from the same files outside Power BI, so if something doesn't match, the report has a bug. All of them matched on 20 December 2026.
+4. Check the numbers below. I calculated them from the same files outside Power BI, so if something doesn't match, there's a bug in the report. All of them matched on 20 December 2026.
 
 | Measure, with no filters | Expected |
 |---|---|
@@ -45,13 +45,13 @@ You'll need Windows and [Power BI Desktop](https://www.microsoft.com/power-platf
 
 5. Right-click a parked message on the first page, then **Drill through**, **One request**. The steps should belong to that request only.
 
-If a visual errors out, fix it in Power BI Desktop and save. It writes back to the same text files, so the fix shows up as a normal Git diff.
+If a visual throws an error, fix it in Power BI Desktop and save. It writes back to the same text files, so the fix shows up as a normal Git diff.
 
 ## Using live data
 
 Under **Transform data**, **Edit parameters**, set `Source` to `Database` and fill in the server and DB name. Sign in as `civicloop_report` with `REPORT_DB_PASSWORD`. That login can only read the `report` views. The Compose DB isn't exposed publicly, so use an SSH tunnel or run without Docker.
 
-Refresh it by hand. Scheduled refresh against a private DB needs a gateway machine, which isn't worth it for a weekly look.
+Refresh it manually. Scheduled refresh against a private DB needs a gateway machine, which isn't worth it for something you check once a week.
 
 ## Data model
 
@@ -66,17 +66,17 @@ flowchart LR
     Decision
 ```
 
-Filters follow the arrows. `Request` deliberately isn't linked to `Calendar`. There'd be two paths from a date to a message, and Power BI would switch one off.
+Filters follow the arrows. `Request` isn't linked to `Calendar` on purpose, because then there'd be two paths from a date to a message and Power BI would turn one of them off.
 
 | Choice | Why |
 |---|---|
 | Views, not tables | The service can change its tables without breaking the report |
 | Counts for test answers, not percentages | With six people, 83% sounds a lot more solid than it is |
-| A message that's still waiting counts as late | Otherwise an outage makes the on-time number look *better* |
+| A message that's still waiting counts as late | Otherwise an outage would make the on-time KPI look *better* |
 | Delivery time, not request duration | Request durations come from the simulators, so showing them as performance would be misleading |
 | `SAMPLE` answers flagged in red | They're made up, to show how the page works |
 
-The sample data comes from one real six-minute run with faults switched on. The export spreads it over 14 days so the charts have a shape. Everything else is as measured. To regenerate it, run `scripts/export_powerbi_sample.py`.
+The sample data comes from one real six-minute run with faults turned on. The export spreads it over 14 days so the charts have something to show. Everything else is exactly as measured. To regenerate it, run `scripts/export_powerbi_sample.py`.
 
 Measures are defined in [`Figures.tmdl`](../../powerbi/CivicLoop.SemanticModel/definition/tables/Figures.tmdl), each with a description that also shows up inside Power BI.
 
@@ -84,9 +84,9 @@ Measures are defined in [`Figures.tmdl`](../../powerbi/CivicLoop.SemanticModel/d
 
 | If you see | Then |
 |---|---|
-| On-time share below 95% | Open *Why attempts failed*. *Unavailable* is on their side. *Refused* is a field or a rule, and needs a person |
-| *Failed, then arrived* climbing while on-time looks fine | Retries are hiding a problem. Talk to that system's owner before it gets worse |
-| The same error on several parked messages | One cause. Fix it once, replay them all |
+| On-time share below 95% | Open *Why attempts failed*. *Unavailable* means the problem is on their side. *Refused* means a field or a rule, and needs a person |
+| *Failed, then arrived* going up while on-time looks fine | Retries are covering up a problem. Talk to whoever owns that system before it gets worse |
+| The same error on several parked messages | It's probably one cause. Fix it once and replay them all |
 | *Confident but wrong* above 1 in 30 | Stop and rewrite the wording, even if *Understood* went up |
 
 ## What's been checked
@@ -97,7 +97,7 @@ Measures are defined in [`Figures.tmdl`](../../powerbi/CivicLoop.SemanticModel/d
 | Data model loaded with Microsoft's Tabular library | 14 tables, 11 relationships, 19 measures, no errors |
 | Every field exists, samples have every column, visuals fit and don't overlap | [`check_powerbi.py`](../../scripts/check_powerbi.py), in CI |
 | Opens and refreshes in Power BI Desktop | Yes, after one fix. See below |
-| DAX returns the right numbers | All 8 rows in the table above match. So do the four cards when filtered to ServiceNow: 99.8%, 0, 63 and 7.7 seconds |
+| DAX returns the right numbers | All 8 rows in the table above match. So do the four KPI cards when filtered to ServiceNow: 99.8%, 0, 63 and 7.7 seconds |
 | Drill-through | One request, 7 steps and 5 messages, same as the files |
 | `Database` mode | **Not checked yet** against a live DB |
 
@@ -107,7 +107,7 @@ Measures are defined in [`Figures.tmdl`](../../powerbi/CivicLoop.SemanticModel/d
 |---|---|
 | The report wouldn't open. Power BI Desktop refuses a table called `Measures` | Microsoft's schemas and its Tabular library both accept the name. The table is now `Figures`, and CI rejects the old name |
 | The drill-through page showed 1 message when there were 5 | Power BI passes the clicked row's filters along unless told not to |
-| Pale titles, cut-off text, an empty row and a pointless total | You have to look at it |
+| Pale titles, cut-off text, an empty row and a total that didn't make sense | You only catch these by actually looking at it |
 
 ---
 

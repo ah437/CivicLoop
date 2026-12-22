@@ -2,7 +2,7 @@
 
 # Simulators
 
-[`src/simulators`](../../src/simulators) is a small FastAPI app that pretends to be Salesforce and ServiceNow. It speaks real HTTP, issues and checks real tokens, and can fail on command. CivicLoop can't tell the difference.
+[`src/simulators`](../../src/simulators) is a small FastAPI app that pretends to be Salesforce and ServiceNow. It uses real HTTP, issues and checks real tokens, and can fail whenever you tell it to. From CivicLoop's side it looks the same as the real thing.
 
 ## What they copy
 
@@ -19,7 +19,7 @@
 
 ## What they don't copy
 
-Field and row permissions, governor limits, flows, approvals, the actual screens, realistic latency, and anything CivicLoop doesn't call. If it works against the simulator, the logic is right. It doesn't prove the real products are configured right.
+Field and row permissions, governor limits, flows, approvals, the actual screens, realistic latency, and anything CivicLoop doesn't call. So if something works against the simulator, the logic is right, but that doesn't prove the real products are set up correctly.
 
 ## Breaking things on purpose
 
@@ -39,7 +39,7 @@ curl -X POST localhost:8100/control/faults -H 'Content-Type: application/json' \
 | `reject_token` | 401 |
 | `rename_field` | Acts as if a field no longer exists |
 
-Use `calls` or `seconds` to end a fault, and `match` to hit only requests containing some text. [`scripts/drill.py`](../../scripts/drill.py) wraps these into full failure drills.
+Use `calls` or `seconds` to control when a fault ends, and `match` to only hit requests containing some text. [`scripts/drill.py`](../../scripts/drill.py) combines these into full failure drills.
 
 ---
 
