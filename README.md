@@ -26,17 +26,17 @@
 
 ## What is CivicLoop?
 
-When a resident reports a problem to their city, the report often has to pass through more than one system before anyone fixes it. CivicLoop keeps that request in sync from start to finish, and makes sure the resident finds out how it ended.
+When you report a problem to the city, your request usually goes through a couple of different systems before someone actually fixes it. CivicLoop keeps that request in sync the whole way through, and makes sure you find out how it ended.
 
-It's an integration service between two systems: Salesforce, where the report comes in, and ServiceNow, where the crew gets its work order. It runs out of the box against simulated copies of both, with made-up requests and real public 311 statistics.
+Under the hood it's an integration service between Salesforce, where the report comes in, and ServiceNow, where the crew gets the work order. Out of the box it runs against simulated versions of both, using made-up requests and real public 311 stats.
 
 ## What is Toronto 311?
 
-311 is the City of Toronto's front door for anything that isn't an emergency. Instead of working out which department looks after potholes, you contact 311 and they pass it on. It runs 24/7, in more than 180 languages. Emergencies still go to 911.
+311 is how you reach the City of Toronto for anything that isn't an emergency. You don't need to know which department handles potholes, you just contact 311 and they route it. It's open 24/7 and works in 180+ languages. Emergencies still go to 911.
 
-People use it to ask questions ("when does my library open?") and to open **service requests**, which is when the City needs to go and do something. These teams received the most in the City's 2025 open data:
+People use it for questions ("when does my library open?") and for **service requests**, where the City actually has to go out and do something. Here are the teams that got the most requests in the City's 2025 open data:
 
-| City team | Requests in 2025 | What people ask for |
+| City team | Requests in 2025 | Common requests |
 |---|---:|---|
 | **Solid Waste Management** | 170,443 | Missed garbage pickup, broken bins, furniture left at the curb |
 | **Transportation** | 130,056 | Potholes, snow on sidewalks, broken traffic signals |
@@ -46,38 +46,38 @@ People use it to ask questions ("when does my library open?") and to open **serv
 
 **How a request works**
 
-1. You report the problem by phone, on the website, in the 311 app, or at a counter in person.
+1. You report it by phone, online, in the 311 app, or in person at a counter.
 2. You get a reference number.
-3. 311 sends the request to the team responsible, and they deal with it.
-4. You check the status online or by phone with that number, or opt in to email or text updates.
+3. 311 sends it to the team that owns it, and they handle it.
+4. You can check the status online or by phone with your number, or sign up for email/text updates.
 
-<sub>Sources: [311 FAQ](https://www.toronto.ca/home/311-toronto-at-your-service/311-frequently-asked-questions/), [311 communications report, June 2026](https://www.toronto.ca/legdocs/mmis/2026/cc/bgrd/backgroundfile-288660.pdf) and [City of Toronto open data](docs/business/README.md#the-problem), counted by this project.</sub>
+<sub>Sources: [311 FAQ](https://www.toronto.ca/home/311-toronto-at-your-service/311-frequently-asked-questions/), [311 communications report, June 2026](https://www.toronto.ca/legdocs/mmis/2026/cc/bgrd/backgroundfile-288660.pdf) and [City of Toronto open data](docs/business/README.md#the-problem). The counts are my own, from the open data.</sub>
 
 ## The problem
 
-Report a missed garbage bin in Toronto and the request might end up as **Cancelled**. Did a crew come? Was it a duplicate? Should you report it again? The public record doesn't say.
+If you report a missed garbage bin in Toronto, your request might end up marked **Cancelled**, and that's all you get. You can't tell if a crew showed up, if it was flagged as a duplicate, or if you should report it again.
 
 <p align="center"><img src="docs/images/problem.svg" alt="The public record shows only the status Cancelled. CivicLoop shows what happened, a note from the team, and what to do next" width="100%"></p>
 
-That isn't rare. Toronto's 2025 file has 500,269 requests, and **51,669 of them were cancelled, with no reason in the data**. It happens in every ward.
+This happens a lot. Toronto's 2025 file has 500,269 requests, and **51,669 were cancelled with no reason in the data**. It's spread across every ward, not just a few.
 
 <p align="center"><img src="docs/images/cancelled-by-ward.svg" alt="Map of Toronto's 25 wards. The share of requests cancelled runs from 8 to 13 percent" width="86%"></p>
 
-Vancouver publishes a closing reason, so it can be done. Toronto has said it's working on this too: a [June 2026 City report](https://www.toronto.ca/legdocs/mmis/2026/cc/bgrd/backgroundfile-288660.pdf) plans clearer outcomes for every request by the end of 2027. CivicLoop explores what the systems underneath would need to do to make that possible.
+Vancouver already publishes a closing reason, so it's clearly doable. Toronto is working on it too: a [June 2026 City report](https://www.toronto.ca/legdocs/mmis/2026/cc/bgrd/backgroundfile-288660.pdf) plans clearer outcomes for every request by the end of 2027. CivicLoop is my attempt at working out what the systems behind 311 would need to do to support that.
 
 ## How CivicLoop builds on 311
 
-CivicLoop takes the 311 idea, one place to report and one number to track, and works on the part residents don't see: what happens between the report and the answer.
+311 already gives you one place to report and one number to track. CivicLoop focuses on the part residents never see, which is everything between the report and the answer.
 
 | Area | What it does |
 |---|---|
-| **Digital workflow** | A request can't be closed without an outcome. The resident gets a plain explanation and a next step, not just a status. |
-| **Request management** | One reference number for the whole life of the request, even if it changes teams. Repeat reports of the same problem are linked. |
-| **Systems integration** | Intake and field work stay in sync, even when messages are lost, repeated or late. |
-| **Automation** | Routing, retries and duplicate checks run on their own. A person steps in only when the rules can't decide or a message keeps failing. |
-| **Operational visibility** | Staff can see what's stuck and why, fix it, and trace any request through both systems. |
+| **Digital workflow** | A request can't close without an outcome, so the resident gets a plain explanation and a next step instead of just a status. |
+| **Request management** | One reference number for the whole request, even if it moves between teams. Repeat reports of the same problem get linked together. |
+| **Systems integration** | Intake and field work stay in sync, even when messages get lost, repeated or arrive late. |
+| **Automation** | Routing, retries and duplicate checks happen automatically. Someone only needs to step in when the rules can't decide or a message keeps failing. |
+| **Operational visibility** | Staff can see what's stuck and why, fix it, and trace a request through both systems. |
 
-[Try it live](https://civicloop-4zjzla.northcentralus.cloudapp.azure.com), or watch one request that went to the wrong team first. You see it from three sides: what the resident sees, what the business rules decided, and every message the software sent.
+You can [try it live](https://civicloop-4zjzla.northcentralus.cloudapp.azure.com), or watch the GIF below of a request that went to the wrong team first. It shows three views of the same request: what the resident sees, what the business rules decided, and every message the system sent.
 
 <p align="center"><img src="docs/images/demo.gif" alt="Demo: a report goes to the wrong team, gets moved, and closes with the same reference number" width="100%"></p>
 
@@ -85,77 +85,77 @@ CivicLoop takes the 311 idea, one place to report and one number to track, and w
 
 <p align="center"><img src="docs/images/journey.svg" alt="Four steps: report in Salesforce, route in CivicLoop, work in ServiceNow, answer back to the resident" width="100%"></p>
 
-The happy path is easy. Most of the work went into the other four:
+When everything goes right it's pretty simple. Most of the work went into handling these four cases:
 
 | What happens | What CivicLoop does |
 |---|---|
-| **The crew can't do the job** | Won't close the request until the crew picks a reason. The resident gets that reason and a next step. |
+| **The crew can't do the job** | The request can't close until the crew picks a reason. The resident gets that reason plus a next step. |
 | **Two people report the same thing** | Links the reports, sends one crew, and answers both people. |
-| **It goes to the wrong team** | Opens a new work order for the right team. The reference number stays the same. |
-| **ServiceNow goes down** | Holds the message and retries with backoff. If six tries fail, it stops and flags an operator. |
+| **It goes to the wrong team** | Opens a new work order for the right team. The reference number doesn't change. |
+| **ServiceNow goes down** | Holds the message and retries with backoff. After six failed tries it stops and flags an operator. |
 
-All of these are in the demo. The exact rules are in the [decision tables](docs/business/decision-tables.md).
+You can run all of these in the demo. The exact rules are in the [decision tables](docs/business/decision-tables.md).
 
 ## Architecture
 
 <p align="center"><img src="web/assets/architecture.svg" alt="Architecture diagram: Salesforce, the CivicLoop API, PostgreSQL, the worker, ServiceNow, the web UI, Power BI and the simulators" width="100%"></p>
 
-The hard part of syncing two systems isn't sending a message. It's what happens when a reply gets lost, or the same message shows up twice, or updates arrive in the wrong order.
+Sending a message from one system to another isn't the hard part. The hard part is dealing with a reply that never comes back, the same message showing up twice, or updates arriving out of order.
 
-CivicLoop handles that with an **inbox and outbox** in PostgreSQL. An incoming event, the change it causes and the messages that need to go out are all saved in [one DB transaction](src/civicloop/service.py), so they either all happen or none do. A separate [worker](src/civicloop/outbox.py) then delivers the outgoing messages, in order, and retries the ones that fail.
+To handle that, CivicLoop uses an **inbox and outbox** in PostgreSQL. The incoming event, whatever it changes, and the messages that need to go out are all saved in [one DB transaction](src/civicloop/service.py), so either all of it happens or none of it does. A separate [worker](src/civicloop/outbox.py) then sends the outgoing messages in order and retries any that fail.
 
-Every message has an ID and every work-order update has a sequence number. That makes repeats and late arrivals safe to ignore.
+Each message has an ID and each work-order update has a sequence number, so repeats and late arrivals can just be ignored.
 
 <p align="center"><img src="docs/images/outage.svg" alt="ServiceNow is down for three tries. The fourth works, and only one work order is created" width="100%"></p>
 
 ### Does it hold up?
 
-The [failure test](tests/test_failure.py) pushes 2,000 requests through the real service while messages repeat, arrive out of order, and 30% of outgoing calls fail. Half of those fail *after* the other system has already saved the work, which is the nasty case. The same traffic also goes through a simple "apply it and retry" design for comparison.
+The [failure test](tests/test_failure.py) runs 2,000 requests through the real service while messages get repeated, arrive out of order, and 30% of outgoing calls fail. Half of those failures happen *after* the other system already saved the change, which is the tricky case. For comparison, the same traffic also runs through a simple "apply it and retry" design.
 
 <p align="center"><img src="web/assets/results.svg" alt="Requests left in the wrong state out of 2,000. Simple design: 419, 438, 452. CivicLoop: 0, 0, 0" width="100%"></p>
 
-| | Target | Measured |
+| | Target | Result |
 |---|---|---|
 | Lost updates or duplicate work orders | 0 | 0 across 6,000 requests |
 | Updates delivered within 60 seconds | 95% at 20 reports/min | 100% at 120 reports/min |
-| Recovery after losing the database | Under 60 minutes | 21 seconds, from backup to running |
+| Recovery after losing the DB | Under 60 minutes | 21 seconds, from backup to running |
 
-These ran on a dev machine and on GitHub's runners, against the simulators. [Testing](docs/architecture/testing.md) covers the method and its limits.
+These were run on a dev machine and on GitHub's runners, against the simulators. [Testing](docs/architecture/testing.md) goes into how they were run and what they don't cover.
 
 ## The app
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="docs/images/screen-demo.png" alt="Demo page: the message route and the three copies of a request"><br><b>Demo</b><br>Five situations, run live. One request seen by the resident, the team and the system.</td>
-    <td width="50%" valign="top"><img src="docs/images/screen-operations.png" alt="Operations page with one stopped message"><br><b>Operations</b><br>Stopped messages with the cause, plus replay, skip, search by trace ID, and a check that both systems agree.</td>
+    <td width="50%" valign="top"><img src="docs/images/screen-demo.png" alt="Demo page: the message route and the three copies of a request"><br><b>Demo</b><br>Run five scenarios live and see one request from the resident's, the team's and the system's side.</td>
+    <td width="50%" valign="top"><img src="docs/images/screen-operations.png" alt="Operations page with one stopped message"><br><b>Operations</b><br>Stopped messages and why they stopped. You can replay, skip, search by trace ID, and check that both systems agree.</td>
   </tr>
   <tr>
     <td width="50%" valign="top"><img src="docs/images/screen-real-data.png" alt="Real data page with a map of Toronto's wards"><br><b>Real data</b><br>How 500,269 real Toronto requests ended, by type and by ward.</td>
-    <td width="50%" valign="top"><img src="docs/images/screen-how-it-works.png" alt="How it works page with the architecture diagram"><br><b>How it works</b><br>The design, the guarantees and the limits, for people who won't read the docs.</td>
+    <td width="50%" valign="top"><img src="docs/images/screen-how-it-works.png" alt="How it works page with the architecture diagram"><br><b>How it works</b><br>The design, what it guarantees and where it falls short, without having to read the docs.</td>
   </tr>
 </table>
 
 ### Power BI report
 
-Four pages on top of the same DB: delivery performance, what people understood, how the rules compare, and a drill-through to any single request. [More on the report](docs/operations/power-bi.md).
+Four pages built on the same DB: delivery performance, what people understood, how the rules compare, and a drill-through to any single request. [More on the report](docs/operations/power-bi.md).
 
 <p align="center"><a href="docs/operations/power-bi.md"><img src="docs/images/power-bi-operations.png" alt="Power BI report: 99.0% of messages sent on time, 6 stopped, 87 recovered without help" width="100%"></a></p>
 
 ## Tech stack
 
-| Layer | What's used |
+| Layer | Tools |
 |---|---|
 | **Backend** | Python 3.13, FastAPI, Pydantic, psycopg 3 |
 | **Data** | PostgreSQL 16 with triggers, partial indexes and separate roles. Plain SQL migrations |
 | **Integrations** | Salesforce REST API, ServiceNow Table API, OAuth 2.0 client credentials |
-| **Frontend** | HTML, CSS and JavaScript modules. No framework and no build step |
+| **Frontend** | HTML, CSS and JS modules. No framework, no build step |
 | **Infrastructure** | Docker Compose, Nginx, Azure (Bicep, VM, PostgreSQL Flexible Server, Key Vault, Monitor), Bash, PowerShell |
-| **Quality** | pytest, Playwright, ruff, mypy, GitHub Actions |
-| **Reporting** | Power BI project files over read-only SQL views |
+| **Testing and CI** | pytest, Playwright, ruff, mypy, GitHub Actions |
+| **Reporting** | Power BI project files on top of read-only SQL views |
 
 ## Quick start
 
-You'll need Docker and Python 3. No accounts or API keys.
+All you need is Docker and Python 3. No accounts or API keys.
 
 ```bash
 git clone https://github.com/ah437/CivicLoop.git
@@ -164,9 +164,9 @@ python3 scripts/make_env.py      # writes .env with random secrets
 docker compose up --build
 ```
 
-Open **http://localhost:8080**. To get into the operations page, sign in as `operator` with the `CONSOLE_PASSWORD` from your `.env`.
+Then open **http://localhost:8080**. To get into the operations page, log in as `operator` with the `CONSOLE_PASSWORD` from your `.env`.
 
-CI runs these same steps on a clean machine for every push, so they should just work. If you'd rather skip Docker, or want to set up Azure or Power BI, see [Getting started](docs/getting-started.md).
+CI runs these exact steps on a clean machine on every push, so they should work first try. If you want to skip Docker, or set up Azure or Power BI, check out [Getting started](docs/getting-started.md).
 
 <details>
 <summary><b>Project layout</b></summary>
@@ -190,20 +190,20 @@ docs/                everything else
 
 | Part | Status |
 |---|---|
-| **Service, API, worker and UI** | Working. 147 tests on every push, including one with 30% of calls failing |
-| **Docker, backup and restore** | Working. CI does it from a clean machine every time |
-| **Power BI report** | Working. Opened and checked in Power BI Desktop against the raw data |
-| **Salesforce** | Client, Apex and metadata are written. Next: connect a real org |
-| **ServiceNow** | Client is written, and both scripts are tested in Node. Next: connect a real instance |
-| **Azure** | Running at [civicloop-4zjzla.northcentralus.cloudapp.azure.com](https://civicloop-4zjzla.northcentralus.cloudapp.azure.com). Deployed with one command, and checked from outside |
-| **User testing** | The [online test](docs/product/wording-test.md) is built. Next: real people |
+| **Service, API, worker and UI** | Working. 147 tests run on every push, including one where 30% of calls fail |
+| **Docker, backup and restore** | Working. CI does all of it from a clean machine every time |
+| **Power BI report** | Working. Opened in Power BI Desktop and checked against the raw data |
+| **Salesforce** | Client, Apex and metadata are done. Next step is connecting a real org |
+| **ServiceNow** | Client is done, and both scripts are tested in Node. Next step is connecting a real instance |
+| **Azure** | Live at [civicloop-4zjzla.northcentralus.cloudapp.azure.com](https://civicloop-4zjzla.northcentralus.cloudapp.azure.com). Deployed with one command and checked from outside |
+| **User testing** | The [online test](docs/product/wording-test.md) is ready. Next step is getting real people to take it |
 
-[Full status](docs/status.md), including what's simulated. There's also a note on [how this was built](docs/how-this-was-built.md), including the AI assistance.
+See the [full status](docs/status.md) for what's simulated and what isn't. I also wrote up [how this was built](docs/how-this-was-built.md), including where AI helped.
 
 ## About this project
 
-CivicLoop is an independent portfolio project inspired by 311 Toronto. It isn't affiliated with or endorsed by the City of Toronto. To report a real problem, use [311 Toronto](https://www.toronto.ca/home/311-toronto-at-your-service/).
+CivicLoop is an independent portfolio project inspired by 311 Toronto. It's not affiliated with or endorsed by the City of Toronto. If you need to report a real problem, use [311 Toronto](https://www.toronto.ca/home/311-toronto-at-your-service/).
 
 The code is [MIT](LICENSE). City data contains information licensed under the [Open Government Licence – Toronto](https://open.toronto.ca/open-data-licence/) and the [Open Government Licence – Vancouver](https://opendata.vancouver.ca/pages/licence/).
 
-CivicLoop's name, logo and design are its own. The City's logo and 311 marks are [deliberately not used](docs/brand.md#why-theres-no-city-logo).
+CivicLoop's name, logo and design are its own. I [deliberately left out](docs/brand.md#why-theres-no-city-logo) the City's logo and 311 marks.
