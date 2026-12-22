@@ -2,12 +2,12 @@
 
 # Acceptance tests
 
-Twenty checks for someone on the business side to run by hand. They're all covered by automated tests too, but a test can't tell you whether the answer is any *good*.
+Twenty checks for someone on the business side to run manually. They're all covered by automated tests too, but an automated test can't tell you whether the answer is actually *good*.
 
 > [!IMPORTANT]
-> Nothing here has been signed off yet. The last column stays empty until somebody who didn't build this runs them.
+> Nothing here has been signed off yet. The last column stays empty until someone who didn't build this runs them.
 
-**Setup:** start the app, then open the demo in one tab and the operations page in another. In the five demo scenarios the crew's steps happen by themselves. For everything else, use the interactive API page at `/api-docs`.
+**Setup:** start the app, then open the demo in one tab and the operations page in another. In the five demo scenarios, the crew's steps happen automatically. For everything else, use the interactive API page at `/api-docs`.
 
 | # | Requirement | Do this | Expect | Result |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 # Change request 01: a reason for unsafe weather
 
-*A worked example of how a change would be assessed. Nobody asked for this one, and it isn't built.*
+*An example of how I'd assess a change. Nobody actually asked for this one, and it isn't built.*
 
 | | |
 |---|---|
@@ -12,12 +12,12 @@
 
 ## Is an outcome the right answer?
 
-An outcome closes a request. But a missed collection still needs doing after a storm. So two different things hide in this request:
+An outcome closes a request. But a missed collection still needs to happen after a storm. So there are really two different things in this request:
 
 1. **The work will still happen, later.** Nothing has closed. This is a delay, and the resident needs a new date.
 2. **The work will not happen**, because the next regular collection covers it. This is an outcome.
 
-**Recommendation:** accept part 2, and defer part 1. A delay needs a date from ServiceNow, a new resident message and a rule for when the date passes.
+**Recommendation:** accept part 2 and push part 1 to later. A delay needs a date from ServiceNow, a new resident message and a rule for when the date passes.
 
 ## Impact of part 2
 
@@ -32,7 +32,7 @@ An outcome closes a request. But a missed collection still needs doing after a s
 | Documents | Decision tables, acceptance test 05 | Small |
 | Power BI | None. New outcomes appear by themselves | None |
 
-**Risk:** the list grows until nobody reads it. Limit it to eight, and remove any reason used in fewer than 1 in 200 closings after a quarter.
+**Risk:** the list keeps growing until nobody reads it. Cap it at eight, and after a quarter, remove any reason used in fewer than 1 in 200 closings.
 
 **Decision:** part 2 ready to build. Part 1 goes on the [roadmap](../product/roadmap.md) as "Delays with a date".
 

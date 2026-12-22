@@ -2,9 +2,9 @@
 
 # Decision tables
 
-The business rules, written so you can check them without reading any code. [`rules.py`](../../src/civicloop/rules.py) implements them and [`test_rules.py`](../../tests/test_rules.py) tests every row.
+All the business rules, written out so you can check them without reading any code. [`rules.py`](../../src/civicloop/rules.py) implements them and [`test_rules.py`](../../tests/test_rules.py) tests every row.
 
-These are proposals, not City policy.
+These are my proposals, not City policy.
 
 ## BR-01: allowed status changes
 
@@ -82,7 +82,7 @@ A message that was **refused** doesn't count as seen, so once it's fixed it can 
 | `OTHER_REASON` | The team closed this request without doing the work. | Read the note from the team. |
 | `WITHDRAWN` | You asked to cancel this request. | You do not need to do anything. |
 
-Vancouver's published reasons were the starting point. That list has some overlap and some internal jargon, like *Closed automatically and sent to service group*. This one is shorter, and every reason comes with a next step.
+I started from Vancouver's published reasons. Their list has some overlap and some internal jargon, like *Closed automatically and sent to service group*. This one is shorter, and every reason comes with a next step.
 
 ---
 
