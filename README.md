@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.gif" alt="CivicLoop: when a 311 request closes, the resident should know why" width="100%">
+  <img src="docs/images/banner.gif" alt="CivicLoop: when a 311 request closes, the resident should know why. The film follows one missed-bin report: a resident sends it, CivicLoop routes it to the right team, a crew does the work, and the resident reads what happened" width="100%">
 </p>
 
 <p align="center">

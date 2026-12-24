@@ -37,10 +37,11 @@ pip install fonttools brotli
 python design/build.py
 ```
 
-The animated banner at the top of the main README is drawn by [`design/banner_gif.py`](../design/banner_gif.py). It also needs Pillow and `rsvg-convert`:
+The film at the top of the main README is a web page, [`design/banner.html`](../design/banner.html), that [`design/banner_gif.py`](../design/banner_gif.py) turns into a GIF. It uses the same wards, icons, stages and wording as the app, and loops every 12 seconds. You'll need [gifsicle](https://www.lcdf.org/gifsicle/) too:
 
 ```bash
-pip install pillow
+pip install playwright pillow numpy
+playwright install chromium
 python design/banner_gif.py
 ```
 
