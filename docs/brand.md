@@ -37,6 +37,13 @@ pip install fonttools brotli
 python design/build.py
 ```
 
+The animated banner at the top of the main README is drawn by [`design/banner_gif.py`](../design/banner_gif.py). It also needs Pillow and `rsvg-convert`:
+
+```bash
+pip install pillow
+python design/banner_gif.py
+```
+
 The app's stylesheet repeats the same values at the top of [`style.css`](../web/assets/style.css).
 
 ## Why there's no City logo

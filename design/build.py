@@ -19,13 +19,18 @@ def logos() -> None:
         c.save(f"web/assets/brand/{name}.svg")
 
 
-def sheets(c: Canvas, x: float, y: float, w: float = 360, h: float = 290) -> None:
-    """The three copies, fanned out."""
-    for i, (fill, label) in enumerate(((PINK, "System copy"), (CANARY, "Team copy"), (WHITE, "Resident copy"))):
-        dx, dy = (2 - i) * 44, (2 - i) * -40
-        c.rect(x + dx, y + dy, w, h, fill, INK, 6, sw=1.5)
-        c.text(x + dx + 20, y + dy + 27, label, 17, 800)
-        c.text(x + dx + w - 18, y + dy + 27, "CL-2026-001001", 14, 700, RED, "end", mono=True)
+COPIES = ((PINK, "System copy"), (CANARY, "Team copy"), (WHITE, "Resident copy"))
+
+
+def sheet(c: Canvas, i: int, x: float, y: float, w: float = 360, h: float = 290) -> None:
+    """One of the three copies. The resident's is in front, with the answer on it."""
+    fill, label = COPIES[i]
+    dx, dy = (2 - i) * 44, (2 - i) * -40
+    c.rect(x + dx, y + dy, w, h, fill, INK, 6, sw=1.5)
+    c.text(x + dx + 20, y + dy + 27, label, 17, 800)
+    c.text(x + dx + w - 18, y + dy + 27, "CL-2026-001001", 14, 700, RED, "end", mono=True)
+    if i < 2:
+        return
     c.add(f'<path d="M{x} {y + 42}H{x + w}" stroke="{INK}" stroke-width="1.2"/>')
     bottom = c.para(x + 20, y + 78, "Closed. The work was not done", 23, 800, wrap=w - 40, leading=1.12)
     for head, body in (("What happened", "A crew visited but could not find the problem."),
@@ -34,16 +39,23 @@ def sheets(c: Canvas, x: float, y: float, w: float = 360, h: float = 290) -> Non
         bottom = c.para(x + 20, bottom + 31, body, 16, 400, wrap=w - 40, leading=1.3)
 
 
-def banner(path: str, h: int, scale: float = 1) -> None:
-    c = Canvas(1280, h, "CivicLoop: when a 311 request closes, the resident should know why", NAVY, 16, None)
+def backdrop(c: Canvas, h: int, logo: bool = True) -> None:
+    """Everything on the banner except the three copies. The animated banner draws its own logo."""
     c.wards(420, h / 2 - 290, 1010, "#1b2560", "#34407f", 1, 1.4)
     top = h / 2 - 148
-    c.mark(64, top, 62, WHITE)
+    if logo:
+        c.mark(64, top, 62, WHITE)
     c.wordmark(140, top + 45, 43, WHITE)
     y = c.para(64, top + 132, "When a 311 request closes, the resident should know why.", 41, 800, WHITE, 590, 1.14)
     c.para(64, y + 2, "One request, followed across two enterprise systems, with a clear answer at the end.", 20, 400, "#c3cbea", 540, 1.4)
     c.text(64, h - 34, "Independent portfolio project. Not affiliated with the City of Toronto.", 15, 400, "#98a3cf")
-    sheets(c, 762, h / 2 - 102)
+
+
+def banner(path: str, h: int) -> None:
+    c = Canvas(1280, h, "CivicLoop: when a 311 request closes, the resident should know why", NAVY, 16, None)
+    backdrop(c, h)
+    for i in range(3):
+        sheet(c, i, 762, h / 2 - 102)
     c.save(path)
 
 
