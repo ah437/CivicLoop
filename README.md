@@ -1,6 +1,8 @@
 # CivicLoop
 
-Keeps a 311 request in sync between Salesforce, where the report comes in, and ServiceNow, where the crew gets the work order. When the request closes, the resident finds out why.
+A project based on Toronto 311, the City's line for anything that isn't an emergency, like potholes, noise or missed garbage pickup.
+
+CivicLoop keeps a 311 request in sync between Salesforce, where the report comes in, and ServiceNow, where the crew gets the work order. When the request closes, the resident finds out why.
 
 [Live demo](https://civicloop-4zjzla.northcentralus.cloudapp.azure.com) | [Docs](docs/README.md) | [Project status](docs/status.md)
 
@@ -10,7 +12,7 @@ It runs against simulated versions of Salesforce and ServiceNow, with made-up re
 
 ## Why
 
-If you report a missed garbage bin in Toronto, the public record might just say "Cancelled". You can't tell if a crew showed up, if it was a duplicate, or if you should report it again.
+When you report something to Toronto 311, you get a reference number and they send it to the right City team. But if you report a missed garbage bin, the public record might just say "Cancelled". You can't tell if a crew showed up, if it was a duplicate, or if you should report it again.
 
 Toronto's 2025 open data has 500,269 requests, and 51,669 of them were cancelled with no reason given. The City [plans clearer outcomes](https://www.toronto.ca/legdocs/mmis/2026/cc/bgrd/backgroundfile-288660.pdf) by the end of 2027. This is my attempt at working out what the systems behind 311 would need to support that.
 
