@@ -1,4 +1,4 @@
-[Docs](README.md) / **How this was built**
+[Docs](README.md) / How this was built
 
 # How this was built
 

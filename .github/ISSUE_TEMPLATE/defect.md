@@ -3,10 +3,10 @@ name: Defect
 about: Something does not work as described
 labels: defect
 ---
-**What happened**
+What happened
 
-**What you expected**
+What you expected
 
-**How to see it again**
+How to see it again
 
-**Reference, trace number or X-Request-Id, if you have one**
+Reference, trace number or X-Request-Id, if you have one

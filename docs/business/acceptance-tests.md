@@ -1,4 +1,4 @@
-[Docs](../README.md) / [Business analysis](README.md) / **Acceptance tests**
+[Docs](../README.md) / [Business analysis](README.md) / Acceptance tests
 
 # Acceptance tests
 
@@ -7,7 +7,7 @@ Twenty checks for someone on the business side to run manually. They're all cove
 > [!IMPORTANT]
 > Nothing here has been signed off yet. The last column stays empty until someone who didn't build this runs them.
 
-**Setup:** start the app, then open the demo in one tab and the operations page in another. In the five demo scenarios, the crew's steps happen automatically. For everything else, use the interactive API page at `/api-docs`.
+Setup: start the app, then open the demo in one tab and the operations page in another. In the five demo scenarios, the crew's steps happen automatically. For everything else, use the interactive API page at `/api-docs`.
 
 | # | Requirement | Do this | Expect | Result |
 |---|---|---|---|---|

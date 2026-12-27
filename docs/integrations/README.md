@@ -1,4 +1,4 @@
-[Docs](../README.md) / **Integrations**
+[Docs](../README.md) / Integrations
 
 <img src="../images/section-integrations.svg" alt="Integrations" width="100%">
 
@@ -6,13 +6,13 @@ CivicLoop connects to two enterprise systems with pretty different APIs, and giv
 
 | | Salesforce | ServiceNow |
 |---|---|---|
-| **Holds** | The resident's case | The crew's work order |
-| **Sends us** | `case.created`, `case.withdrawn` | `order.accepted`, `order.started`, `order.completed`, `order.cancelled`, `order.wrong_division` |
-| **We call** | REST API, `PATCH` on the Case | Table API, on a custom table |
-| **How it sends events** | Apex trigger and a queueable job | Business rule and a scheduled job |
-| **Auth** | OAuth 2.0 client credentials, both ways | OAuth 2.0 client credentials, both ways |
-| **Watch out for** | Doesn't say when a token expires | Silently ignores fields it doesn't know |
-| **Details** | [Salesforce](salesforce.md) | [ServiceNow](servicenow.md) |
+| Holds | The resident's case | The crew's work order |
+| Sends us | `case.created`, `case.withdrawn` | `order.accepted`, `order.started`, `order.completed`, `order.cancelled`, `order.wrong_division` |
+| We call | REST API, `PATCH` on the Case | Table API, on a custom table |
+| How it sends events | Apex trigger and a queueable job | Business rule and a scheduled job |
+| Auth | OAuth 2.0 client credentials, both ways | OAuth 2.0 client credentials, both ways |
+| Watch out for | Doesn't say when a token expires | Silently ignores fields it doesn't know |
+| Details | [Salesforce](salesforce.md) | [ServiceNow](servicenow.md) |
 
 ## What both clients share
 

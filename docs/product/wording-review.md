@@ -1,8 +1,8 @@
-[Docs](../README.md) / [Product](README.md) / **Wording review**
+[Docs](../README.md) / [Product](README.md) / Wording review
 
 # Wording review
 
-I went through every message a resident can get, one by one, against five questions. This was a review done within the project, with AI help. It's **not user testing**, since nobody outside the project took part. The point was to catch the obvious mistakes so the [first real test](wording-test.md) isn't wasted on them.
+I went through every message a resident can get, one by one, against five questions. This was a review done within the project, with AI help. It's not user testing, since nobody outside the project took part. The point was to catch the obvious mistakes so the [first real test](wording-test.md) isn't wasted on them.
 
 1. Is it true at the moment it's shown?
 2. Does it say what happened, in words a resident uses?
@@ -14,8 +14,8 @@ I went through every message a resident can get, one by one, against five questi
 
 | Message | Problem | Now |
 |---|---|---|
-| **With the right team** | We don't know that yet. The team hasn't accepted it, and one demo moves it right after | **A team has your request** |
-| **Moved to the right team** | Same issue. A request can move twice | **Moved to a different team** |
+| With the right team | We don't know that yet. The team hasn't accepted it, and one demo moves it right after | A team has your request |
+| Moved to the right team | Same issue. A request can move twice | Moved to a different team |
 | *Read the note from the team below* | The note is shown above this line, and reading it isn't a next step | *Read the note from the team. If you still need help, contact us and give your reference number.* |
 | *Contact 311 and give your reference number* | Someone might call the real 311 with a number from this demo | *Contact us and give your reference number* |
 

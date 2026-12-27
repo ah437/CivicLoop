@@ -1,4 +1,4 @@
-[Docs](../README.md) / [Operations](README.md) / **Security**
+[Docs](../README.md) / [Operations](README.md) / Security
 
 # Security
 
@@ -44,9 +44,9 @@ Move the current `SIGNING_KEY` to `PREVIOUS_SIGNING_KEY`, put a new value in `SI
 
 ## Known gaps
 
-- **No SSO or MFA.** Entra ID should be added before any real staff log in.
-- **No external review or pen test.**
-- **Secrets are stored in a file on the server**, readable only by its owner. Loading them from Key Vault at startup would be better.
+- No SSO or MFA. Entra ID should be added before any real staff log in.
+- No external review or pen test.
+- Secrets are stored in a file on the server, readable only by its owner. Loading them from Key Vault at startup would be better.
 
 If you find something, see [SECURITY.md](../../SECURITY.md).
 

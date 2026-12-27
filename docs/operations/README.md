@@ -1,4 +1,4 @@
-[Docs](../README.md) / **Operations**
+[Docs](../README.md) / Operations
 
 <img src="../images/section-operations.svg" alt="Operations" width="100%">
 
@@ -10,25 +10,25 @@ The console at `/operations.html` is laid out in the order you'd probably check 
 
 ## The first five minutes
 
-1. **Open the console.** If it doesn't load, jump to [The site is down](#the-site-is-down).
-2. **Check "Stopped, need you".** Each stuck message shows its reason.
-3. **Open one of the affected requests.** The pink copy has every message and every failed try, with timestamps.
-4. **Fix the cause first.** If you replay a message without fixing anything, it'll just get parked again.
-5. **Write down times as you go:** when you noticed, what you saw, what you did. You'll need it for the [incident write-up](incidents.md).
+1. Open the console. If it doesn't load, jump to [The site is down](#the-site-is-down).
+2. Check "Stopped, need you". Each stuck message shows its reason.
+3. Open one of the affected requests. The pink copy has every message and every failed try, with timestamps.
+4. Fix the cause first. If you replay a message without fixing anything, it'll just get parked again.
+5. Write down times as you go: when you noticed, what you saw, what you did. You'll need it for the [incident write-up](incidents.md).
 
 ## What the error means
 
 | Error | Likely cause | Fix |
 |---|---|---|
-| `SIGN_IN` | The secret changed, expired, or the integration user was switched off | Set the new secret in `.env`, run `docker compose up -d`, then **Send again** |
-| `REFUSED` with `INVALID_FIELD` | Someone renamed or removed a Salesforce field | Restore the field, or change the [client](../../src/civicloop/clients/salesforce.py) and release. Then **Send again** |
-| `CONTRACT` | ServiceNow no longer knows `correlation_id` | Restore the field, then **Send again**. Also look for an order with an empty `correlation_id` from the same minute and close it, because a crew could pick it up |
-| `NOT_FOUND` | The order was deleted in ServiceNow | Check with the team. If it's really gone, **Skip** with a reason |
-| `UNAVAILABLE`, `TIMEOUT`, `NETWORK`, `BUSY` | The other system was down for longer than our six tries | Check that it's back up, then **Send again** |
+| `SIGN_IN` | The secret changed, expired, or the integration user was switched off | Set the new secret in `.env`, run `docker compose up -d`, then Send again |
+| `REFUSED` with `INVALID_FIELD` | Someone renamed or removed a Salesforce field | Restore the field, or change the [client](../../src/civicloop/clients/salesforce.py) and release. Then Send again |
+| `CONTRACT` | ServiceNow no longer knows `correlation_id` | Restore the field, then Send again. Also look for an order with an empty `correlation_id` from the same minute and close it, because a crew could pick it up |
+| `NOT_FOUND` | The order was deleted in ServiceNow | Check with the team. If it's really gone, Skip with a reason |
+| `UNAVAILABLE`, `TIMEOUT`, `NETWORK`, `BUSY` | The other system was down for longer than our six tries | Check that it's back up, then Send again |
 | `BUG` | A bug on our side | Find the trace ID in the logs and report it. Don't skip it |
 
 > [!WARNING]
-> **Skip** means the message is never sent. Only use it when a newer message already covers everything the old one said.
+> Skip means the message is never sent. Only use it when a newer message already covers everything the old one said.
 
 ## The site is down
 
@@ -49,8 +49,8 @@ docker compose logs --tail 50 web api worker
 
 ## Updates are slow, but nothing's stuck
 
-1. Look at **Waiting to be sent**. If that number keeps growing, the worker can't keep up.
-2. Check **Answered in** for each system. If ServiceNow takes 4 seconds a call, three senders max out at 45 calls a minute.
+1. Look at Waiting to be sent. If that number keeps growing, the worker can't keep up.
+2. Check Answered in for each system. If ServiceNow takes 4 seconds a call, three senders max out at 45 calls a minute.
 3. Increase `WORKER_THREADS` or start a second worker. Either way, messages stay in order.
 4. If the DB is what's slow, make sure the indexes are there. `\di msg.*` should list `outbox_due` and `outbox_blocked`.
 

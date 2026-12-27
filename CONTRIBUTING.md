@@ -29,11 +29,11 @@ fix(servicenow): reject replies with a missing correlation ID
 docs(readme): explain Toronto 311 before the problem
 ```
 
-- **One commit, one change.** Code goes in with its tests and docs. Fold typo fixes and follow-ups into the commit they belong to before you merge.
-- **Be specific.** If "update files" or "small fixes" would describe it, the message needs more detail.
-- **Start with a verb, lowercase, no full stop**, in about 70 characters. Use the body for the reason, if it isn't obvious.
-- **Merge with "Rebase and merge"** when the commits stand on their own, or "Squash and merge" when they don't. That keeps "Merge pull request" commits out of `main`.
-- **Don't rewrite `main`.** Earlier commits don't follow this format, and they stay as they are.
+- One commit, one change. Code goes in with its tests and docs. Fold typo fixes and follow-ups into the commit they belong to before you merge.
+- Be specific. If "update files" or "small fixes" would describe it, the message needs more detail.
+- Start with a verb, lowercase, no full stop, in about 70 characters. Use the body for the reason, if it isn't obvious.
+- Merge with "Rebase and merge" when the commits stand on their own, or "Squash and merge" when they don't. That keeps "Merge pull request" commits out of `main`.
+- Don't rewrite `main`. Earlier commits don't follow this format, and they stay as they are.
 
 ## House rules
 

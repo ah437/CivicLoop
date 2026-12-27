@@ -1,10 +1,10 @@
-[Docs](../README.md) / [Business analysis](README.md) / **Requirements**
+[Docs](../README.md) / [Business analysis](README.md) / Requirements
 
 # Requirements
 
 Every requirement has at least one test. [Traceability](traceability.md) shows which ones, and CI fails if any requirement is missing a test.
 
-**Priority:** *Must* = the demo doesn't work without it. *Should* = the service is harder to run without it.
+Priority: *Must* = the demo doesn't work without it. *Should* = the service is harder to run without it.
 
 ## Functional
 

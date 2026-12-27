@@ -1,4 +1,4 @@
-[Docs](../README.md) / [Business analysis](README.md) / **Fit-gap**
+[Docs](../README.md) / [Business analysis](README.md) / Fit-gap
 
 # Fit-gap
 
@@ -20,11 +20,11 @@ Could Salesforce and ServiceNow just do this on their own? Partly. This page com
 
 | Option | For | Against |
 |---|---|---|
-| **A. Connect the two directly** with Flow and IntegrationHub | No new service to run. Vendor support | Rules split across two products. Repeats and late messages are still yours to solve. A third system means starting again |
-| **B. An integration platform**, such as MuleSoft or Azure Logic Apps | Ready-made connectors and monitoring | Licence cost. Business rules end up in diagrams that are hard to test |
-| **C. A small service in the middle** (chosen) | Rules in one place with tests. One history. A new system is a new connector | Someone must run it. It can fail too, so it needs a runbook |
+| A. Connect the two directly with Flow and IntegrationHub | No new service to run. Vendor support | Rules split across two products. Repeats and late messages are still yours to solve. A third system means starting again |
+| B. An integration platform, such as MuleSoft or Azure Logic Apps | Ready-made connectors and monitoring | Licence cost. Business rules end up in diagrams that are hard to test |
+| C. A small service in the middle (chosen) | Rules in one place with tests. One history. A new system is a new connector | Someone must run it. It can fail too, so it needs a runbook |
 
-**I went with option C because the point of this project is to understand the problem**, and C keeps every part of it visible. A city that already pays for an integration platform should seriously look at B first. The rules, the outcome list and the tests would all still carry over.
+I went with option C because the point of this project is to understand the problem, and C keeps every part of it visible. A city that already pays for an integration platform should seriously look at B first. The rules, the outcome list and the tests would all still carry over.
 
 ## What needs a release, and what doesn't
 

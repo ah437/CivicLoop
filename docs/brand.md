@@ -1,4 +1,4 @@
-[Docs](README.md) / **Brand**
+[Docs](README.md) / Brand
 
 # Brand
 
@@ -26,7 +26,7 @@ The font is [Overpass](https://overpassfont.org), which is based on highway sign
 
 ## Social preview
 
-[`social-preview.png`](images/social-preview.png) is the card people see when the repo is shared. GitHub only lets you set it by hand: **Settings**, **General**, **Social preview**.
+[`social-preview.png`](images/social-preview.png) is the card people see when the repo is shared. GitHub only lets you set it by hand: Settings, General, Social preview.
 
 ## Changing something
 

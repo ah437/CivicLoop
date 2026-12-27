@@ -1,4 +1,4 @@
-[Docs](../README.md) / **Architecture**
+[Docs](../README.md) / Architecture
 
 <img src="../images/section-architecture.svg" alt="Architecture" width="100%">
 
@@ -8,12 +8,12 @@ CivicLoop sits in the middle of two systems that don't know about each other. Sa
 
 | Component | What it does | Code |
 |---|---|---|
-| **API** | Checks who's calling, validates the event, applies the rules and saves everything in one transaction | [`api/`](../../src/civicloop/api), [`service.py`](../../src/civicloop/service.py) |
-| **Worker** | Works through the outbox in order, retries failures, runs health checks and compares records | [`worker.py`](../../src/civicloop/worker.py), [`outbox.py`](../../src/civicloop/outbox.py), [`reconcile.py`](../../src/civicloop/reconcile.py) |
-| **PostgreSQL** | Requests, history, inbox and outbox. It also enforces the rules that should never be broken | [`db/migrations`](../../db/migrations) |
-| **Web UI** | The demo, the real-data page and the operations console | [`web/`](../../web) |
-| **Simulators** | Fake Salesforce and ServiceNow, but over real HTTP | [`src/simulators`](../../src/simulators) |
-| **Nginx** | The only thing with a public port. Handles TLS, size limits and rate limits | [`infra/nginx`](../../infra/nginx) |
+| API | Checks who's calling, validates the event, applies the rules and saves everything in one transaction | [`api/`](../../src/civicloop/api), [`service.py`](../../src/civicloop/service.py) |
+| Worker | Works through the outbox in order, retries failures, runs health checks and compares records | [`worker.py`](../../src/civicloop/worker.py), [`outbox.py`](../../src/civicloop/outbox.py), [`reconcile.py`](../../src/civicloop/reconcile.py) |
+| PostgreSQL | Requests, history, inbox and outbox. It also enforces the rules that should never be broken | [`db/migrations`](../../db/migrations) |
+| Web UI | The demo, the real-data page and the operations console | [`web/`](../../web) |
+| Simulators | Fake Salesforce and ServiceNow, but over real HTTP | [`src/simulators`](../../src/simulators) |
+| Nginx | The only thing with a public port. Handles TLS, size limits and rate limits | [`infra/nginx`](../../infra/nginx) |
 
 The API and the worker are the same codebase, just started with two different commands. They share a DB but can be scaled separately.
 
@@ -64,7 +64,7 @@ sequenceDiagram
 | The worker dies mid-delivery | Its row lock gets released, another worker picks up the message, and resending it is safe |
 | Both systems look healthy but disagree | Reconciliation catches it within 15 minutes |
 
-A parked message only holds back later messages **for the same case or work order**. Everything else keeps flowing. If the newer status went out first and the older one got replayed later, it would overwrite the newer one.
+A parked message only holds back later messages for the same case or work order. Everything else keeps flowing. If the newer status went out first and the older one got replayed later, it would overwrite the newer one.
 
 Here's what an outage looks like in the app. The first three tries fail and the fourth gets through:
 
@@ -72,10 +72,10 @@ Here's what an outage looks like in the app. The first three tries fail and the 
 
 ## Known limits
 
-- **One region, one server, one DB.** If the server dies, you restore from backup. There's no failover. Fine for a demo, not for an actual city.
-- **The worker holds a DB connection open while it waits on HTTP.** With three senders that's only three connections, so it's not a problem yet. At around 50 senders it would be, and leases would fix it.
-- **Rate limits are kept in memory**, so two API instances would each allow the full rate. Nginx also limits per IP address.
-- **Demo requests never get deleted.** History is append-only, so a busy public instance would need a retention policy.
+- One region, one server, one DB. If the server dies, you restore from backup. There's no failover. Fine for a demo, not for an actual city.
+- The worker holds a DB connection open while it waits on HTTP. With three senders that's only three connections, so it's not a problem yet. At around 50 senders it would be, and leases would fix it.
+- Rate limits are kept in memory, so two API instances would each allow the full rate. Nginx also limits per IP address.
+- Demo requests never get deleted. History is append-only, so a busy public instance would need a retention policy.
 
 ---
 

@@ -1,11 +1,11 @@
-[Docs](../README.md) / [Product](README.md) / **Wording test**
+[Docs](../README.md) / [Product](README.md) / Wording test
 
 # Wording test
 
 > [!NOTE]
-> The online test is built and ready. **No real people have taken it yet**, so there are no findings. The answers in the Power BI sample are made up, flagged `SAMPLE`, and disappear from live data after the first real answer.
+> The online test is built and ready. No real people have taken it yet, so there are no findings. The answers in the Power BI sample are made up, flagged `SAMPLE`, and disappear from live data after the first real answer.
 
-**What I'm trying to find out:** after reading the answer once, can someone tell what happened to their request and what to do next?
+What I'm trying to find out: after reading the answer once, can someone tell what happened to their request and what to do next?
 
 ## What's being compared
 
@@ -13,10 +13,10 @@ Each person only sees one version of a given scenario.
 
 | Scenario | Today: what the public file would say | Version C: what the product shows |
 |---|---|---|
-| Work gets done | Completed | **Done.** A crew visited and finished the work. If the problem is still there, report it again and mention this reference number. |
-| Crew finds nothing | Cancelled | **Closed. The work was not done.** A crew visited but could not find the problem. No work was done. If it is still there, report it again with a nearby address or landmark. |
-| Two people report it | Cancelled, in many cases | **Already reported. We joined the two reports.** Someone reported this problem before you. You do not need to do anything. You will get the same answer as the first report. |
-| Wrong team | In Progress | **Moved to a different team.** Your request first went to another team. The water team has it now. Your reference number stays the same. |
+| Work gets done | Completed | Done. A crew visited and finished the work. If the problem is still there, report it again and mention this reference number. |
+| Crew finds nothing | Cancelled | Closed. The work was not done. A crew visited but could not find the problem. No work was done. If it is still there, report it again with a nearby address or landmark. |
+| Two people report it | Cancelled, in many cases | Already reported. We joined the two reports. Someone reported this problem before you. You do not need to do anything. You will get the same answer as the first report. |
+| Wrong team | In Progress | Moved to a different team. Your request first went to another team. The water team has it now. Your reference number stays the same. |
 
 ### Version A, for comparison
 
@@ -45,14 +45,14 @@ docker compose run --rm setup civicloop wording-results      # counts by case an
 
 When you share the link, just say: "I'm testing some messages for a school project, it takes 3 minutes." Saying any more gives the answer away.
 
-**Limitations:** multiple choice is easier than explaining in your own words, so expect higher scores than you'd get in a live session. If a message scores badly here, it's definitely bad. If it scores well, double-check it with the script below.
+Limitations: multiple choice is easier than explaining in your own words, so expect higher scores than you'd get in a live session. If a message scores badly here, it's definitely bad. If it scores well, double-check it with the script below.
 
 ## Who to test with
 
-- **Six people per round** who've reported something to a city or a landlord before. Not classmates from the same course, and nobody who's seen the project.
-- **15 minutes each**, in person or on a call with screen sharing.
-- **Open with:** "I'm testing the wording, not you. There are no wrong answers, and you can stop any time."
-- **Use a code like P03 in your notes, never a name.** Ask before recording, and delete recordings once the notes are done. If it's for a course, check your school's rules on research involving people.
+- Six people per round who've reported something to a city or a landlord before. Not classmates from the same course, and nobody who's seen the project.
+- 15 minutes each, in person or on a call with screen sharing.
+- Open with: "I'm testing the wording, not you. There are no wrong answers, and you can stop any time."
+- Use a code like P03 in your notes, never a name. Ask before recording, and delete recordings once the notes are done. If it's for a course, check your school's rules on research involving people.
 
 ## Script for a live session
 

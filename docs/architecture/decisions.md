@@ -1,4 +1,4 @@
-[Docs](../README.md) / [Architecture](README.md) / **Technical decisions**
+[Docs](../README.md) / [Architecture](README.md) / Technical decisions
 
 # Technical decisions
 

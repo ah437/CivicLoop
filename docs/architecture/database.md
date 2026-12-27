@@ -1,4 +1,4 @@
-[Docs](../README.md) / [Architecture](README.md) / **Database**
+[Docs](../README.md) / [Architecture](README.md) / Database
 
 # Database
 
@@ -116,7 +116,7 @@ The worker asks "what's due next?" about 12 times a second, so that query has to
 |---|---|---|
 | No indexes | 18 to 25 ms | 7,172 pages |
 | Partial index, compared with `clock_timestamp()` | 2.6 ms | All 20,000 waiting rows |
-| Partial index, compared with `now()` | **0.02 to 0.03 ms** | **2 pages** |
+| Partial index, compared with `now()` | 0.02 to 0.03 ms | 2 pages |
 
 That last improvement was a one-word change. `clock_timestamp()` can return a different value for each row, so Postgres can't use it to pick a starting point in the index. `now()` stays the same for the whole transaction, so it can.
 

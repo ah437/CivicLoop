@@ -1,4 +1,4 @@
-[Docs](../README.md) / [Business analysis](README.md) / **Functional specification**
+[Docs](../README.md) / [Business analysis](README.md) / Functional specification
 
 # Functional specification
 
@@ -41,20 +41,20 @@ The mapping is data (`ref.external_status`), so renaming a status in Salesforce 
 
 ## F1. Open a request
 
-**Starts when** Salesforce sends `case.created`.
+Starts when Salesforce sends `case.created`.
 
 1. Check the sender, then the message.
 2. If the message number is known, give the first answer again and stop.
 3. Look for an open request with the same type and place from the last 14 days. Reports for the same place wait for each other, so ten arriving at once still end up as one job.
-4. **Found:** save the report as linked. Don't create a work order.
-   **Not found:** give it to the team for that type, or the team the agent chose, and queue a work order.
+4. Found: save the report as linked. Don't create a work order.
+   Not found: give it to the team for that type, or the team the agent chose, and queue a work order.
 5. Queue an update to Salesforce with the reference number.
 
-**Result:** one reference number, at most one open work order, and a history line for each step.
+Result: one reference number, at most one open work order, and a history line for each step.
 
 ## F2. Apply an update from a team
 
-**Starts when** ServiceNow sends an `order.*` event.
+Starts when ServiceNow sends an `order.*` event.
 
 1. Check the sender, the message and the message number.
 2. Find the work order by our key. If it's unknown, return 404 so the sender tries again.
@@ -63,7 +63,7 @@ The mapping is data (`ref.external_status`), so renaming a status in Salesforce 
 5. Save the history line whether or not the update was applied.
 6. Queue an update to Salesforce if the resident's answer changed. If the request closed, close linked reports too.
 
-**If a rule is broken:** return 422 with the rule and the field. Keep the message so an operator can see it.
+If a rule is broken: return 422 with the rule and the field. Keep the message so an operator can see it.
 
 ## F3. Answer the resident
 

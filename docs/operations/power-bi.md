@@ -1,4 +1,4 @@
-[Docs](../README.md) / [Operations](README.md) / **Power BI report**
+[Docs](../README.md) / [Operations](README.md) / Power BI report
 
 # Power BI report
 
@@ -6,10 +6,10 @@ A four-page report built on the same DB, for whoever runs the service or decides
 
 | Page | Question it answers | Who it's for |
 |---|---|---|
-| **Operations** | Are messages getting through, and what needs a person? | The operator, weekly |
-| **Product** | Do people understand what happened to their request? | Product decisions, after each test round |
-| **Process** | What changes when the rules change? | Business analysis |
-| **One request** | What happened, step by step? | Drill-through from a parked message |
+| Operations | Are messages getting through, and what needs a person? | The operator, weekly |
+| Product | Do people understand what happened to their request? | Product decisions, after each test round |
+| Process | What changes when the rules change? | Business analysis |
+| One request | What happened, step by step? | Drill-through from a parked message |
 
 <img src="../images/power-bi-operations.png" alt="Operations page in Power BI Desktop: 99.0% sent on time, 6 stopped, 87 recovered" width="100%">
 <img src="../images/power-bi-process.png" alt="Process page: 1,634 of 2,000 cases kept one reference under the current rules, and all 2,000 under the proposed ones" width="100%">
@@ -28,8 +28,8 @@ A four-page report built on the same DB, for whoever runs the service or decides
 You'll need Windows and [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop) (free). No DB and no account.
 
 1. Download the repo and open `powerbi/CivicLoop.pbip`.
-2. When it asks how to connect to the sample files, pick **Anonymous**. If it asks about privacy levels, pick **Public**. The files are simulated and already public.
-3. Click **Refresh now** in the yellow bar. The report opens empty until you do.
+2. When it asks how to connect to the sample files, pick Anonymous. If it asks about privacy levels, pick Public. The files are simulated and already public.
+3. Click Refresh now in the yellow bar. The report opens empty until you do.
 4. Check the numbers below. I calculated them from the same files outside Power BI, so if something doesn't match, there's a bug in the report. All of them matched on 20 December 2026.
 
 | Measure, with no filters | Expected |
@@ -43,13 +43,13 @@ You'll need Windows and [Power BI Desktop](https://www.microsoft.com/power-platf
 | Kept one reference (Process page) | Current 1,634, Proposed 2,000 |
 | Told the reason (Process page) | Current 1,421, Proposed 2,000 |
 
-5. Right-click a parked message on the first page, then **Drill through**, **One request**. The steps should belong to that request only.
+5. Right-click a parked message on the first page, then Drill through, One request. The steps should belong to that request only.
 
 If a visual throws an error, fix it in Power BI Desktop and save. It writes back to the same text files, so the fix shows up as a normal Git diff.
 
 ## Using live data
 
-Under **Transform data**, **Edit parameters**, set `Source` to `Database` and fill in the server and DB name. Sign in as `civicloop_report` with `REPORT_DB_PASSWORD`. That login can only read the `report` views. The Compose DB isn't exposed publicly, so use an SSH tunnel or run without Docker.
+Under Transform data, Edit parameters, set `Source` to `Database` and fill in the server and DB name. Sign in as `civicloop_report` with `REPORT_DB_PASSWORD`. That login can only read the `report` views. The Compose DB isn't exposed publicly, so use an SSH tunnel or run without Docker.
 
 Refresh it manually. Scheduled refresh against a private DB needs a gateway machine, which isn't worth it for something you check once a week.
 
@@ -99,7 +99,7 @@ Measures are defined in [`Figures.tmdl`](../../powerbi/CivicLoop.SemanticModel/d
 | Opens and refreshes in Power BI Desktop | Yes, after one fix. See below |
 | DAX returns the right numbers | All 8 rows in the table above match. So do the four KPI cards when filtered to ServiceNow: 99.8%, 0, 63 and 7.7 seconds |
 | Drill-through | One request, 7 steps and 5 messages, same as the files |
-| `Database` mode | **Not checked yet** against a live DB |
+| `Database` mode | Not checked yet against a live DB |
 
 ### What opening it for real turned up
 

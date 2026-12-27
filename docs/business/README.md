@@ -1,4 +1,4 @@
-[Docs](../README.md) / **Business analysis**
+[Docs](../README.md) / Business analysis
 
 <img src="../images/section-business.svg" alt="Business analysis" width="100%">
 
@@ -48,9 +48,9 @@ Honestly, the software isn't the hard part. The hard part is getting every divis
 | One reference number from start to finish | Requests whose number changed: 0 |
 | People understand the answer | Share who can tell what happened and what's next. [Not measured yet](../product/wording-test.md) |
 
-**In scope:** two request types, two teams, the messages between the case system and the work-order system, the resident's answer, and the operator's tools.
+In scope: two request types, two teams, the messages between the case system and the work-order system, the resident's answer, and the operator's tools.
 
-**Out of scope:** taking reports, crew scheduling, resident accounts, email and text messages, and the City's real systems.
+Out of scope: taking reports, crew scheduling, resident accounts, email and text messages, and the City's real systems.
 
 ## Who's affected
 

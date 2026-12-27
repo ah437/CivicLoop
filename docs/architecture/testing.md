@@ -1,4 +1,4 @@
-[Docs](../README.md) / [Architecture](README.md) / **Testing**
+[Docs](../README.md) / [Architecture](README.md) / Testing
 
 # Testing
 
@@ -19,7 +19,7 @@ A second CI job spins up the whole stack in containers on a clean machine, follo
 
 ## The failure test
 
-What I wanted to prove: **no update gets lost, and no work order gets created twice.**
+What I wanted to prove: no update gets lost, and no work order gets created twice.
 
 2,000 made-up requests go through the real service. On the way in, a fifth of the events arrive twice and the order gets shuffled. On the way out, 30% of calls fail, and half of those fail *after* the other system already saved the work. That last case is what trips up most retry logic, because if you just retry you end up with a duplicate.
 

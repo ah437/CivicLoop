@@ -40,4 +40,4 @@ First complete version.
 
 Five defects were found and fixed along the way. [Incidents](docs/operations/incidents.md) lists them.
 
-**Not yet proved:** real Salesforce, real ServiceNow, Azure, Power BI Desktop, and usability with real people. See [status](docs/status.md).
+Not yet proved: real Salesforce, real ServiceNow, Azure, Power BI Desktop, and usability with real people. See [status](docs/status.md).

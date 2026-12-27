@@ -1,4 +1,4 @@
-[Docs](../README.md) / [Architecture](README.md) / **API**
+[Docs](../README.md) / [Architecture](README.md) / API
 
 # API
 
@@ -59,10 +59,10 @@ The response tells you what happened:
 
 ## Rules for senders
 
-1. **Give every event a unique `message_id`, and reuse it when you retry.** A repeat gets the original answer back with `"repeat": true`.
-2. **Increment `sequence` on every change to a work order.** That's how late events get caught.
-3. **Retry on timeouts, 401, 404, 429 and 5xx, with backoff.** A 404 might just mean your event got here before ours did.
-4. **Don't retry a 422.** It means the data is wrong. Fix it, then resend with the same `message_id`.
+1. Give every event a unique `message_id`, and reuse it when you retry. A repeat gets the original answer back with `"repeat": true`.
+2. Increment `sequence` on every change to a work order. That's how late events get caught.
+3. Retry on timeouts, 401, 404, 429 and 5xx, with backoff. A 404 might just mean your event got here before ours did.
+4. Don't retry a 422. It means the data is wrong. Fix it, then resend with the same `message_id`.
 
 ## Errors
 

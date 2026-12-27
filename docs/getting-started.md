@@ -1,4 +1,4 @@
-[Docs](README.md) / **Getting started**
+[Docs](README.md) / Getting started
 
 # Getting started
 
@@ -48,8 +48,8 @@ Open <http://localhost:8000>. That one command runs the migrations and then star
 
 The site can also run without a backend by replaying saved runs. It tells you on the page when it's doing that.
 
-1. On GitHub: **Settings**, **Pages**, **Source: GitHub Actions**.
-2. **Actions**, **Website**, **Run workflow**.
+1. On GitHub: Settings, Pages, Source: GitHub Actions.
+2. Actions, Website, Run workflow.
 
 To record fresh runs, start the app and run `python scripts/record_demos.py http://localhost:8000`.
 
@@ -67,10 +67,10 @@ git clone https://github.com/ah437/CivicLoop.git && cd CivicLoop
 
 | Good to know | |
 |---|---|
-| **Region** | Student subscriptions only allow certain regions, and `az policy assignment list` shows which ones. CivicLoop runs in North Central US |
-| **Cost** | About US$35 to 40 a month at list prices, before any free tier. The server, DB and disk make up most of it |
-| **Memory** | The server only has 1 GB. It runs fine, and swap covers the image build |
-| **Monthly** | `./scripts/restore_check.sh` on the server proves the newest backup restores. `./scripts/access-review.ps1` lists who has access |
+| Region | Student subscriptions only allow certain regions, and `az policy assignment list` shows which ones. CivicLoop runs in North Central US |
+| Cost | About US$35 to 40 a month at list prices, before any free tier. The server, DB and disk make up most of it |
+| Memory | The server only has 1 GB. It runs fine, and swap covers the image build |
+| Monthly | `./scripts/restore_check.sh` on the server proves the newest backup restores. `./scripts/access-review.ps1` lists who has access |
 
 ```bash
 az group delete -n civicloop      # removes everything and stops the bill
@@ -78,7 +78,7 @@ az group delete -n civicloop      # removes everything and stops the bill
 
 ## Refreshing the city data
 
-**Actions**, **City data**, **Run workflow** downloads Toronto's file and counts it. Put the result in `data/`, then update the hash and row count in [`data/sources.json`](../data/sources.json). The loader rejects any file that doesn't match.
+Actions, City data, Run workflow downloads Toronto's file and counts it. Put the result in `data/`, then update the hash and row count in [`data/sources.json`](../data/sources.json). The loader rejects any file that doesn't match.
 
 ---
 

@@ -1,4 +1,4 @@
-[Docs](../README.md) / [Business analysis](README.md) / **Decision tables**
+[Docs](../README.md) / [Business analysis](README.md) / Decision tables
 
 # Decision tables
 
@@ -60,7 +60,7 @@ These are my proposals, not City policy.
 | No | Open | No | Keep, do not apply |
 | No | Open | Yes | Apply |
 
-A message that was **refused** doesn't count as seen, so once it's fixed it can be sent again with the same ID.
+A message that was refused doesn't count as seen, so once it's fixed it can be sent again with the same ID.
 
 ## BR-09: the resident changes their mind
 

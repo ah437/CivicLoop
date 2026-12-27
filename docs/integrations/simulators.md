@@ -1,4 +1,4 @@
-[Docs](../README.md) / [Integrations](README.md) / **Simulators**
+[Docs](../README.md) / [Integrations](README.md) / Simulators
 
 # Simulators
 

@@ -1,4 +1,4 @@
-[Docs](../README.md) / [Integrations](README.md) / **Salesforce**
+[Docs](../README.md) / [Integrations](README.md) / Salesforce
 
 # Salesforce
 
@@ -49,16 +49,16 @@ CivicLoop sends all of its fields on every update, so if an update gets sent twi
 
 You'll need a free Developer Edition org and the Salesforce CLI. The metadata is in [`integrations/salesforce`](../../integrations/salesforce).
 
-1. Create an **External Client App** with the client-credentials flow and the `api` scope. Run it as an integration user who can read and edit cases and nothing else. (Skip the username-password flow. Salesforce is retiring it for connected apps.)
+1. Create an External Client App with the client-credentials flow and the `api` scope. Run it as an integration user who can read and edit cases and nothing else. (Skip the username-password flow. Salesforce is retiring it for connected apps.)
 2. Create a named credential called `CivicLoop` that points to your CivicLoop address and signs in with a client from `civicloop create-client salesforce --scope events:crm`.
 3. Deploy: `cd integrations/salesforce && sf project deploy start --test-level RunLocalTests`. This adds the fields, the status values, the trigger, the validation rule and two permission sets.
-4. Assign **CivicLoop Integration** to the integration user, and **CivicLoop Agent** to whoever creates cases.
+4. Assign CivicLoop Integration to the integration user, and CivicLoop Agent to whoever creates cases.
 5. In `.env`, set `CRM_BASE_URL` to `https://<your-domain>.my.salesforce.com`, and `CRM_CLIENT_ID` and `CRM_CLIENT_SECRET` from step 1. Restart the worker. The public demo keeps using the simulators.
 6. Create a case with a request type and a location. Check that a reference number appears on it.
 
-**Don't have ServiceNow set up yet?** Set `SIM_AUTOPLAY=true` and a simulated crew will finish work orders that come from real cases. Use `7 Placeholder Crescent` as the location to get a crew that finds nothing.
+Don't have ServiceNow set up yet? Set `SIM_AUTOPLAY=true` and a simulated crew will finish work orders that come from real cases. Use `7 Placeholder Crescent` as the location to get a crew that finds nothing.
 
-**Check these first**, since the simulator can't test them: the Apex compiles, the trigger fires on insert, the integration user can write every field, and the picklist accepts all five statuses.
+Check these first, since the simulator can't test them: the Apex compiles, the trigger fires on insert, the integration user can write every field, and the picklist accepts all five statuses.
 
 ---
 

@@ -1,4 +1,4 @@
-[Docs](README.md) / **Project status**
+[Docs](README.md) / Project status
 
 # Project status
 
@@ -36,10 +36,10 @@ What works, what's actually been tested, and what still needs an account, a mach
 
 | | |
 |---|---|
-| **Real** | The software, the test results, and the city statistics |
-| **Simulated** | Every request, crew and resident, plus Salesforce and ServiceNow |
-| **Made up for layout, and marked `SAMPLE`** | Usability answers in the Power BI report |
-| **Proposed** | The business rules, outcomes and wording. They aren't City policy |
+| Real | The software, the test results, and the city statistics |
+| Simulated | Every request, crew and resident, plus Salesforce and ServiceNow |
+| Made up for layout, and marked `SAMPLE` | Usability answers in the Power BI report |
+| Proposed | The business rules, outcomes and wording. They aren't City policy |
 
 ---
 

@@ -1,4 +1,4 @@
-[Docs](../README.md) / [Integrations](README.md) / **ServiceNow**
+[Docs](../README.md) / [Integrations](README.md) / ServiceNow
 
 # ServiceNow
 
@@ -9,7 +9,7 @@ ServiceNow is where the crew does its work. CivicLoop creates and cancels work o
 
 ## The table
 
-`u_civicloop_work_order`, which extends **Task**, so you get most of the fields for free.
+`u_civicloop_work_order`, which extends Task, so you get most of the fields for free.
 
 | Field | Direction | Notes |
 |---|---|---|
@@ -28,9 +28,9 @@ There's a second table, `u_civicloop_event`, for events waiting to go out: `u_bo
 
 ## Two gotchas that shaped the client
 
-**A lost reply can create a second work order.** If the create worked but the response never came back, just retrying would make a duplicate. So the worker always searches for our `correlation_id` before it creates anything.
+A lost reply can create a second work order. If the create worked but the response never came back, just retrying would make a duplicate. So the worker always searches for our `correlation_id` before it creates anything.
 
-**ServiceNow ignores anything it doesn't recognise.** If you save an unknown field, it's dropped without an error. If you search on an unknown field, the filter is skipped and you get back *any* row. So if someone renamed `correlation_id`, a naive client would attach our request to some random work order. CivicLoop checks that the row it got back actually has our key, and parks the message if it doesn't. There's [a drill](../operations/incidents.md#5-servicenow-renames-a-field) for exactly this.
+ServiceNow ignores anything it doesn't recognise. If you save an unknown field, it's dropped without an error. If you search on an unknown field, the filter is skipped and you get back *any* row. So if someone renamed `correlation_id`, a naive client would attach our request to some random work order. CivicLoop checks that the row it got back actually has our key, and parks the message if it doesn't. There's [a drill](../operations/incidents.md#5-servicenow-renames-a-field) for exactly this.
 
 ## API calls
 
@@ -55,7 +55,7 @@ You'll need a free Personal Developer Instance. ServiceNow takes back idle ones,
 7. In `.env`, set `WORK_BASE_URL`, `WORK_CLIENT_ID` and `WORK_CLIENT_SECRET`. Restart the worker.
 8. Create a request, then accept, start and close its order. Watch the operations page.
 
-**Check these first**, since the simulator can't test them: the integration user doesn't have more access than it needs, and the client-credentials grant is enabled on your release.
+Check these first, since the simulator can't test them: the integration user doesn't have more access than it needs, and the client-credentials grant is enabled on your release.
 
 ---
 
